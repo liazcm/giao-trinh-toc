@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b33n-t1 b33n-d1">
+  <title id="b33n-t1">Sơ đồ quy trình hấp phục hồi chuyên sâu 6 bước tại salon và phác đồ kết hợp dịch vụ</title>
+  <desc id="b33n-d1">Minh họa lưu đồ 6 bước hấp phục hồi chuẩn salon (Detox làm sạch, Nạp tầng 1-2, Nhấn vuốt ép dưỡng, Kích hoạt ẩm lạnh 40-45 độ C, Nạp Lipid khóa pH 4.5, Xả mát sấy xuôi) và ma trận kết hợp phục hồi khi uốn, duỗi, nhuộm, tẩy cùng lịch theo buổi.</desc>
+
+  <defs>
+    <marker id="arr-b33n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    QUY TRÌNH HẤP PHỤC HỒI CHUYÊN SÂU 6 BƯỚC &amp; PHÁC ĐỒ KẾT HỢP DỊCH VỤ
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Hấp phục hồi đạt hiệu quả tối đa khi tóc được làm sạch silicone trước, massage ép dưỡng đúng chiều và kiểm soát nhiệt êm &lt; 45°C.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: LƯU ĐỒ 6 BƯỚC (2 hàng x 3 ô) ================= -->
+  <text x="24" y="92" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#52605B">
+    A. QUY TRÌNH HẤP PHỤC HỒI CHUYÊN SÂU 6 BƯỚC TẠI SALON (TỔNG THỜI GIAN ~35–45 PHÚT)
+  </text>
+
+  <!-- Hàng trên 3 bước: B1 -> B2 -> B3 -->
+  <rect x="24" y="104" width="284" height="84" rx="8" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.5"/>
+  <text x="36" y="124" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Bước 1: Gội Detox làm sạch (5 phút)</text>
+  <text x="36" y="143" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Dùng dầu gội làm sạch dịu gỡ hết dầu,</text>
+  <text x="46" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">silicone cũ &amp; cặn khoáng để mở đường</text>
+  <text x="46" y="173" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">cho dưỡng chất thẩm thấu sâu vào lõi.</text>
+
+  <line x1="308" y1="146" x2="332" y2="146" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b33n)"/>
+
+  <rect x="338" y="104" width="284" height="84" rx="8" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.5"/>
+  <text x="350" y="124" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Bước 2: Nạp lõi Tầng 1–2 (8 phút)</text>
+  <text x="350" y="143" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Thấm ráo còn ~30% ẩm. Chia tép 1.5 cm</text>
+  <text x="360" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">bôi Bond Builder + Keratin/Amino Acid</text>
+  <text x="360" y="173" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">(cách da đầu 2–3 cm, ưu tiên ngọn yếu).</text>
+
+  <line x1="622" y1="146" x2="646" y2="146" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b33n)"/>
+
+  <rect x="652" y="104" width="284" height="84" rx="8" fill="#FFFDF8" stroke="#B45309" stroke-width="1.5"/>
+  <text x="664" y="124" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">Bước 3: Vuốt ép dưỡng (5 phút)</text>
+  <text x="664" y="143" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Kỹ thuật kẹp 2 ngón tay nhấn vuốt xuôi</text>
+  <text x="674" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">từ thân xuống ngọn cho dưỡng thấm đều,</text>
+  <text x="674" y="173" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">sợi tóc mềm đanh mượt tay.</text>
+
+  <!-- Hàng dưới 3 bước: B4 -> B5 -> B6 -->
+  <rect x="24" y="202" width="284" height="84" rx="8" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.5"/>
+  <text x="36" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Bước 4: Kích hoạt êm (10–15 phút)</text>
+  <text x="36" y="241" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Dùng kẹp siêu âm lạnh (Ultrasonic)</text>
+  <text x="46" y="256" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">hoặc máy phun sương ấm 40°C–45°C.</text>
+  <text x="36" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">Cấm hấp nóng &gt; 60°C trên tóc tẩy yếu!</text>
+
+  <line x1="308" y1="244" x2="332" y2="244" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b33n)"/>
+
+  <rect x="338" y="202" width="284" height="84" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.5"/>
+  <text x="350" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">Bước 5: Cấp ẩm Lipid &amp; Khóa pH (5p)</text>
+  <text x="350" y="241" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Đắp Tầng 3 (Lipid/Collagen pH 4.5–5.0)</text>
+  <text x="360" y="256" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">để bù ẩm mềm dẻo và khép chặt vảy</text>
+  <text x="360" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">biểu bì khóa chặt đạm bên trong lõi.</text>
+
+  <line x1="622" y1="244" x2="646" y2="244" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b33n)"/>
+
+  <rect x="652" y="202" width="284" height="84" rx="8" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.5"/>
+  <text x="664" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Bước 6: Xả mát &amp; Sấy xuôi (5 phút)</text>
+  <text x="664" y="241" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Xả sạch nhẹ bằng nước mát (~35°C).</text>
+  <text x="664" y="256" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• Sấy xuôi 45° gió ấm nhẹ + gió lạnh</text>
+  <text x="674" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">kiểm tra độ dai, tơi mềm không bết.</text>
+
+  <!-- ================= HÀNG 2: PHÁC ĐỒ KẾT HỢP DỊCH VỤ & LỘ TRÌNH BUỔI ================= -->
+  <rect x="24" y="304" width="912" height="198" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="40" y="328" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    B. PHÁC ĐỒ KẾT HỢP PHỤC HỒI KHI LÀM HÓA CHẤT &amp; LỘ TRÌNH THEO BUỔI CHO KHÁCH
+  </text>
+
+  <rect x="40" y="342" width="280" height="142" rx="8" fill="#FFFFFF" stroke="#1F5E55"/>
+  <text x="52" y="362" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">1. Kết hợp với Uốn / Duỗi</text>
+  <text x="52" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Trước số 1:</tspan> Bù đệm ngọn xốp yếu.</text>
+  <text x="52" y="400" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Giữa số 1 &amp; nhiệt:</tspan> Khử kiềm pH 4.5</text>
+  <text x="62" y="415" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">+ Keratin lỏng chịu nhiệt (không nặng).</text>
+  <text x="52" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Sau số 2:</tspan> Hấp khóa Lipid + pH 4.5.</text>
+  <text x="52" y="464" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" font-weight="700" fill="#1E6B45">✓ Sóng bóng nảy, không khô đuôi!</text>
+
+  <rect x="340" y="342" width="280" height="142" rx="8" fill="#FFFFFF" stroke="#1D5B8C"/>
+  <text x="352" y="362" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">2. Kết hợp với Nhuộm / Tẩy</text>
+  <text x="352" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Trong bát tẩy:</tspan> Pha 5% Bond Builder.</text>
+  <text x="352" y="400" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Trước nhuộm:</tspan> Chỉ xịt cân bằng xốp</text>
+  <text x="362" y="415" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">(KHÔNG bôi kem dầu đặc gây trơ màu!).</text>
+  <text x="352" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Sau xả màu:</tspan> Khóa biểu bì pH 4.5</text>
+  <text x="362" y="449" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">giữ hạt màu lâu phai gấp đôi.</text>
+
+  <rect x="640" y="342" width="280" height="142" rx="8" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="652" y="362" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">3. Lộ trình theo buổi (Theo cấp độ)</text>
+  <text x="652" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Cấp 2–3 (Nhẹ/Trung):</tspan> 1 buổi/tháng</text>
+  <text x="662" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">duy trì độ mềm bóng ổn định.</text>
+  <text x="652" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Cấp 4 (Tẩy/Nặng):</tspan> 3 buổi cách nhau</text>
+  <text x="662" y="431" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">10–14 ngày (xen kẽ đạm &amp; ẩm).</text>
+  <text x="652" y="450" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">• <tspan font-weight="700">Cấp 5 (Cháy/Nhũn):</tspan> 4–6 buổi + cắt</text>
+  <text x="662" y="465" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">tỉa dần ngọn cháy mỗi 4 tuần.</text>
+</svg>

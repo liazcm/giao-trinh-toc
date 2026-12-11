@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title-b39 desc-b39">
+  <title id="title-b39">Thang chấm điểm 100 điểm (4 trụ cột), cổng Điểm liệt và Lộ trình thăng cấp 4 bậc</title>
+  <desc id="desc-b39">Sơ đồ minh họa thang điểm Rubric 100 điểm gồm Kỹ thuật 40 điểm, An toàn 5S 25 điểm, Quy trình Tốc độ 20 điểm và Tác phong 15 điểm; bảng phân ngưỡng Đạt hoặc Chưa đạt cùng 4 lỗi Điểm liệt; và lộ trình thăng cấp 4 bậc từ Học viên mới đến Thợ chính thiết kế.</desc>
+
+  <defs>
+    <marker id="arr-teal-39" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <!-- Nền trắng sạch -->
+  <rect x="0" y="0" width="960" height="560" rx="12" fill="#FFFFFF"/>
+
+  <!-- Tiêu đề -->
+  <text x="480" y="34" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#1C2321">THANG ĐIỂM ĐÁNH GIÁ 100 ĐIỂM &amp; LỘ TRÌNH THĂNG CẤP 4 BẬC</text>
+  <text x="480" y="55" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="400" fill="#64746F">Đánh giá minh bạch bằng Rubric 4 trụ cột + Cổng an toàn 0 Điểm liệt + Nấc thang năng lực thực tế</text>
+
+  <!-- PHẦN 1: THANH TỶ TRỌNG RUBRIC 100 ĐIỂM (x=28..932, tổng rộng 904px) -->
+  <text x="28" y="84" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">1. PHÂN BỔ THANG ĐIỂM RUBRIC (TỔNG 100 ĐIỂM)</text>
+
+  <!-- 40% = 362px | 25% = 226px | 20% = 181px | 15% = 135px -> 362+226+181+135 = 904px -->
+  <rect x="28" y="94" width="362" height="54" rx="8" fill="#1F5E55"/>
+  <rect x="382" y="94" width="8" height="54" fill="#1F5E55"/>
+  <text x="209" y="117" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">KỸ THUẬT &amp; ĐẦU RA — 40Đ</text>
+  <text x="209" y="136" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#E8F3F0">Hình khối • Đối xứng • Đều màu • Mềm hóa</text>
+
+  <rect x="390" y="94" width="226" height="54" fill="#1D5B8C"/>
+  <text x="503" y="117" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">AN TOÀN &amp; 5S — 25Đ</text>
+  <text x="503" y="136" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#EAF2F8">Chừa chân • Bảo vệ • Dọn trạm</text>
+
+  <rect x="616" y="94" width="181" height="54" fill="#B45309"/>
+  <text x="706" y="117" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#FFFFFF">QUY TRÌNH — 20Đ</text>
+  <text x="706" y="136" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#FEF3C7">Đúng bước • Đúng giờ</text>
+
+  <rect x="797" y="94" width="135" height="54" rx="8" fill="#1E6B45"/>
+  <rect x="797" y="94" width="8" height="54" fill="#1E6B45"/>
+  <text x="864" y="117" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">THÁI ĐỘ — 15Đ</text>
+  <text x="864" y="136" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#E9F6EF">Giao tiếp • Cầu thị</text>
+
+  <!-- PHẦN 2: NGƯỠNG XẾP LOẠI (trái) & 4 LỖI ĐIỂM LIỆT (phải) (y=168..318) -->
+  <!-- Hộp trái: Ngưỡng xếp loại -->
+  <rect x="28" y="168" width="436" height="150" rx="10" fill="#F8FAFC" stroke="#1C2321" stroke-width="1.6"/>
+  <text x="44" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">2. NGƯỠNG XẾP LOẠI KẾT QUẢ</text>
+
+  <rect x="44" y="202" width="404" height="32" rx="6" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.2"/>
+  <text x="56" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E6B45">≥ 85 điểm (0 lỗi liệt):</text>
+  <text x="206" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">ĐẠT GIỎI — Đủ chuẩn xét thăng bậc</text>
+
+  <rect x="44" y="240" width="404" height="32" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1.2"/>
+  <text x="56" y="260" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">70 – 84 điểm:</text>
+  <text x="150" y="260" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">ĐẠT CƠ BẢN — Có giám sát, thi lại sau 14 ngày</text>
+
+  <rect x="44" y="278" width="404" height="30" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.2"/>
+  <text x="56" y="297" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B91C1C">&lt; 70 điểm:</text>
+  <text x="136" y="297" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">CHƯA ĐẠT — Chưa chạm khách thật, rèn 1–1</text>
+
+  <!-- Hộp phải: 4 Lỗi Điểm liệt -->
+  <rect x="484" y="168" width="448" height="150" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="500" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#B91C1C">3. CỔNG 4 LỖI ĐIỂM LIỆT (AUTO-FAIL — RỚT TRỰC TIẾP)</text>
+  <line x1="500" y1="201" x2="916" y2="201" stroke="#B91C1C" stroke-width="1" stroke-opacity="0.35"/>
+  <text x="500" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✕ 1. Cố làm uốn/tẩy kiềm mạnh trên tóc Cấp 4–5 gây mủn đứt</text>
+  <text x="500" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✕ 2. Làm hóa chất trên da đầu nấm lở / gây bỏng rát không xả ngay</text>
+  <text x="500" y="266" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✕ 3. Gian dối báo giá, tráo thuốc, giấu lỗi hoặc đổ lỗi cho khách</text>
+  <text x="500" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✕ 4. Thái độ bất lịch sự, cãi tay đôi hoặc bỏ dở bài thi giữa chừng</text>
+  <text x="500" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#B91C1C">Mắc bất kỳ 1 lỗi nào = Không đạt trực tiếp, học lại bài An toàn.</text>
+
+  <!-- PHẦN 3: LỘ TRÌNH THĂNG CẤP 4 BẬC (y=342..536) -->
+  <text x="28" y="346" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">4. LỘ TRÌNH THĂNG CẤP 4 BẬC THEO NĂNG LỰC (COMPETENCY LADDER)</text>
+
+  <!-- Bậc 1 (x=28, w=206) -->
+  <rect x="28" y="360" width="206" height="174" rx="10" fill="#F8FAFC" stroke="#64746F" stroke-width="1.8"/>
+  <rect x="28" y="360" width="206" height="32" rx="10" fill="#64746F"/>
+  <rect x="28" y="382" width="206" height="10" fill="#64746F"/>
+  <text x="131" y="381" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">BẬC 1: HỌC VIÊN MỚI</text>
+  <text x="131" y="410" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="600" fill="#64746F">Tháng 1 – 3 • Apprentice</text>
+  <text x="40" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Vững Phần 1–2 &amp; vệ sinh 5S</text>
+  <text x="40" y="454" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Luyện trên đầu ma-nơ-canh</text>
+  <text x="40" y="474" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Phụ chuẩn bị khăn &amp; dụng cụ</text>
+  <rect x="40" y="492" width="182" height="30" rx="6" fill="#FFFFFF" stroke="#64746F" stroke-width="1"/>
+  <text x="131" y="511" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="600" fill="#1C2321">Chưa làm độc lập trên khách</text>
+
+  <!-- Mũi tên 1->2 -->
+  <line x1="234" y1="447" x2="256" y2="447" stroke="#1F5E55" stroke-width="2.2" marker-end="url(#arr-teal-39)"/>
+
+  <!-- Bậc 2 (x=260, w=206) -->
+  <rect x="260" y="360" width="206" height="174" rx="10" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.8"/>
+  <rect x="260" y="360" width="206" height="32" rx="10" fill="#1F5E55"/>
+  <rect x="260" y="382" width="206" height="10" fill="#1F5E55"/>
+  <text x="363" y="381" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">BẬC 2: THỢ PHỤ CỨNG</text>
+  <text x="363" y="410" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="600" fill="#1F5E55">Tháng 4 – 9 • Senior Assistant</text>
+  <text x="272" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Lý thuyết Phần 1–5 ≥ 80đ</text>
+  <text x="272" y="454" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Đạt Trạm 1–2 ≥ 85đ</text>
+  <text x="272" y="474" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Phụ trợ Trạm 4–6 ≥ 80đ</text>
+  <rect x="272" y="492" width="182" height="30" rx="6" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1"/>
+  <text x="363" y="511" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#1F5E55">Gội • Sấy • Phụ thuốc / hấp</text>
+
+  <!-- Mũi tên 2->3 -->
+  <line x1="466" y1="447" x2="488" y2="447" stroke="#1F5E55" stroke-width="2.2" marker-end="url(#arr-teal-39)"/>
+
+  <!-- Bậc 3 (x=492, w=206) -->
+  <rect x="492" y="360" width="206" height="174" rx="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.8"/>
+  <rect x="492" y="360" width="206" height="32" rx="10" fill="#1D5B8C"/>
+  <rect x="492" y="382" width="206" height="10" fill="#1D5B8C"/>
+  <text x="595" y="381" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#FFFFFF">BẬC 3: THỢ CHÍNH NỀN</text>
+  <text x="595" y="410" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="600" fill="#1D5B8C">Tháng 10 – 18 • Junior Stylist</text>
+  <text x="504" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Đề Bài 37 tổng hợp ≥ 85đ</text>
+  <text x="504" y="454" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Đạt CẢ 6 Trạm Bài 38 ≥ 85đ</text>
+  <text x="504" y="474" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Tuyệt đối 0 lỗi Điểm liệt</text>
+  <rect x="504" y="492" width="182" height="30" rx="6" fill="#FFFFFF" stroke="#1D5B8C" stroke-width="1"/>
+  <text x="595" y="511" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="600" fill="#1D5B8C">Đứng ghế độc lập mọi dịch vụ</text>
+
+  <!-- Mũi tên 3->4 -->
+  <line x1="698" y1="447" x2="720" y2="447" stroke="#1F5E55" stroke-width="2.2" marker-end="url(#arr-teal-39)"/>
+
+  <!-- Bậc 4 (x=724, w=208) -->
+  <rect x="724" y="360" width="208" height="174" rx="10" fill="#E9F6EF" stroke="#1E6B45" stroke-width="2"/>
+  <rect x="724" y="360" width="208" height="32" rx="10" fill="#1E6B45"/>
+  <rect x="724" y="382" width="208" height="10" fill="#1E6B45"/>
+  <text x="828" y="381" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">BẬC 4: THIẾT KẾ / QUẢN LÝ</text>
+  <text x="828" y="410" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="600" fill="#1E6B45">Từ năm 2+ • Senior / Lead</text>
+  <text x="736" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Làm chủ Phần 6–9 (sự cố)</text>
+  <text x="736" y="454" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Khách quay lại ≥ 65%</text>
+  <text x="736" y="474" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321">• Kèm học viên &amp; chấm thi</text>
+  <rect x="736" y="492" width="184" height="30" rx="6" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1"/>
+  <text x="828" y="511" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#1E6B45">Ca khó • Kèm thợ • Quản lý</text>
+</svg>

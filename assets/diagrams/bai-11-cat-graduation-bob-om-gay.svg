@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" role="img" aria-labelledby="b11-t1 b11-d1">
+  <title id="b11-t1">Sơ đồ kỹ thuật cắt tầng thấp và trung Graduation (Bob ôm gáy) góc nâng 30–45 độ và đường chia chữ V</title>
+  <desc id="b11-d1">Minh họa mặt cắt dọc khối Graduation 45 độ tạo vùng phồng tích tụ trọng lượng ngay xương chẩm và ôm sát cổ gáy, cùng sơ đồ đường chia chữ V (Diagonal Forward) sau gáy và bảng so sánh 0 độ, 30 độ, 45 độ.</desc>
+
+  <defs>
+    <marker id="arr-b11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
+    </marker>
+    <marker id="arr-b11-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="525" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="523" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT CẮT TẦNG THẤP &amp; TRUNG: GRADUATION (BOB ÔM GÁY — GÓC 15° ĐẾN 45°)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Các lớp tóc xếp chồng liền mạch (Stacking) tạo độ ôm gọn vùng cổ gáy và đẩy khối phồng tròn tự nhiên ngay xương chẩm.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: MẶT CẮT NGHIÊNG KHỐI GRADUATION 45° ================= -->
+  <rect x="24" y="84" width="464" height="358" rx="10" fill="#F9FBFA" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="24" y="84" width="464" height="38" rx="10" fill="#FEF3C7"/>
+  <rect x="24" y="112" width="464" height="10" fill="#FEF3C7"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#B45309">
+    A. CẤU TRÚC XẾP TẦNG (STACKING) &amp; ĐỘ ĐỔ KHỐI ÔM GÁY
+  </text>
+
+  <!-- Hình nghiêng đầu quay TRÁI (tâm khoảng x=156, y=224) -->
+  <path d="M 106 206 C 104 166 136 140 184 140 C 242 140 274 176 274 222 C 274 252 262 276 244 294 C 232 306 226 324 226 356 L 154 356 C 152 332 142 324 126 320 C 114 316 110 306 114 296 L 106 286 L 114 276 L 106 264 L 98 256 L 106 238 Z"
+        fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+
+  <!-- Vùng phồng tích tụ trọng lượng (Weight Area) ôm cong phía sau chẩm -->
+  <path d="M 186 140 C 266 144 304 188 296 248 C 288 278 264 302 232 318" fill="#FEF3C7" fill-opacity="0.55" stroke="#B45309" stroke-width="2.4"/>
+
+  <!-- Các bậc xếp tầng ngắn dưới – dài dần lên trên (góc 45°) -->
+  <line x1="238" y1="304" x2="254" y2="314" stroke="#1F5E55" stroke-width="2.4"/>
+  <line x1="252" y1="286" x2="274" y2="298" stroke="#1F5E55" stroke-width="2.4"/>
+  <line x1="264" y1="266" x2="290" y2="278" stroke="#B45309" stroke-width="2.4"/>
+  <line x1="272" y1="242" x2="298" y2="252" stroke="#B45309" stroke-width="2.4"/>
+  <!-- Tia chỉ góc nâng 45° tại xương chẩm -->
+  <line x1="270" y1="254" x2="346" y2="328" stroke="#1D5B8C" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arr-b11-teal)"/>
+  <line x1="270" y1="254" x2="270" y2="346" stroke="#94A39D" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <path d="M 270 308 A 54 54 0 0 0 308 292" fill="none" stroke="#1D5B8C" stroke-width="1.8"/>
+  <text x="314" y="314" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1D5B8C">45°</text>
+
+  <!-- Đường gióng chú thích trực tiếp -->
+  <circle cx="294" cy="236" r="5" fill="#B45309"/>
+  <line x1="299" y1="236" x2="326" y2="178" stroke="#B45309" stroke-width="1.3"/>
+  <rect x="326" y="148" width="148" height="62" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1.2"/>
+  <text x="336" y="166" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B45309">Vùng phồng trọng lượng</text>
+  <text x="336" y="182" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">(Weight Area) nằm ngay</text>
+  <text x="336" y="197" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">ngang Xương chẩm!</text>
+
+  <circle cx="242" cy="306" r="4.5" fill="#1F5E55"/>
+  <line x1="246" y1="308" x2="326" y2="374" stroke="#1F5E55" stroke-width="1.3"/>
+  <rect x="326" y="346" width="148" height="58" rx="6" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="336" y="364" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1F5E55">Vùng gáy ôm gọn cổ</text>
+  <text x="336" y="380" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">Xếp tầng mượt, không lộ</text>
+  <text x="336" y="395" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">vết bậc gãy hay hụt gáy.</text>
+
+  <!-- Chú thích ngắn phía dưới đầu -->
+  <text x="40" y="394" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="600" fill="#1C2321">Góc cắt ngón tay (Finger angle):</text>
+  <text x="40" y="411" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Song song đường chia: dưới ngắn – trên dài dần</text>
+  <text x="40" y="427" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">→ Tự tạo độ cụp ôm mà không cần uốn mạnh.</text>
+
+  <!-- ================= KHỐI PHẢI: ĐƯỜNG CHIA CHỮ V & SO SÁNH 0° – 30° – 45° ================= -->
+  <rect x="504" y="84" width="432" height="358" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="504" y="84" width="432" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="504" y="112" width="432" height="10" fill="#EAF2F8"/>
+  <text x="520" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. ĐƯỜNG CHIA CHỮ V (BOB CHÚI) &amp; CHỌN MỨC ĐỘ TẦNG
+  </text>
+
+  <!-- Hình sau gáy minh họa đường chia chữ V (Diagonal Forward) -->
+  <rect x="520" y="134" width="400" height="160" rx="8" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="534" y="153" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">1. Đường chia chữ V ngược (Diagonal Forward — Chúi về trước):</text>
+
+  <!-- Đầu nhìn từ sau gáy (cx=602, cy=218) -->
+  <ellipse cx="602" cy="216" rx="48" ry="52" fill="#F9FBFA" stroke="#1C2321" stroke-width="1.8"/>
+  <line x1="602" y1="164" x2="602" y2="268" stroke="#94A39D" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <!-- 3 tầng đường chia hình chữ A/V nghiêng từ giữa gáy chéo lên 2 bên tai -->
+  <polyline points="556,196 602,214 648,196" fill="none" stroke="#1D5B8C" stroke-width="2"/>
+  <polyline points="558,218 602,236 646,218" fill="none" stroke="#1D5B8C" stroke-width="2"/>
+  <polyline points="566,240 602,256 638,240" fill="none" stroke="#1F5E55" stroke-width="2.4"/>
+  <!-- Đường viền đáy tạo dáng chúi dài về 2 bên -->
+  <polyline points="548,278 602,268 656,278" fill="none" stroke="#B45309" stroke-width="3"/>
+
+  <text x="676" y="182" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1C2321">Hiệu ứng của đường chia chữ V:</text>
+  <text x="676" y="201" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Giữa gáy ngắn nhất, ôm sát cổ.</text>
+  <text x="676" y="218" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Dài dần mượt ra hai bên mai/cằm.</text>
+  <text x="676" y="235" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Phù hợp che gọn mặt tròn, mặt góc</text>
+  <text x="686" y="250" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">cạnh và khắc phục đầu sau bị bẹt.</text>
+  <text x="676" y="274" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">→ Cắt từ tâm gáy tỏa đều 2 bên!</text>
+
+  <!-- Bảng nhỏ so sánh 3 mức góc nâng -->
+  <rect x="520" y="306" width="400" height="122" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="534" y="325" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">2. So sánh nhanh 3 mức góc độ (Chọn theo chất tóc khách):</text>
+
+  <rect x="532" y="336" width="118" height="80" rx="6" fill="#E8F3F0"/>
+  <text x="591" y="355" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">0° (One-length)</text>
+  <text x="591" y="373" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Không có tầng.</text>
+  <text x="591" y="388" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Dày đáy tối đa.</text>
+  <text x="591" y="405" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" font-weight="600" fill="#1F5E55">Hợp tóc mảnh/thưa</text>
+
+  <rect x="661" y="336" width="118" height="80" rx="6" fill="#FEF3C7"/>
+  <text x="720" y="355" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">15°–30° (Thấp)</text>
+  <text x="720" y="373" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Tầng rất thấp.</text>
+  <text x="720" y="388" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Ôm nhẹ mềm mại.</text>
+  <text x="720" y="405" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" font-weight="600" fill="#B45309">Hợp Bob dài/ngang vai</text>
+
+  <rect x="790" y="336" width="118" height="80" rx="6" fill="#EAF2F8"/>
+  <text x="849" y="355" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">45° (Trung)</text>
+  <text x="849" y="373" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Phồng rõ chẩm.</text>
+  <text x="849" y="388" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Gáy gọn, cao cổ.</text>
+  <text x="849" y="405" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" font-weight="600" fill="#1D5B8C">Hợp Bob ngắn/đầu bẹt</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="456" width="912" height="52" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="478" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Kiểm tra chéo (Cross-check): </tspan>Khi cắt Graduation bằng đường chia ngang/chéo chữ V, bắt buộc chải kiểm tra lại theo hướng DỌC (vuông góc đường chia)
+  </text>
+  <text x="40" y="497" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    để cắt bỏ ngay các góc nhọn dư thừa giữa các lớp, giúp bề mặt Bob ôm gáy chuyển tầng mịn tuyệt đối không bị ngấn bậc.
+  </text>
+</svg>

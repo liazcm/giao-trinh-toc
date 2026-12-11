@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="b14-t1 b14-d1">
+  <title id="b14-t1">Sơ đồ cơ chế hoạt động của thuốc uốn và duỗi trên cầu nối lưu huỳnh Disulfide (S–S)</title>
+  <desc id="b14-d1">Minh họa 4 bước hóa học diễn ra trong lớp vỏ Cortex: trạng thái liên kết Disulfide ban đầu, thuốc số 1 (Thioglycolate/Cysteamine) cắt mở liên kết tạo mềm hóa, định hình bằng trục uốn hoặc máy là, và thuốc số 2 (Neutralizer) oxy hóa nối lại cầu S-S cố định ở hình dáng mới.</desc>
+
+  <defs>
+    <marker id="arr-b14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="515" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="513" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    CƠ CHẾ HÓA HỌC CỦA THUỐC UỐN &amp; DUỖI: MỞ – DỊCH CHUYỂN – NỐI CẦU DISULFIDE (S–S)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Thuốc uốn nóng và thuốc duỗi có cùng nguyên lý cắt/nối liên kết Disulfide — chỉ khác nhau ở cách tạo hình (Trục uốn vs Máy là).
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- 4 KHỐI BƯỚC NGANG (w=206, gap=24) -->
+  <!-- BƯỚC 1: Tóc tự nhiên -->
+  <rect x="24" y="88" width="206" height="330" rx="10" fill="#F9FBFA" stroke="#64746F" stroke-width="1.5"/>
+  <rect x="24" y="88" width="206" height="42" rx="10" fill="#EEF2F0"/>
+  <rect x="24" y="120" width="206" height="10" fill="#EEF2F0"/>
+  <text x="36" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">TRẠNG THÁI GỐC</text>
+  <text x="36" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1C2321">1. Liên kết S–S nguyên vẹn</text>
+
+  <!-- Hình 2 chuỗi Keratin thẳng nối cầu S-S -->
+  <rect x="40" y="144" width="174" height="122" rx="6" fill="#FFFFFF" stroke="#D8E0DC" stroke-width="1"/>
+  <line x1="86" y1="158" x2="86" y2="252" stroke="#1C2321" stroke-width="3.2"/>
+  <line x1="168" y1="158" x2="168" y2="252" stroke="#1C2321" stroke-width="3.2"/>
+  <line x1="88" y1="178" x2="166" y2="178" stroke="#1F5E55" stroke-width="2.4"/>
+  <line x1="88" y1="206" x2="166" y2="206" stroke="#1F5E55" stroke-width="2.4"/>
+  <line x1="88" y1="234" x2="166" y2="234" stroke="#1F5E55" stroke-width="2.4"/>
+  <rect x="108" y="196" width="38" height="20" rx="4" fill="#1F5E55"/>
+  <text x="127" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">S — S</text>
+
+  <text x="36" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">Đặc điểm:</text>
+  <text x="36" y="306" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Cầu S–S giữ cứng phom</text>
+  <text x="46" y="322" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">thẳng hoặc xoăn tự nhiên.</text>
+  <text x="36" y="342" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Lớp biểu bì Cuticle đang</text>
+  <text x="46" y="358" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">khép kín ở pH 4.5–5.5.</text>
+  <text x="36" y="388" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#52605B">Nước/nhiệt thường không</text>
+  <text x="36" y="403" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#52605B">thể phá vỡ liên kết này.</text>
+
+  <line x1="230" y1="220" x2="256" y2="220" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b14)"/>
+
+  <!-- BƯỚC 2: Thuốc số 1 (Cắt mở liên kết) -->
+  <rect x="260" y="88" width="206" height="330" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="260" y="88" width="206" height="42" rx="10" fill="#FEF3C7"/>
+  <rect x="260" y="120" width="206" height="10" fill="#FEF3C7"/>
+  <text x="272" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">THUỐC SỐ 1 (KIỀM / KHỬ)</text>
+  <text x="272" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1C2321">2. Mở &amp; Cắt cầu S–S</text>
+
+  <rect x="276" y="144" width="174" height="122" rx="6" fill="#FFFFFF" stroke="#EAD7AE" stroke-width="1"/>
+  <line x1="322" y1="158" x2="322" y2="252" stroke="#1C2321" stroke-width="3.2"/>
+  <line x1="404" y1="158" x2="404" y2="252" stroke="#1C2321" stroke-width="3.2"/>
+  <!-- Cầu S-H tách rời 2 bên -->
+  <line x1="324" y1="178" x2="352" y2="178" stroke="#B45309" stroke-width="2.2"/>
+  <line x1="374" y1="178" x2="402" y2="178" stroke="#B45309" stroke-width="2.2"/>
+  <line x1="324" y1="206" x2="352" y2="206" stroke="#B45309" stroke-width="2.2"/>
+  <line x1="374" y1="206" x2="402" y2="206" stroke="#B45309" stroke-width="2.2"/>
+  <line x1="324" y1="234" x2="352" y2="234" stroke="#B45309" stroke-width="2.2"/>
+  <line x1="374" y1="234" x2="402" y2="234" stroke="#B45309" stroke-width="2.2"/>
+  <text x="342" y="174" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#B45309">S-H</text>
+  <text x="368" y="174" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#B45309">H-S</text>
+  <text x="363" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">ĐỨT</text>
+
+  <text x="272" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">Cơ chế hoạt động:</text>
+  <text x="272" y="306" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Chất kiềm (pH 8.5–9.5)</text>
+  <text x="282" y="322" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">làm nở, mở vảy Cuticle.</text>
+  <text x="272" y="342" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Chất khử (Thioglycolate</text>
+  <text x="282" y="358" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">hoặc Cysteamine) cắt cầu</text>
+  <text x="282" y="374" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">S–S tạo độ mềm hóa.</text>
+  <text x="272" y="399" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" font-weight="700" fill="#B91C1C">Cắt quá 70–80% → tóc nhũn!</text>
+
+  <line x1="466" y1="220" x2="492" y2="220" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b14)"/>
+
+  <!-- BƯỚC 3: Tạo hình cơ học & nhiệt -->
+  <rect x="496" y="88" width="206" height="330" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="496" y="88" width="206" height="42" rx="10" fill="#EAF2F8"/>
+  <rect x="496" y="120" width="206" height="10" fill="#EAF2F8"/>
+  <text x="508" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">ĐỊNH HÌNH VẬT LÝ</text>
+  <text x="508" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1C2321">3. Dịch chuyển cấu trúc</text>
+
+  <rect x="512" y="144" width="174" height="122" rx="6" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1"/>
+  <!-- Chuỗi Keratin trượt dịch chuyển uốn cong theo trục -->
+  <path d="M 556 158 Q 574 205 556 252" fill="none" stroke="#1D5B8C" stroke-width="3.2"/>
+  <path d="M 638 158 Q 656 205 638 252" fill="none" stroke="#1D5B8C" stroke-width="3.2"/>
+  <!-- Vòng trục uốn minh họa -->
+  <circle cx="598" cy="206" r="18" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.8" stroke-dasharray="4,2"/>
+  <text x="598" y="203" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#1D5B8C">Trục /</text>
+  <text x="598" y="216" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#1D5B8C">Máy là</text>
+
+  <text x="508" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">2 hướng tạo phom:</text>
+  <text x="508" y="306" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Uốn lạnh: Quấn trục ngay</text>
+  <text x="518" y="322" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">khi vào thuốc số 1.</text>
+  <text x="508" y="342" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Uốn nóng Setting: Xả sạch</text>
+  <text x="518" y="358" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">số 1 → lên trục chạy nhiệt.</text>
+  <text x="508" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Duỗi: Xả sạch → kẹp là</text>
+  <text x="518" y="394" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">thẳng ép phẳng chuỗi sợi.</text>
+
+  <line x1="702" y1="220" x2="728" y2="220" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b14)"/>
+
+  <!-- BƯỚC 4: Thuốc số 2 (Dập định hình nối lại S-S) -->
+  <rect x="732" y="88" width="204" height="330" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="732" y="88" width="204" height="42" rx="10" fill="#E9F6EF"/>
+  <rect x="732" y="120" width="204" height="10" fill="#E9F6EF"/>
+  <text x="744" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E6B45">THUỐC SỐ 2 (NEUTRALIZER)</text>
+  <text x="744" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1C2321">4. Tái tạo cố định S–S</text>
+
+  <rect x="748" y="144" width="172" height="122" rx="6" fill="#FFFFFF" stroke="#C2E0CE" stroke-width="1"/>
+  <path d="M 790 158 Q 808 205 790 252" fill="none" stroke="#1E6B45" stroke-width="3.2"/>
+  <path d="M 872 158 Q 890 205 872 252" fill="none" stroke="#1E6B45" stroke-width="3.2"/>
+  <!-- Cầu nối S-S mới nối chéo giữ hình dáng mới -->
+  <line x1="796" y1="176" x2="878" y2="190" stroke="#1E6B45" stroke-width="2.4"/>
+  <line x1="799" y1="205" x2="880" y2="218" stroke="#1E6B45" stroke-width="2.4"/>
+  <line x1="794" y1="234" x2="875" y2="246" stroke="#1E6B45" stroke-width="2.4"/>
+  <rect x="818" y="198" width="38" height="20" rx="4" fill="#1E6B45"/>
+  <text x="837" y="212" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">S — S</text>
+
+  <text x="744" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E6B45">Tác dụng quyết định:</text>
+  <text x="744" y="306" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Chứa chất oxy hóa nhẹ</text>
+  <text x="754" y="322" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">(H₂O₂ hoặc Bromate).</text>
+  <text x="744" y="342" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Nối lại cầu S–S ở vị trí</text>
+  <text x="754" y="358" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">mới → khóa bền sóng/thẳng.</text>
+  <text x="744" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Hạ pH, khép vảy Cuticle.</text>
+  <text x="744" y="401" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" font-weight="700" fill="#1E6B45">Bỏ dở bước 4 → tóc duỗi tuột!</text>
+
+  <!-- Khung ghi nhớ đáy -->
+  <rect x="24" y="438" width="912" height="58" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="461" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Nguyên tắc sống còn: </tspan>Thuốc số 1 tạo khả năng uốn cong/ép thẳng, còn Thuốc số 2 mới là thứ KHÓA BỀN mái tóc.
+  </text>
+  <text x="40" y="482" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    Sau khi làm xong, cầu Disulfide cần thêm 24–48 giờ để ổn định hoàn toàn trong không khí — luôn dặn khách không gội hoặc buộc gập tóc trong 48 giờ đầu.
+  </text>
+</svg>

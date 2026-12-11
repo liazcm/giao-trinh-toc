@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="b31n-t1 b31n-d1">
+  <title id="b31n-t1">Thang phân tầng 5 cấp độ hư tổn sợi tóc và ranh giới an toàn khi can thiệp hóa chất</title>
+  <desc id="b31n-d1">Minh họa trực quan 5 cấp độ hư tổn của sợi tóc từ Cấp 1 (nguyên bản khỏe) đến Cấp 5 (nhũn mủn cháy nhiệt), trạng thái lớp biểu bì Cuticle và lõi Cortex cùng ranh giới Đèn Xanh, Đèn Vàng, Đèn Đỏ can thiệp tại salon.</desc>
+
+  <rect x="0" y="0" width="960" height="530" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="528" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    THANG PHÂN TẦNG 5 CẤP ĐỘ HƯ TỔN SỢI TÓC &amp; RANH GIỚI CAN THIỆP AN TOÀN
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nhận diện đúng cấp độ hư tổn của từng khúc tóc quyết định bạn được làm hóa chất chuẩn, phải hạ nồng độ hay bắt buộc dừng phục hồi.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- 5 CỘT CẤP ĐỘ HƯ TỔN (w=174, gap=10 -> 24..934) -->
+  <!-- Cấp 1 -->
+  <rect x="24" y="86" width="174" height="304" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="24" y="86" width="174" height="38" rx="10" fill="#E9F6EF"/>
+  <rect x="24" y="114" width="174" height="10" fill="#E9F6EF"/>
+  <text x="111" y="109" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E6B45">CẤP 1 • KHỎE</text>
+
+  <!-- Hình sợi tóc Cấp 1: phẳng mượt, lõi đặc -->
+  <rect x="44" y="138" width="134" height="22" rx="11" fill="#E9F6EF" stroke="#1E6B45" stroke-width="2.2"/>
+  <line x1="68" y1="139" x2="76" y2="159" stroke="#1E6B45" stroke-width="1.2"/>
+  <line x1="98" y1="139" x2="106" y2="159" stroke="#1E6B45" stroke-width="1.2"/>
+  <line x1="128" y1="139" x2="136" y2="159" stroke="#1E6B45" stroke-width="1.2"/>
+  <text x="111" y="178" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#1E6B45">Vảy khép kín • Lõi đặc</text>
+
+  <text x="34" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Dấu hiệu:</text>
+  <text x="34" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Tóc nguyên bản (Virgin).</text>
+  <text x="34" y="235" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Bóng trơn, đàn hồi tốt</text>
+  <text x="42" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">(giãn 40–50% bật về).</text>
+  <line x1="34" y1="266" x2="188" y2="266" stroke="#C2E0CE"/>
+  <text x="34" y="284" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1E6B45">Ranh giới an toàn:</text>
+  <text x="34" y="300" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">ĐÈN XANH: Thực hiện</text>
+  <text x="34" y="315" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">đủ uốn, duỗi, nhuộm,</text>
+  <text x="34" y="330" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">tẩy theo chuẩn hãng.</text>
+  <rect x="34" y="352" width="154" height="24" rx="4" fill="#1E6B45"/>
+  <text x="111" y="368" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Làm hóa chất chuẩn</text>
+
+  <!-- Cấp 2 -->
+  <rect x="208" y="86" width="174" height="304" rx="10" fill="#F8FAFC" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="208" y="86" width="174" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="208" y="114" width="174" height="10" fill="#E8F3F0"/>
+  <text x="295" y="109" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1F5E55">CẤP 2 • NHẸ</text>
+
+  <rect x="228" y="138" width="134" height="22" rx="9" fill="#E8F3F0" stroke="#1F5E55" stroke-width="2"/>
+  <path d="M 248 138 L 254 133 M 280 138 L 286 133 M 312 138 L 318 133" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="295" y="178" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#1F5E55">Vảy hơi mở • Lõi bền</text>
+
+  <text x="218" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Dấu hiệu:</text>
+  <text x="218" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Nhuộm/uốn 1 lần.</text>
+  <text x="218" y="235" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Hơi khô ngọn, đàn hồi</text>
+  <text x="226" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">tốt (~35–40%).</text>
+  <line x1="218" y1="266" x2="372" y2="266" stroke="#C5D5CE"/>
+  <text x="218" y="284" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1F5E55">Ranh giới an toàn:</text>
+  <text x="218" y="300" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">ĐÈN XANH: Dùng thuốc</text>
+  <text x="218" y="315" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">trung bình + bù ẩm nhẹ</text>
+  <text x="218" y="330" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">ở phần ngọn.</text>
+  <rect x="218" y="352" width="154" height="24" rx="4" fill="#1F5E55"/>
+  <text x="295" y="368" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Thuốc trung + Dưỡng</text>
+
+  <!-- Cấp 3 -->
+  <rect x="392" y="86" width="174" height="304" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="392" y="86" width="174" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="392" y="114" width="174" height="10" fill="#EAF2F8"/>
+  <text x="479" y="109" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1D5B8C">CẤP 3 • TRUNG BÌNH</text>
+
+  <rect x="412" y="138" width="134" height="22" rx="7" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.8" stroke-dasharray="8,3"/>
+  <path d="M 428 138 L 438 131 M 462 138 L 472 131 M 496 138 L 506 131" stroke="#1D5B8C" stroke-width="1.4"/>
+  <path d="M 428 160 L 438 167 M 462 160 L 472 167 M 496 160 L 506 167" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="479" y="178" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#1D5B8C">Xốp trung–cao • Lõi yếu nhẹ</text>
+
+  <text x="402" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Dấu hiệu:</text>
+  <text x="402" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Uốn + nhuộm lặp lại.</text>
+  <text x="402" y="235" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Nhám rít khi vuốt, giãn</text>
+  <text x="410" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">~25–30%, hay rối ẩm.</text>
+  <line x1="402" y1="266" x2="556" y2="266" stroke="#C5D8E8"/>
+  <text x="402" y="284" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">Ranh giới an toàn:</text>
+  <text x="402" y="300" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">ĐÈN VÀNG: Bắt buộc hạ</text>
+  <text x="402" y="315" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">nồng độ thuốc + bọc</text>
+  <text x="402" y="330" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">dưỡng Keratin đệm lõi.</text>
+  <rect x="402" y="352" width="154" height="24" rx="4" fill="#1D5B8C"/>
+  <text x="479" y="368" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Hạ nồng độ + Bù đạm</text>
+
+  <!-- Cấp 4 -->
+  <rect x="576" y="86" width="174" height="304" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="576" y="86" width="174" height="38" rx="10" fill="#FEF3C7"/>
+  <rect x="576" y="114" width="174" height="10" fill="#FEF3C7"/>
+  <text x="663" y="109" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B45309">CẤP 4 • NẶNG</text>
+
+  <rect x="596" y="138" width="134" height="22" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <circle cx="634" cy="149" r="3" fill="#FFFFFF" stroke="#B45309"/>
+  <circle cx="664" cy="149" r="3.5" fill="#FFFFFF" stroke="#B45309"/>
+  <circle cx="696" cy="149" r="3" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="663" y="178" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#B45309">Bong vảy nhiều • Lõi rỗng</text>
+
+  <text x="586" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Dấu hiệu:</text>
+  <text x="586" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Tẩy 1–2 lần / chồng</text>
+  <text x="594" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">hóa chất nhiều lượt.</text>
+  <text x="586" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Hút nước cực nhanh,</text>
+  <text x="594" y="263" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">tụt màu rất nhanh.</text>
+  <line x1="586" y1="274" x2="740" y2="274" stroke="#EDD7A8"/>
+  <text x="586" y="292" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Ranh giới an toàn:</text>
+  <text x="586" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">CẢNH BÁO CAO: Phục</text>
+  <text x="586" y="323" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">hồi 3 tầng trước; chỉ</text>
+  <text x="586" y="338" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">dùng thuốc pH axit/Oxy 3%.</text>
+  <rect x="586" y="352" width="154" height="24" rx="4" fill="#B45309"/>
+  <text x="663" y="368" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">Test tép + Phục hồi trước</text>
+
+  <!-- Cấp 5 -->
+  <rect x="760" y="86" width="176" height="304" rx="10" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.8"/>
+  <rect x="760" y="86" width="176" height="38" rx="10" fill="#FEE2E2"/>
+  <rect x="760" y="114" width="176" height="10" fill="#FEE2E2"/>
+  <text x="848" y="109" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B91C1C">CẤP 5 • CỰC NẶNG</text>
+
+  <path d="M 780 148 Q 804 140 828 148 T 876 148 M 884 140 L 892 156 M 896 148 L 914 148" fill="none" stroke="#B91C1C" stroke-width="2.4"/>
+  <text x="848" y="178" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#B91C1C">Mất biểu bì • Nhũn đứt</text>
+
+  <text x="770" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Dấu hiệu:</text>
+  <text x="770" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Cháy nhiệt / Tẩy nát.</text>
+  <text x="770" y="235" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Ướt giãn nhũn không</text>
+  <text x="778" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">co về hoặc đứt phựt.</text>
+  <text x="770" y="264" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">• Khô giòn chẻ sâu.</text>
+  <line x1="770" y1="274" x2="926" y2="274" stroke="#F4C2C2"/>
+  <text x="770" y="292" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">Ranh giới an toàn:</text>
+  <text x="770" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">ĐÈN ĐỎ TUYỆT ĐỐI!</text>
+  <text x="770" y="323" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">Cấm tẩy, uốn, duỗi.</text>
+  <text x="770" y="338" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#1C2321">Cắt tỉa + Phục hồi sâu.</text>
+  <rect x="770" y="352" width="156" height="24" rx="4" fill="#B91C1C"/>
+  <text x="848" y="368" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">CẤM HÓA CHẤT KIỀM</text>
+
+  <!-- ================= HÀNG DƯỚI: 4 VẤN ĐỀ TÓC CHUYÊN SÂU ================= -->
+  <rect x="24" y="408" width="912" height="106" rx="10" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="40" y="430" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1F5E55">
+    4 VẤN ĐỀ CHUYÊN SÂU CẦN NHẬN DIỆN KỸ TRƯỚC KHI CAN THIỆP (RẤT HAY BỊ CHE GIẤU BỞI DẦU BÓNG):
+  </text>
+  <text x="40" y="452" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">
+    • <tspan font-weight="700" fill="#B91C1C">Tóc tẩy nhiều lần:</tspan> Lõi Cortex rỗng đạm, xốp cực cao.   • <tspan font-weight="700" fill="#B45309">Tóc chồng hóa chất:</tspan> Uốn + ép + nhuộm lặp khiến 1 sợi mang 3 cấp độ hư tổn.
+  </text>
+  <text x="40" y="473" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">
+    • <tspan font-weight="700" fill="#1D5B8C">Tóc cháy nhiệt (Bubble hair):</tspan> Khô cứng lợn cợn như nhựa cháy, không phục hồi lại nguyên vẹn — chỉ cắt bỏ dần.
+  </text>
+  <text x="40" y="494" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">
+    • <tspan font-weight="700" fill="#1F5E55">Tóc tích tụ khoáng/kim loại (Build-up):</tspan> Do dầu gội silicone đặc hoặc phủ bạc kim loại → dễ bốc khói nóng khi gặp Oxy/bột tẩy (phải Detox trước!).
+  </text>
+</svg>

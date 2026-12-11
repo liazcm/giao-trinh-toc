@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b6-t1 b6-d1">
+  <title id="b6-t1">Sơ đồ kỹ thuật gội đầu chuẩn salon: 5 vùng gội massage, kiểm soát nhiệt độ nước và lực ngón tay</title>
+  <desc id="b6-d1">Minh họa bản đồ 5 vùng gội massage trên da đầu kèm 3 vị trí hay sót hóa chất (viền trán, sau tai, hõm gáy), thang đo nhiệt độ nước chuẩn 37 đến 40 độ C và cách đặt phần thịt đầu ngón tay kết hợp tay chắn nước chống bắn.</desc>
+
+  <defs>
+    <marker id="arr-b6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+    <marker id="arr-b6-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D5B8C"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT GỘI ĐẦU &amp; XẢ HÓA CHẤT CHUẨN SALON (NHIỆT NƯỚC – LỰC TAY – 5 VÙNG GỘI)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Gội đúng kỹ thuật giúp làm sạch dầu bã, thư giãn da đầu, không ướt mặt/tai và xả sạch 100% cặn thuốc uốn/nhuộm.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: BẢN ĐỒ 5 VÙNG GỘI & 3 ĐIỂM HAY SÓT THUỐC ================= -->
+  <rect x="24" y="84" width="448" height="354" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">
+    A. BẢN ĐỒ 5 VÙNG GỘI &amp; 3 ĐIỂM HAY SÓT HÓA CHẤT
+  </text>
+
+  <!-- Hình đầu nhìn từ trên xuống tại bồn gội (tâm cx=152, cy=246) -->
+  <!-- Tai trái & phải -->
+  <ellipse cx="80" cy="248" rx="9" ry="18" fill="#EEF2F0" stroke="#64746F" stroke-width="1.5"/>
+  <ellipse cx="224" cy="248" rx="9" ry="18" fill="#EEF2F0" stroke="#64746F" stroke-width="1.5"/>
+  <!-- Mũi chỉ hướng trước mặt -->
+  <path d="M 142 158 Q 152 142 162 158" fill="#EEF2F0" stroke="#64746F" stroke-width="1.5"/>
+  <!-- Đầu -->
+  <ellipse cx="152" cy="246" rx="68" ry="88" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+
+  <!-- Vùng 1: Đường viền trán (đánh dấu đỏ dễ sót thuốc) -->
+  <path d="M 104 182 Q 152 160 200 182" fill="none" stroke="#B91C1C" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <circle cx="152" cy="174" r="10" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.8"/>
+  <text x="152" y="178" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">1</text>
+
+  <!-- Vùng 2: Thái dương 2 bên -->
+  <circle cx="102" cy="214" r="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.8"/>
+  <text x="102" y="218" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">2</text>
+  <circle cx="202" cy="214" r="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.8"/>
+  <text x="202" y="218" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">2</text>
+
+  <!-- Vùng 3: Đỉnh đầu (mũi tên đi tay xoắn ốc) -->
+  <circle cx="152" cy="242" r="24" fill="none" stroke="#1F5E55" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <circle cx="152" cy="242" r="11" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.8"/>
+  <text x="152" y="246" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">3</text>
+
+  <!-- Vùng 4: Sau 2 tai (điểm đỏ hay sót thuốc) -->
+  <circle cx="98" cy="274" r="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="98" y="278" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">4</text>
+  <circle cx="206" cy="274" r="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="206" y="278" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">4</text>
+
+  <!-- Vùng 5: Hõm gáy & Chẩm (điểm đỏ hay sót thuốc) -->
+  <ellipse cx="152" cy="314" rx="26" ry="13" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="152" y="318" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">5</text>
+
+  <!-- Chú giải 5 vùng bên phải hình đầu -->
+  <rect x="248" y="130" width="210" height="224" rx="8" fill="#FFFFFF" stroke="#D4DFDA" stroke-width="1.2"/>
+  <text x="260" y="150" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C2321">Thứ tự 5 vùng thao tác:</text>
+
+  <text x="260" y="172" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1F5E55">1. Viền trán:</tspan> Đi nhẹ, tay chắn nước</text>
+  <text x="272" y="187" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">không bắn mặt; hay sót thuốc nhuộm.</text>
+
+  <text x="260" y="208" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1D5B8C">2. Thái dương:</tspan> Day tròn êm ái giúp</text>
+  <text x="272" y="223" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">khách thả lỏng giảm căng đầu.</text>
+
+  <text x="260" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1F5E55">3. Đỉnh đầu:</tspan> Đi ziczac đều lực bằng</text>
+  <text x="272" y="259" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">10 đầu ngón tay làm sạch bã nhờn.</text>
+
+  <text x="260" y="280" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#B91C1C">4. Sau 2 tai (!):</tspan> Dễ đọng bọt và</text>
+  <text x="272" y="295" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">thuốc nhất — luôn vén xả kỹ.</text>
+
+  <text x="260" y="316" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#B91C1C">5. Hõm gáy (!):</tspan> Nâng nhẹ đầu khách</text>
+  <text x="272" y="331" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">bằng 1 tay để xả trôi sạch cặn thuốc.</text>
+
+  <rect x="40" y="368" width="418" height="56" rx="6" fill="#FEF2F2" stroke="#F4C2C2" stroke-width="1.2"/>
+  <text x="52" y="388" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">3 vùng ĐỎ dễ sót thuốc uốn/nhuộm nhất: (1) Viền trán • (4) Sau tai • (5) Hõm gáy</text>
+  <text x="52" y="407" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">Sót hóa chất ở 3 vùng này gây ngứa rát da đầu, gàu bong và bết mùi thuốc sau khi sấy.</text>
+
+  <!-- ================= PHẢI: NHIỆT ĐỘ NƯỚC & KỸ THUẬT ĐẶT NGÓN TAY ================= -->
+  <rect x="488" y="84" width="448" height="354" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="504" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1D5B8C">
+    B. THANG NHIỆT ĐỘ NƯỚC &amp; KỸ THUẬT LỰC NGÓN TAY
+  </text>
+
+  <!-- Thang đo nhiệt độ nước -->
+  <rect x="504" y="124" width="416" height="114" rx="8" fill="#FFFFFF" stroke="#D4DFDA" stroke-width="1.2"/>
+  <text x="518" y="144" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C2321">1. Thang nhiệt độ nước (Luôn thử lên mặt trong cổ tay trước):</text>
+
+  <!-- 3 đoạn thanh nhiệt -->
+  <rect x="518" y="156" width="118" height="30" rx="5" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.3"/>
+  <text x="577" y="175" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">&lt; 34°C (Lạnh)</text>
+
+  <rect x="642" y="156" width="144" height="30" rx="5" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.8"/>
+  <text x="714" y="175" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">37°C – 40°C (CHUẨN)</text>
+
+  <rect x="792" y="156" width="114" height="30" rx="5" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.3"/>
+  <text x="849" y="175" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">&gt; 42°C (Nóng!)</text>
+
+  <text x="518" y="205" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Gội thường: 37–40°C ấm vừa • Xả màu nhuộm: 34–37°C mát dịu.</text>
+  <text x="518" y="222" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#B91C1C">• Nước &gt; 42°C làm bỏng rát da đầu, khô tóc và nhanh phai màu.</text>
+
+  <!-- So sánh đặt ngón tay Đúng vs Sai -->
+  <rect x="504" y="250" width="202" height="174" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.5"/>
+  <text x="516" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">✓ ĐÚNG: Phần thịt ngón tay</text>
+  <!-- Hình ngón tay tiếp xúc góc 30-45 độ bằng phần thịt (finger pad) -->
+  <line x1="518" y1="342" x2="692" y2="342" stroke="#94A39D" stroke-width="2"/>
+  <path d="M 552 292 L 626 322 Q 642 330 634 340 Q 622 346 604 338 L 538 310 Z" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.8"/>
+  <!-- Móng cắt ngắn gọn -->
+  <path d="M 624 321 L 636 327 L 633 332 L 621 326 Z" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.2"/>
+  <!-- Vùng tiếp xúc thịt ngón -->
+  <ellipse cx="614" cy="340" rx="16" ry="4" fill="#1E6B45" opacity="0.45"/>
+  <text x="516" y="366" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Đặt phẳng đệm thịt đầu ngón.</text>
+  <text x="516" y="383" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Lực đi từ cổ tay đều, êm ái.</text>
+  <text x="516" y="400" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1E6B45" font-weight="600">→ Sạch dầu, không xước da.</text>
+
+  <rect x="718" y="250" width="202" height="174" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.5"/>
+  <text x="730" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">✕ SAI: Dựng móng tay cào</text>
+  <!-- Hình ngón tay dựng thẳng 90 độ cào xước da -->
+  <line x1="732" y1="342" x2="906" y2="342" stroke="#94A39D" stroke-width="2"/>
+  <path d="M 804 286 L 804 334 Q 814 342 824 334 L 824 286 Z" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+  <!-- Móng nhọn đâm xuống da -->
+  <polygon points="818,334 824,334 822,344" fill="#B91C1C"/>
+  <path d="M 808 345 L 832 345" stroke="#B91C1C" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="730" y="366" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Gây vết xước li ti trên da đầu.</text>
+  <text x="730" y="383" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Rối tóc, dễ rụng gãy sợi ẩm.</text>
+  <text x="730" y="400" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#B91C1C" font-weight="600">→ Gây rát bỏng khi vào thuốc!</text>
+
+  <!-- Khung ghi nhớ đáy -->
+  <rect x="24" y="452" width="912" height="52" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="474" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Kỹ thuật tay chắn nước (Shield hand): </tspan>Khi xịt vòi sen gần trán và tai, bàn tay không cầm vòi luôn đặt áp nhẹ dọc đường chân tóc làm tấm chắn
+  </text>
+  <text x="40" y="493" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    để điều hướng dòng nước chảy ngược về lòng bồn gội — tuyệt đối không để tia nước bắn thẳng vào mắt, mũi hay tai khách hàng.
+  </text>
+</svg>

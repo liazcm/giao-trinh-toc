@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="b4-t2 b4-d2">
+  <title id="b4-t2">Sơ đồ kỹ thuật cầm kéo cắt chuẩn, cầm máy sấy an toàn và quy trình khử trùng</title>
+  <desc id="b4-d2">Minh họa cấu tạo kéo cắt gồm lưỡi tĩnh, lưỡi động, trục ốc, đuôi tỳ ngón út và vị trí đặt 5 ngón tay chuẩn; bên phải minh họa góc cầm máy sấy xuôi chiều 45 độ, khoảng cách 15-20cm và 4 bước vệ sinh khử trùng dụng cụ.</desc>
+
+  <defs>
+    <marker id="arr-b4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+    <marker id="arr-b4-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D5B8C"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="515" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="513" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT CẦM KÉO CẮT, CẦM MÁY SẤY AN TOÀN &amp; QUY TRÌNH KHỬ TRÙNG DỤNG CỤ
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Cầm đúng dụng cụ giúp đường cắt thẳng không xô tóc, sấy không bỏng da đầu và hạn chế tối đa mỏi cổ tay.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: CẤU TẠO KÉO & VỊ TRÍ ĐẶT NGÓN TAY ================= -->
+  <rect x="24" y="84" width="464" height="314" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">
+    A. CẤU TẠO KÉO CẮT &amp; VỊ TRÍ 5 NGÓN TAY CHUẨN
+  </text>
+
+  <!-- Vẽ cây kéo cắt chuẩn nằm ngang (mũi bên trái, chuôi bên phải) -->
+  <!-- Lưỡi tĩnh (trên - Still blade) -->
+  <path d="M 62 214 L 222 204 L 318 202" fill="none" stroke="#1F5E55" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 62 214 L 222 204 L 318 202" fill="none" stroke="#E8F3F0" stroke-width="3" stroke-linecap="round"/>
+  <!-- Lỗ ngón áp út (trên) -->
+  <ellipse cx="344" cy="200" rx="22" ry="16" fill="#E8F3F0" stroke="#1F5E55" stroke-width="3"/>
+  <!-- Đuôi tỳ ngón út (Tang) -->
+  <path d="M 366 198 Q 392 196 404 184" fill="none" stroke="#1F5E55" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Lưỡi động (dưới - Moving blade) -->
+  <path d="M 78 242 L 222 214 L 312 246" fill="none" stroke="#1D5B8C" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 78 242 L 222 214 L 312 246" fill="none" stroke="#EAF2F8" stroke-width="3" stroke-linecap="round"/>
+  <!-- Lỗ ngón cái (dưới) -->
+  <ellipse cx="336" cy="256" rx="22" ry="16" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="3"/>
+
+  <!-- Trục vít (Pivot) -->
+  <circle cx="222" cy="209" r="7" fill="#1C2321"/>
+  <circle cx="222" cy="209" r="2.8" fill="#FFFFFF"/>
+
+  <!-- Mũi tên chỉ chuyển động duy nhất của lưỡi động -->
+  <path d="M 336 280 Q 336 300 322 308" fill="none" stroke="#1D5B8C" stroke-width="1.8" marker-start="url(#arr-b4-blue)" marker-end="url(#arr-b4-blue)"/>
+
+  <!-- Chú thích trực tiếp các bộ phận kéo -->
+  <!-- 1. Still blade -->
+  <line x1="126" y1="204" x2="126" y2="156" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="42" y="138" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Lưỡi tĩnh (Still blade)</text>
+  <text x="42" y="153" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">Giữ ĐỨNG YÊN khi cắt.</text>
+
+  <!-- 2. Pivot -->
+  <line x1="222" y1="198" x2="222" y2="156" stroke="#1C2321" stroke-width="1.3"/>
+  <text x="196" y="138" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">Trục ốc (Pivot)</text>
+  <text x="196" y="153" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">Chỉnh độ êm lưỡi.</text>
+
+  <!-- 3. Tang -->
+  <line x1="398" y1="184" x2="398" y2="156" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="330" y="138" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Đuôi tỳ (Tang)</text>
+  <text x="330" y="153" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">Đỡ ngón út giữ thăng bằng.</text>
+
+  <!-- 4. Ngón áp út -->
+  <text x="344" y="204" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1F5E55">Áp út</text>
+
+  <!-- 5. Ngón cái -->
+  <text x="336" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1D5B8C">Cái</text>
+
+  <!-- 6. Moving blade & giải thích -->
+  <line x1="126" y1="236" x2="126" y2="278" stroke="#1D5B8C" stroke-width="1.3"/>
+  <text x="42" y="294" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Lưỡi động (Moving blade)</text>
+  <text x="42" y="310" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">CHỈ NGÓN CÁI đóng/mở lưỡi này.</text>
+
+  <!-- Khung ghi nhớ kỹ thuật cầm kéo -->
+  <rect x="40" y="328" width="432" height="58" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="52" y="347" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">Điểm kiểm soát đặt ngón cái:</text>
+  <text x="52" y="364" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Đặt nông ngay đốt đầu tiên (vừa qua móng), KHÔNG đút sâu quá khớp gốc.</text>
+  <text x="52" y="379" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Ngón trỏ và ngón giữa đặt nhẹ dọc thân kéo để ổn định hướng đường cắt.</text>
+
+  <!-- ================= PHẢI: CẦM MÁY SẤY & KHOẢNG CÁCH NHIỆT ================= -->
+  <rect x="504" y="84" width="432" height="314" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="520" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1D5B8C">
+    B. GÓC CẦM MÁY SẤY &amp; KHOẢNG CÁCH NHIỆT AN TOÀN
+  </text>
+
+  <!-- Vẽ máy sấy nghiêng 45° hướng xuống tóc -->
+  <g transform="translate(556, 150)">
+    <!-- Thân máy sấy -->
+    <rect x="20" y="12" width="116" height="44" rx="14" fill="#EAF2F8" stroke="#1C2321" stroke-width="2"/>
+    <!-- Đầu mỏ vịt sấy -->
+    <polygon points="136,18 164,12 164,62 136,50" fill="#1D5B8C" stroke="#1C2321" stroke-width="1.8"/>
+    <!-- Lưới hút gió phía sau (vùng cảnh báo đỏ) -->
+    <rect x="10" y="16" width="14" height="36" rx="4" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+    <line x1="14" y1="22" x2="20" y2="22" stroke="#B91C1C" stroke-width="1.2"/>
+    <line x1="14" y1="30" x2="20" y2="30" stroke="#B91C1C" stroke-width="1.2"/>
+    <line x1="14" y1="38" x2="20" y2="38" stroke="#B91C1C" stroke-width="1.2"/>
+    <line x1="14" y1="46" x2="20" y2="46" stroke="#B91C1C" stroke-width="1.2"/>
+    <!-- Tay cầm máy sấy -->
+    <path d="M 64 56 L 52 118 Q 50 126 62 126 L 78 126 L 88 56 Z" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+    <!-- Dây gió thổi xuôi 45 độ -->
+    <line x1="172" y1="26" x2="240" y2="62" stroke="#1F5E55" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arr-b4)"/>
+    <line x1="172" y1="42" x2="236" y2="80" stroke="#1F5E55" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arr-b4)"/>
+    <line x1="172" y1="56" x2="228" y2="96" stroke="#1F5E55" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arr-b4)"/>
+    <!-- Tép tóc nhận gió xuôi biểu bì -->
+    <path d="M 244 48 Q 254 88 248 130" fill="none" stroke="#1C2321" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 254 52 Q 264 90 258 132" fill="none" stroke="#52605B" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Thước đo khoảng cách 15-20 cm -->
+    <line x1="168" y1="116" x2="242" y2="116" stroke="#1D5B8C" stroke-width="1.6" marker-start="url(#arr-b4-blue)" marker-end="url(#arr-b4-blue)"/>
+    <text x="205" y="134" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">15 – 20 cm</text>
+  </g>
+
+  <!-- Chú thích trên máy sấy -->
+  <line x1="566" y1="184" x2="532" y2="236" stroke="#B91C1C" stroke-width="1.3"/>
+  <text x="520" y="252" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">Cấm che lưới hút gió</text>
+  <text x="520" y="267" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Che tay gây quá nhiệt</text>
+  <text x="520" y="281" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">và cháy mô-tơ máy sấy.</text>
+
+  <text x="742" y="144" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">Hướng gió xuôi 45°</text>
+  <text x="742" y="159" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Thổi từ gốc xuống ngọn</text>
+  <text x="742" y="173" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">để khép vảy Cuticle.</text>
+
+  <!-- Khung ghi nhớ cầm lược & cổ tay -->
+  <rect x="520" y="328" width="400" height="58" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="532" y="347" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">Quy tắc cầm máy sấy &amp; lược:</text>
+  <text x="532" y="364" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Di chuyển máy sấy liên tục, không thổi cố định quá 3 giây tại 1 điểm.</text>
+  <text x="532" y="379" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Giữ cổ tay thẳng trục cánh tay, thả lỏng lực nắm khi cầm lược chải.</text>
+
+  <!-- ================= HÀNG DƯỚI: QUY TRÌNH 4 BƯỚC KHỬ TRÙNG DỤNG CỤ ================= -->
+  <rect x="24" y="412" width="912" height="86" rx="10" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="40" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1F5E55">
+    C. QUY TRÌNH 4 BƯỚC VỆ SINH &amp; KHỬ TRÙNG LƯỢC, KẸP, KÉO SAU MỖI LƯỢT KHÁCH
+  </text>
+
+  <!-- 4 ô ngang -->
+  <rect x="40" y="444" width="204" height="42" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="52" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">1. Gỡ sạch tóc bám</text>
+  <text x="52" y="477" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">Gỡ tóc trên lược, kẹp, bàn chải.</text>
+
+  <line x1="244" y1="465" x2="262" y2="465" stroke="#1F5E55" stroke-width="1.6" marker-end="url(#arr-b4)"/>
+
+  <rect x="266" y="444" width="204" height="42" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="278" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">2. Làm sạch (Cleaning)</text>
+  <text x="278" y="477" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">Rửa xà phòng sạch dầu &amp; thuốc.</text>
+
+  <line x1="470" y1="465" x2="488" y2="465" stroke="#1F5E55" stroke-width="1.6" marker-end="url(#arr-b4)"/>
+
+  <rect x="492" y="444" width="204" height="42" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="504" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">3. Khử trùng (Disinfection)</text>
+  <text x="504" y="477" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">Ngâm dung dịch / Cồn 70° / Tủ UV.</text>
+
+  <line x1="696" y1="465" x2="714" y2="465" stroke="#1F5E55" stroke-width="1.6" marker-end="url(#arr-b4)"/>
+
+  <rect x="718" y="444" width="202" height="42" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="730" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">4. Lau khô &amp; Cất kín</text>
+  <text x="730" y="477" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#52605B">Tra dầu trục kéo, cất khay sạch.</text>
+</svg>

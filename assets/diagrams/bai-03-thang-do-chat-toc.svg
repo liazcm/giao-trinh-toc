@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 534" role="img" aria-labelledby="b3-t1 b3-d1">
+  <title id="b3-t1">Sơ đồ thang đo độ xốp (Porosity) và độ đàn hồi (Elasticity) của sợi tóc</title>
+  <desc id="b3-d1">Biểu đồ kỹ thuật so sánh 3 mức độ xốp của lớp biểu bì Cuticle (Thấp, Trung bình, Cao) và 3 mức độ đàn hồi khi kéo thử sợi tóc ẩm (Tốt, Trung bình, Yếu) kèm hướng xử lý hóa chất tại salon.</desc>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="534" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="532" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    THANG ĐO KỸ THUẬT: ĐỘ XỐP (POROSITY) &amp; ĐỘ ĐÀN HỒI (ELASTICITY) CỦA TÓC
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Luôn kiểm tra đủ 2 chỉ số này ở cả chân, thân và ngọn tóc trước khi chọn nồng độ thuốc uốn, duỗi hoặc nhuộm.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= CỘT TRÁI: ĐỘ XỐP (POROSITY) ================= -->
+  <rect x="24" y="84" width="448" height="354" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">
+    A. THANG ĐO ĐỘ XỐP (POROSITY — ĐỘ MỞ VẢY CUTICLE)
+  </text>
+
+  <!-- Mức 1: Xốp thấp -->
+  <rect x="40" y="122" width="416" height="94" rx="8" fill="#FFFFFF" stroke="#1D5B8C" stroke-width="1.4"/>
+  <!-- Minh họa sợi tóc vảy khép kín phẳng -->
+  <rect x="52" y="144" width="128" height="22" rx="11" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="2"/>
+  <line x1="74" y1="145" x2="82" y2="165" stroke="#1D5B8C" stroke-width="1.2"/>
+  <line x1="98" y1="145" x2="106" y2="165" stroke="#1D5B8C" stroke-width="1.2"/>
+  <line x1="122" y1="145" x2="130" y2="165" stroke="#1D5B8C" stroke-width="1.2"/>
+  <line x1="146" y1="145" x2="154" y2="165" stroke="#1D5B8C" stroke-width="1.2"/>
+  <text x="116" y="186" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#1D5B8C">Vảy xếp kín, trơn</text>
+  <text x="116" y="201" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">(Tóc nguyên bản khỏe)</text>
+
+  <text x="194" y="143" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#1D5B8C">1. Độ xốp thấp (Low Porosity)</text>
+  <text x="194" y="162" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Giọt nước đọng lâu, lâu ướt khi xịt.</text>
+  <text x="194" y="179" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Khó ngấm thuốc uốn, nhuộm lâu lên.</text>
+  <text x="194" y="198" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="600" fill="#1D5B8C">→ Dùng thuốc khỏe, chia tép mỏng vừa.</text>
+
+  <!-- Mức 2: Xốp trung bình -->
+  <rect x="40" y="226" width="416" height="94" rx="8" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.4"/>
+  <!-- Minh họa sợi tóc vảy hơi mở đều -->
+  <rect x="52" y="248" width="128" height="22" rx="9" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.8"/>
+  <path d="M 70 248 L 78 242 M 94 248 L 102 242 M 118 248 L 126 242 M 142 248 L 150 242" stroke="#1E6B45" stroke-width="1.4"/>
+  <path d="M 70 270 L 78 276 M 94 270 L 102 276 M 118 270 L 126 276 M 142 270 L 150 276" stroke="#1E6B45" stroke-width="1.4"/>
+  <text x="116" y="292" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#1E6B45">Vảy mở nhẹ, đều</text>
+  <text x="116" y="307" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">(Tóc chuẩn dễ làm)</text>
+
+  <text x="194" y="247" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#1E6B45">2. Độ xốp trung bình (Normal)</text>
+  <text x="194" y="266" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Thấm ẩm đều, mềm vừa phải.</text>
+  <text x="194" y="283" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Ăn thuốc ổn định, giữ màu/sóng tốt.</text>
+  <text x="194" y="302" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="600" fill="#1E6B45">→ Dùng công thức tiêu chuẩn của hãng.</text>
+
+  <!-- Mức 3: Xốp cao -->
+  <rect x="40" y="330" width="416" height="96" rx="8" fill="#FFFDF8" stroke="#B91C1C" stroke-width="1.5"/>
+  <!-- Minh họa sợi tóc vảy dựng xù & rỗ -->
+  <rect x="52" y="352" width="128" height="22" rx="6" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6" stroke-dasharray="6,3"/>
+  <path d="M 68 352 L 80 341 M 92 352 L 104 341 M 116 352 L 128 341 M 140 352 L 152 341" stroke="#B91C1C" stroke-width="1.6"/>
+  <path d="M 68 374 L 80 385 M 92 374 L 104 385 M 116 374 L 128 385 M 140 374 L 152 385" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="116" y="400" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#B91C1C">Vảy mở rộng, xù nhám</text>
+  <text x="116" y="415" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">(Tóc tẩy / hóa chất nhiều)</text>
+
+  <text x="194" y="351" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#B91C1C">3. Độ xốp cao (High Porosity)</text>
+  <text x="194" y="370" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Hút nước/thuốc rất nhanh, dễ sẫm màu.</text>
+  <text x="194" y="387" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Mau khô xơ, nhanh tụt màu nhuộm.</text>
+  <text x="194" y="406" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="600" fill="#B91C1C">→ Hạ nồng độ thuốc, bôi dưỡng đệm ngọn.</text>
+
+  <!-- ================= CỘT PHẢI: ĐỘ ĐÀN HỒI (ELASTICITY) ================= -->
+  <rect x="488" y="84" width="448" height="354" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="504" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1D5B8C">
+    B. THANG ĐO ĐỘ ĐÀN HỒI (ELASTICITY — KÉO TÓC ẨM)
+  </text>
+
+  <!-- Đàn hồi Tốt -->
+  <rect x="504" y="122" width="416" height="94" rx="8" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.4"/>
+  <text x="518" y="143" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#1E6B45">1. Đàn hồi tốt (Tóc khỏe — An toàn làm hóa chất)</text>
+  <!-- Thanh thước kéo giãn -->
+  <line x1="520" y1="164" x2="640" y2="164" stroke="#1C2321" stroke-width="2.5"/>
+  <line x1="640" y1="164" x2="700" y2="164" stroke="#1E6B45" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <circle cx="520" cy="164" r="4" fill="#1C2321"/>
+  <circle cx="640" cy="164" r="4" fill="#1C2321"/>
+  <circle cx="700" cy="164" r="4" fill="#1E6B45"/>
+  <text x="714" y="168" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1E6B45">Giãn 30–50% rồi co về</text>
+  <text x="518" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">Cortex còn chắc: chịu được uốn nóng/lạnh, duỗi và nâng tông chuẩn.</text>
+  <text x="518" y="207" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#52605B">Khi thả tay, sợi tóc bật gọn về chiều dài ban đầu không xoăn vặn.</text>
+
+  <!-- Đàn hồi Trung bình -->
+  <rect x="504" y="226" width="416" height="94" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+  <text x="518" y="247" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#B45309">2. Đàn hồi trung bình (Đã qua hóa chất — Cần kiểm soát)</text>
+  <line x1="520" y1="268" x2="640" y2="268" stroke="#1C2321" stroke-width="2.2"/>
+  <line x1="640" y1="268" x2="682" y2="268" stroke="#B45309" stroke-width="2.2" stroke-dasharray="4,3"/>
+  <circle cx="520" cy="268" r="4" fill="#1C2321"/>
+  <circle cx="640" cy="268" r="4" fill="#1C2321"/>
+  <circle cx="682" cy="268" r="4" fill="#B45309"/>
+  <text x="696" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B45309">Giãn ~20–30%, co lại chậm</text>
+  <text x="518" y="295" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">Dùng thuốc nồng độ trung bình/yếu, kiểm tra mềm hóa mỗi 5 phút.</text>
+  <text x="518" y="311" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#52605B">Tách riêng công thức phần chân khỏe và phần ngọn yếu hơn.</text>
+
+  <!-- Đàn hồi Yếu / Đứt -->
+  <rect x="504" y="330" width="416" height="96" rx="8" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="518" y="351" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#B91C1C">3. Đàn hồi yếu / Nhũn (Cảnh báo ĐỎ — Không dùng thuốc mạnh)</text>
+  <path d="M 520 372 L 624 372 Q 634 366 644 372 T 664 372" fill="none" stroke="#B91C1C" stroke-width="2.2"/>
+  <line x1="676" y1="364" x2="684" y2="380" stroke="#B91C1C" stroke-width="2"/>
+  <path d="M 688 372 L 716 372" stroke="#B91C1C" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="726" y="376" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C">Nhão / Đứt ngay</text>
+  <text x="518" y="399" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">Kéo nhẹ là giãn nhão không hồi lại hoặc đứt phựt, đầu sợi xoăn tít.</text>
+  <text x="518" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C">→ Từ chối tẩy/uốn mạnh; ưu tiên cắt tỉa ngọn hư &amp; phục hồi trước.</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="452" width="912" height="64" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="476" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Lưu ý quan trọng: </tspan>Trên cùng 1 mái tóc thường có 2–3 chất tóc khác nhau (chân xốp thấp khỏe, thân xốp trung bình, ngọn xốp cao yếu).
+  </text>
+  <text x="40" y="498" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    Luôn kiểm tra đủ cả 3 khúc chân – thân – ngọn để tách riêng nồng độ thuốc và thời gian ủ an toàn.
+  </text>
+</svg>

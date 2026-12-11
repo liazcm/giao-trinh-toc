@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b25-t1 b25-d1">
+  <title id="b25-t1">Sơ đồ kỹ thuật tẩy tóc an toàn và xử lý tóc loang 2–3 khúc màu (cân bằng nền &amp; bù sắc)</title>
+  <desc id="b25-d1">Minh họa nguyên tắc tẩy tóc an toàn bảo vệ da đầu (cách chân 1 cm, Oxy 6%, tỷ lệ chuẩn, giấy bạc) và quy trình xử lý tóc loang 3 khúc (chân đen Level 3, thân cam Level 6, ngọn vàng sáng xốp cao Level 8-9) bằng tách bát thuốc và kỹ thuật bù sắc Pre-pigmentation.</desc>
+
+  <defs>
+    <marker id="arr-b25" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    XỬ LÝ NỀN NÂNG CAO: TẨY TÓC AN TOÀN &amp; CÂN BẰNG TÓC LOANG 2–3 KHÚC MÀU
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Quy tắc an toàn tẩy tóc: Thà tẩy 2 lần êm với Oxy 6% + dưỡng nối cầu còn hơn tẩy 1 lần bạo bằng Oxy 12% gây đứt nát sợi!
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: TẨY TÓC AN TOÀN ================= -->
+  <rect x="24" y="84" width="430" height="348" rx="10" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.5"/>
+  <rect x="24" y="84" width="430" height="38" rx="10" fill="#FEE2E2"/>
+  <rect x="24" y="112" width="430" height="10" fill="#FEE2E2"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#B91C1C">
+    A. 5 QUY TẮC TẨY TÓC AN TOÀN (BẢO VỆ DA ĐẦU &amp; LÕI TÓC)
+  </text>
+
+  <rect x="40" y="136" width="398" height="282" rx="8" fill="#FFFFFF" stroke="#F4C2C2"/>
+  <text x="54" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">1. Không gội sạch trước khi tẩy &amp; Bôi dầu bảo vệ da đầu</text>
+  <text x="66" y="174" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Giữ lớp dầu tự nhiên bảo vệ da; kiểm tra Đèn Đỏ Bài 3.</text>
+
+  <text x="54" y="198" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">2. Chọn Oxy thấp (Oxy 6% cho thân, 3%–6% cho chân)</text>
+  <text x="66" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Tỷ lệ chuẩn 1 Bột tẩy : 2 Oxy + 5% Bond Builder nối cầu.</text>
+
+  <text x="54" y="238" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">3. Tách lượt chuẩn: Thân cách chân 1–1.5 cm trước 20–30p</text>
+  <text x="66" y="254" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Chỉ vào chân sau bằng Oxy 3–6% (tránh bỏng rát &amp; rực gốc).</text>
+
+  <text x="54" y="278" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">4. Chia tép thật mỏng 0.5 cm &amp; đắp đầy thuốc (không khô)</text>
+  <text x="66" y="294" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Bột tẩy bị khô sẽ ngừng nâng sáng gây loang lổ da báo!</text>
+
+  <text x="54" y="318" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">5. Kiểm tra độ đàn hồi mỗi 10 phút — Tối đa 45p/lần tẩy</text>
+  <text x="66" y="334" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">Thấy sợi giãn nhão hoặc da đầu nóng rát → XẢ NGAY!</text>
+
+  <line x1="54" y1="350" x2="424" y2="350" stroke="#F4C2C2"/>
+  <text x="54" y="370" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1F5E55">Mốc nền cho màu thời trang phổ biến:</text>
+  <text x="54" y="388" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Nâu khói trầm / Xanh đen: Nền Lv 7–7.5 (1 lần tẩy nhẹ).</text>
+  <text x="54" y="405" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Khói sáng / Hồng Pastel / Bạch kim: Nền Lv 9–10 (2 lần).</text>
+
+  <!-- ================= PHẢI: SƠ ĐỒ XỬ LÝ TÓC LOANG 3 KHÚC MÀU ================= -->
+  <rect x="470" y="84" width="466" height="348" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="470" y="84" width="466" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="470" y="112" width="466" height="10" fill="#EAF2F8"/>
+  <text x="486" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. SƠ ĐỒ XỬ LÝ TÓC LOANG 3 KHÚC MÀU (VỀ CÙNG 1 MÀU LV 6)
+  </text>
+
+  <!-- Thanh 3 khúc màu trực quan -->
+  <rect x="486" y="136" width="434" height="108" rx="8" fill="#FFFFFF" stroke="#C5D8E8"/>
+  <text x="498" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1C2321">Ví dụ ca khó thực tế: Đưa mái tóc 3 khúc về Nâu lạnh Level 6 đồng nhất</text>
+
+  <!-- Khúc 1: Chân đen Lv 3 -->
+  <rect x="498" y="166" width="128" height="44" rx="4" fill="#292524"/>
+  <text x="562" y="185" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">Khúc 1: Chân đen</text>
+  <text x="562" y="201" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#E7E5E4">Lv 3 (Tự nhiên khỏe)</text>
+
+  <!-- Khúc 2: Thân cam Lv 6 -->
+  <rect x="630" y="166" width="136" height="44" rx="4" fill="#D97706"/>
+  <text x="698" y="185" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">Khúc 2: Thân cam</text>
+  <text x="698" y="201" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#FEF3C7">Lv 6 (Nhuộm cũ phai)</text>
+
+  <!-- Khúc 3: Ngọn vàng sáng xốp cao Lv 8–9 -->
+  <rect x="770" y="166" width="138" height="44" rx="4" fill="#FDE047" stroke="#CA8A04"/>
+  <text x="839" y="185" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Khúc 3: Ngọn vàng</text>
+  <text x="839" y="201" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#713F12">Lv 8–9 (Xốp, mất sắc)</text>
+
+  <text x="498" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">✕ CẤM bôi chung 1 bát thuốc từ gốc tới ngọn (ngọn sẽ xỉn xanh, chân bị tối!)</text>
+
+  <!-- Giải pháp 3 bát riêng -->
+  <rect x="486" y="254" width="434" height="164" rx="8" fill="#FFFFFF" stroke="#C5D5CE"/>
+  <text x="498" y="274" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Giải pháp tách bát thuốc chuẩn (Cân bằng nền + Bù sắc):</text>
+
+  <text x="498" y="296" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• <tspan font-weight="700" fill="#1C2321">Bát Khúc 1 (Chân Lv 3 → 6):</tspan> 7.1 + Mix Blue (5%) + Oxy 6%</text>
+  <text x="510" y="311" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">→ Nâng chân đen lên đúng Lv 6 nhờ nhiệt da đầu + Oxy 6%.</text>
+
+  <text x="498" y="332" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• <tspan font-weight="700" fill="#B45309">Bát Khúc 2 (Thân Lv 6 → 6):</tspan> 6.1 + Mix Blue (8%) + Oxy 3%</text>
+  <text x="510" y="347" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">→ Giữ nguyên độ sáng Lv 6, khử sạch ánh cam bằng Oxy 3%.</text>
+
+  <text x="498" y="368" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• <tspan font-weight="700" fill="#1D5B8C">Bát Khúc 3 (Ngọn Lv 9 → 6):</tspan> BÙ SẮC (thêm 20% nâu ấm 6.3/6.0)</text>
+  <text x="510" y="383" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">+ 6.1 + Oxy 3% (vào sau cùng 15p để không bị xỉn ám xanh rêu!).</text>
+
+  <text x="498" y="408" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#1E6B45">✓ Cả 3 khúc gặp nhau đồng nhất tại đúng Level 6 sang trọng!</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="448" width="912" height="54" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="470" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Bí mật kỹ thuật Bù sắc (Pre-pigmentation): </tspan>Tóc tẩy Lv 9–10 chỉ còn hạt vàng (mất hết Đỏ và Cam) — nếu hạ thẳng về Nâu lạnh Lv 5–6
+  </text>
+  <text x="40" y="489" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    mà không bù lại nền ấm (.3/.4 hoặc .0), ánh xanh tro trong thuốc gặp nền vàng sẽ lập tức biến thành MÀU XANH RÊU BẨN (Vàng + Xanh dương = Xanh lá)!
+  </text>
+</svg>

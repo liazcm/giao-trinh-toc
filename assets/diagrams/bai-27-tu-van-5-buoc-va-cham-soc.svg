@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" role="img" aria-labelledby="b27-t1 b27-d1">
+  <title id="b27-t1">Sơ đồ quy trình tư vấn khách hàng toàn diện 5 bước và lộ trình chăm sóc sau làm</title>
+  <desc id="b27-d1">Minh họa quy trình tư vấn chuyên nghiệp 5 bước tại salon (Lắng nghe, Chẩn đoán, Đề xuất minh bạch 2 phương án, Xác nhận giới hạn kỹ thuật, Hậu mãi chăm sóc) cùng lịch chăm sóc tại nhà 48 giờ đầu và định kỳ giúp xây tệp khách trung thành.</desc>
+
+  <defs>
+    <marker id="arr-b27" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="510" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="508" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    QUY TRÌNH TƯ VẤN KHÁCH HÀNG 5 BƯỚC &amp; BẢN ĐỒ CHĂM SÓC SAU DỊCH VỤ
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Tư vấn giỏi không phải là "bán gói đắt nhất" — mà là chọn đúng giải pháp hợp gương mặt, chất tóc, ngân sách và giữ khách quay lại lâu dài.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: QUY TRÌNH TƯ VẤN 5 BƯỚC ================= -->
+  <text x="24" y="92" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#52605B">
+    A. QUY TRÌNH TƯ VẤN CHUYÊN NGHIỆP 5 BƯỚC TRƯỚC KHI BẮT ĐẦU DỊCH VỤ (5–7 PHÚT)
+  </text>
+
+  <!-- 5 thẻ ngang (w=166, gap=20 -> 24..934) -->
+  <!-- B1 -->
+  <rect x="24" y="106" width="166" height="190" rx="8" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="34" y="116" width="64" height="20" rx="4" fill="#1F5E55"/>
+  <text x="66" y="130" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">BƯỚC 1</text>
+  <text x="34" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Lắng nghe &amp; Hỏi</text>
+  <text x="34" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Mong muốn kiểu/màu?</text>
+  <text x="34" y="193" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Nghề nghiệp &amp; thói</text>
+  <text x="42" y="207" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">quen tự sấy ở nhà?</text>
+  <text x="34" y="224" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Có hay buộc tóc hay</text>
+  <text x="42" y="238" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">đội mũ bảo hiểm?</text>
+  <text x="34" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1F5E55">Lắng nghe 70%, nói 30%!</text>
+
+  <line x1="190" y1="200" x2="206" y2="200" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b27)"/>
+
+  <!-- B2 -->
+  <rect x="210" y="106" width="166" height="190" rx="8" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="220" y="116" width="64" height="20" rx="4" fill="#1D5B8C"/>
+  <text x="252" y="130" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">BƯỚC 2</text>
+  <text x="220" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Chẩn đoán thật</text>
+  <text x="220" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Soi dáng mặt &amp; xoáy.</text>
+  <text x="220" y="193" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Kiểm tra độ xốp, độ</text>
+  <text x="228" y="207" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">đàn hồi đủ 3 khúc.</text>
+  <text x="220" y="224" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Hỏi lịch sử nhuộm</text>
+  <text x="228" y="238" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">đen/tẩy 12 tháng qua.</text>
+  <text x="220" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1D5B8C">Chẩn đoán bằng tay &amp; mắt.</text>
+
+  <line x1="376" y1="200" x2="392" y2="200" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b27)"/>
+
+  <!-- B3 -->
+  <rect x="396" y="106" width="166" height="190" rx="8" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="406" y="116" width="64" height="20" rx="4" fill="#B45309"/>
+  <text x="438" y="130" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">BƯỚC 3</text>
+  <text x="406" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Đề xuất &amp; Báo giá</text>
+  <text x="406" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Đưa 2 lựa chọn rõ:</text>
+  <text x="414" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">(Tiêu chuẩn / Phục hồi).</text>
+  <text x="406" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Báo giá trọn gói minh</text>
+  <text x="414" y="224" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">bạch + thời gian làm.</text>
+  <text x="406" y="243" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Không ép mua thêm!</text>
+  <text x="406" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B45309">Minh bạch trước khi làm!</text>
+
+  <line x1="562" y1="200" x2="578" y2="200" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b27)"/>
+
+  <!-- B4 -->
+  <rect x="582" y="106" width="166" height="190" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.6"/>
+  <rect x="592" y="116" width="64" height="20" rx="4" fill="#B91C1C"/>
+  <text x="624" y="130" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">BƯỚC 4</text>
+  <text x="592" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Chốt kỳ vọng thật</text>
+  <text x="592" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Nói trước giới hạn:</text>
+  <text x="600" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">màu tẩy sẽ phai sau 3–4</text>
+  <text x="600" y="205" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">tuần; sóng lơi cần sấy</text>
+  <text x="600" y="219" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">xoắn tay nhẹ.</text>
+  <text x="592" y="238" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Chỉ rõ độ dài cắt bỏ.</text>
+  <text x="592" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">Nói thật trước, không hứa ẩu!</text>
+
+  <line x1="748" y1="200" x2="764" y2="200" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b27)"/>
+
+  <!-- B5 -->
+  <rect x="768" y="106" width="168" height="190" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="778" y="116" width="64" height="20" rx="4" fill="#1E6B45"/>
+  <text x="810" y="130" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">BƯỚC 5</text>
+  <text x="778" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Chăm sóc &amp; Hậu mãi</text>
+  <text x="778" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Dạy khách tự sấy tại</text>
+  <text x="786" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">ghế trong 1 phút.</text>
+  <text x="778" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Nhắn hỏi thăm sau 3–7</text>
+  <text x="786" y="224" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">ngày (chỉnh bảo hành).</text>
+  <text x="778" y="243" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">• Lưu hồ sơ công thức.</text>
+  <text x="778" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1E6B45">Xây tệp khách quay lại!</text>
+
+  <!-- ================= HÀNG 2: BẢN ĐỒ CHĂM SÓC SAU LÀM CHO KHÁCH ================= -->
+  <rect x="24" y="316" width="912" height="176" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="40" y="340" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    B. HƯỚNG DẪN CHĂM SÓC TẠI NHÀ &amp; LỊCH BẢO DƯỠNG ĐỊNH KỲ (GỬI KHÁCH SAU KHI LÀM XONG)
+  </text>
+
+  <rect x="40" y="354" width="280" height="122" rx="8" fill="#FFFFFF" stroke="#B91C1C"/>
+  <text x="52" y="374" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">48 Giờ Vàng đầu tiên (Uốn/Duỗi/Nhuộm)</text>
+  <text x="52" y="394" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Không gội đầu trong 48 giờ để cầu</text>
+  <text x="62" y="409" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">Disulfide &amp; hạt màu khóa ổn định.</text>
+  <text x="52" y="428" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Không buộc chun chặt, kẹp càng cua</text>
+  <text x="62" y="443" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">hay vén tai gãy nếp (với tóc duỗi).</text>
+  <text x="52" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">• Tránh đi bơi hồ Clo / đi biển nắng gắt.</text>
+
+  <rect x="340" y="354" width="280" height="122" rx="8" fill="#FFFFFF" stroke="#1D5B8C"/>
+  <text x="352" y="374" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Chăm sóc hằng tuần tại nhà</text>
+  <text x="352" y="394" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Gội nước mát/ấm dịu (tránh nước</text>
+  <text x="362" y="409" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">nóng); ưu tiên dầu gội dịu ít Sulfate.</text>
+  <text x="352" y="428" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Thoa tinh dầu dưỡng ẩm ngọn &amp; sấy</text>
+  <text x="362" y="443" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">xuôi chiều (không để tóc ướt đi ngủ).</text>
+  <text x="352" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">• Tóc tẩy khói: dùng dầu gội tím 1–2 lần/tuần.</text>
+
+  <rect x="640" y="354" width="280" height="122" rx="8" fill="#FFFFFF" stroke="#1E6B45"/>
+  <text x="652" y="374" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">Lịch hẹn bảo dưỡng quay lại salon</text>
+  <text x="652" y="394" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cắt tỉa giữ phom / Mái: 4 – 6 tuần.</text>
+  <text x="652" y="413" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Dặm chân nhuộm / Phủ bạc: 4 – 6 tuần.</text>
+  <text x="652" y="432" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Phục hồi cấu trúc sâu: 4 – 8 tuần.</text>
+  <text x="652" y="451" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Làm mới uốn/duỗi chân: 4 – 6 tháng.</text>
+</svg>

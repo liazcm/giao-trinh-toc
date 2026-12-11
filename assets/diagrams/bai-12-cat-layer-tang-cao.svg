@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="b12-t1 b12-d1">
+  <title id="b12-t1">Sơ đồ kỹ thuật cắt tầng cao Layer cơ bản: Tầng đều 90 độ và Tầng dài 180 độ</title>
+  <desc id="b12-d1">So sánh hai cấu trúc Layer nền tảng gồm Tầng đều Uniform Layer 90 độ vuông góc mặt da đầu và Tầng dài Long Layer 135 đến 180 độ kéo về đỉnh đầu giúp giảm nặng thân trên nhưng giữ nguyên chiều dài đuôi tóc.</desc>
+
+  <defs>
+    <marker id="arr-b12-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D5B8C"/>
+    </marker>
+    <marker id="arr-b12-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="515" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="513" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    CẤU TRÚC CẮT TẦNG CAO LAYER CƠ BẢN (UNIFORM LAYER 90° &amp; LONG LAYER 180°)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Layer loại bỏ độ nặng (Remove Weight), giúp mái tóc bay nhẹ, chuyển động mềm mại và rất dễ uốn sóng lơi hoặc uốn cụp.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: UNIFORM LAYER 90° ================= -->
+  <rect x="24" y="84" width="448" height="354" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="24" y="112" width="448" height="10" fill="#EAF2F8"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    A. TẦNG ĐỀU (UNIFORM LAYER — GÓC NÂNG 90° VUÔNG GÓC)
+  </text>
+
+  <!-- Đầu nhìn nghiêng tâm cx=168, cy=258 -->
+  <ellipse cx="168" cy="256" rx="46" ry="54" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <path d="M 122 260 L 114 272 L 124 280" fill="#FFFFFF" stroke="#1C2321" stroke-width="1.8"/>
+  <line x1="154" y1="308" x2="154" y2="338" stroke="#64746F" stroke-width="2"/>
+  <line x1="186" y1="306" x2="186" y2="338" stroke="#64746F" stroke-width="2"/>
+
+  <!-- Các tia kéo vuông góc 90° đều xung quanh vòng hộp sọ (chiều dài sợi bằng nhau) -->
+  <line x1="168" y1="202" x2="168" y2="146" stroke="#1D5B8C" stroke-width="2.2" marker-end="url(#arr-b12-blue)"/>
+  <line x1="200" y1="216" x2="244" y2="176" stroke="#1D5B8C" stroke-width="2.2" marker-end="url(#arr-b12-blue)"/>
+  <line x1="214" y1="256" x2="270" y2="256" stroke="#1D5B8C" stroke-width="2.2" marker-end="url(#arr-b12-blue)"/>
+  <line x1="202" y1="294" x2="246" y2="332" stroke="#1D5B8C" stroke-width="2.2" marker-end="url(#arr-b12-blue)"/>
+
+  <!-- Đường bao mặt cắt đồng tâm tròn đều -->
+  <path d="M 136 150 Q 168 140 202 150 Q 254 170 274 224 Q 280 282 246 334" fill="none" stroke="#B45309" stroke-width="2.4" stroke-dasharray="6,3"/>
+
+  <!-- Nhãn chú thích bên phải hình A -->
+  <rect x="286" y="140" width="172" height="196" rx="8" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="298" y="160" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Đặc điểm hình khối:</text>
+  <text x="298" y="180" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• Mọi tép kéo vuông góc</text>
+  <text x="308" y="195" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">90° so với mặt da đầu.</text>
+  <text x="298" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• Dùng Đường dẫn di</text>
+  <text x="308" y="229" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">động (Traveling guide).</text>
+  <text x="298" y="248" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• Chiều dài sợi đều nhau</text>
+  <text x="308" y="263" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">chạy theo độ cong đầu.</text>
+  <line x1="298" y1="278" x2="446" y2="278" stroke="#E3E8E5" stroke-width="1"/>
+  <text x="298" y="297" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#B45309">Ứng dụng:</text>
+  <text x="298" y="313" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">Tóc ngắn tầng tròn, nền</text>
+  <text x="298" y="327" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">tóc uốn xoăn sóng đều.</text>
+
+  <text x="40" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Giảm trọng lượng tối đa và xóa hoàn toàn đường nặng ở đáy.</text>
+  <text x="40" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#52605B">• Lưu ý: Không nâng 90° quá sâu ở gáy nếu khách muốn giữ đuôi dày.</text>
+
+  <!-- ================= KHỐI PHẢI: LONG LAYER 135°–180° ================= -->
+  <rect x="488" y="84" width="448" height="354" rx="10" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="488" y="112" width="448" height="10" fill="#E8F3F0"/>
+  <text x="504" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    B. TẦNG DÀI (LONG LAYER — GÓC NÂNG 135°–180° VỀ ĐỈNH)
+  </text>
+
+  <!-- Đầu nhìn nghiêng tâm cx=624, cy=280 -->
+  <ellipse cx="624" cy="278" rx="44" ry="52" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <path d="M 580 282 L 572 294 L 582 302" fill="#FFFFFF" stroke="#1C2321" stroke-width="1.8"/>
+  <line x1="610" y1="328" x2="610" y2="352" stroke="#64746F" stroke-width="2"/>
+  <line x1="642" y1="326" x2="642" y2="352" stroke="#64746F" stroke-width="2"/>
+
+  <!-- Tất cả tép kéo dồn lên 1 đường cắt cố định trên đỉnh Apex (180°) -->
+  <line x1="624" y1="226" x2="624" y2="152" stroke="#1F5E55" stroke-width="2.5" marker-end="url(#arr-b12-teal)"/>
+  <line x1="654" y1="240" x2="628" y2="154" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b12-teal)"/>
+  <line x1="668" y1="278" x2="632" y2="154" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b12-teal)"/>
+  <line x1="656" y1="316" x2="636" y2="156" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b12-teal)"/>
+  <!-- Đường cắt cố định (Stationary Guide) ngang trên đỉnh -->
+  <line x1="590" y1="146" x2="664" y2="146" stroke="#B91C1C" stroke-width="3"/>
+  <text x="626" y="138" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">Đường cắt cố định 180°</text>
+
+  <!-- Đường cong rơi đổ tầng thanh thoát ở phía sau lưng -->
+  <path d="M 656 238 Q 702 272 688 352" fill="none" stroke="#1E6B45" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <path d="M 668 278 Q 716 310 704 388" fill="none" stroke="#1E6B45" stroke-width="2.2" stroke-dasharray="4,2"/>
+
+  <!-- Chú thích Khối B -->
+  <rect x="744" y="140" width="176" height="196" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="756" y="160" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Đặc điểm hình khối:</text>
+  <text x="756" y="180" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• Kéo các lớp dồn lên</text>
+  <text x="766" y="195" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">điểm chuẩn đỉnh (Apex).</text>
+  <text x="756" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• Lớp đỉnh ngắn nhất,</text>
+  <text x="766" y="229" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">lớp gáy dài nhất!</text>
+  <text x="756" y="248" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">• Rất an toàn: giữ được</text>
+  <text x="766" y="263" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">độ dài tổng thể mái tóc.</text>
+  <line x1="756" y1="278" x2="908" y2="278" stroke="#E3E8E5" stroke-width="1"/>
+  <text x="756" y="297" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#1F5E55">Ứng dụng tại VN:</text>
+  <text x="756" y="313" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">Layer nữ Hàn Quốc, nền</text>
+  <text x="756" y="327" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">uốn sóng lơi / cụp C.</text>
+
+  <text x="504" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Luôn cắt khung độ dài đáy (One-length/chữ U) TRƯỚC rồi mới nâng tầng.</text>
+  <text x="504" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#52605B">• Tóc mỏng/thưa: hạ góc xuống 135°–150° để phần đuôi không bị mỏng xơ.</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="452" width="912" height="48" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="481" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Nguyên tắc an toàn khi cắt Layer: </tspan>Chừa lại 2–3 cm cuối đường khung đáy nguyên vẹn (không cắt phạm vào đường viền) để đuôi tóc luôn có độ dày đẹp.
+  </text>
+</svg>

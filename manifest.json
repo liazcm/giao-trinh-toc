@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "Giáo Trình Nghề Tóc Chuyên Nghiệp",
+  "short_name": "Giáo Trình Tóc",
+  "description": "Giáo trình Nghề Tóc Cơ Bản đến Nâng Cao (10 Phần – 39 Bài kèm 46 sơ đồ kỹ thuật SVG) chuẩn thực hành salon Việt Nam, hỗ trợ cài đặt và học offline.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "lang": "vi",
+  "dir": "ltr",
+  "background_color": "#f4f6f4",
+  "theme_color": "#1f5e55",
+  "categories": ["education", "books", "lifestyle"],
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

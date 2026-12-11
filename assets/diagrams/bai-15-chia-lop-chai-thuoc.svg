@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" role="img" aria-labelledby="b15-t1 b15-d1">
+  <title id="b15-t1">Sơ đồ kỹ thuật chia lớp và chải thuốc uốn duỗi chuẩn xác (chừa chân 1–1.5 cm và tách khúc chất tóc)</title>
+  <desc id="b15-d1">Minh họa khoảng cách an toàn chừa chân tóc 1 đến 1.5 cm tránh gãy chân tóc và bỏng da đầu, kỹ thuật chải thấm đều 2 mặt tép tóc dày 1 cm, và trình tự vào thuốc theo vùng khỏe trước yếu sau trên tóc 2 đến 3 khúc.</desc>
+
+  <defs>
+    <marker id="arr-b15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="510" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="508" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT CHIA LỚP &amp; CHẢI THUỐC UỐN / DUỖI CHUẨN XÁC TẠI SALON
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Chải thuốc đúng kỹ thuật đảm bảo mềm hóa đồng đều từ trong ra ngoài, không gãy chân tóc và không làm cháy ngọn yếu.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: KHOẢNG CHỪA CHÂN & CHẢI 2 MẶT ================= -->
+  <rect x="24" y="84" width="454" height="346" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="454" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="112" width="454" height="10" fill="#E8F3F0"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    A. KHOẢNG AN TOÀN CHỪA CHÂN 1–1.5 CM &amp; CHẢI ĐỀU 2 MẶT
+  </text>
+
+  <!-- Minh họa sợi/tép tóc xuất phát từ da đầu bên trái kéo ngang sang phải -->
+  <rect x="40" y="138" width="422" height="162" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <!-- Đường da đầu đứng -->
+  <line x1="78" y1="154" x2="78" y2="278" stroke="#1C2321" stroke-width="3"/>
+  <text x="64" y="218" text-anchor="middle" transform="rotate(-90 64 218)" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1C2321">DA ĐẦU</text>
+
+  <!-- Vùng CẤM chạm thuốc 1–1.5 cm -->
+  <rect x="78" y="176" width="54" height="72" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <text x="105" y="169" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">1–1.5 cm</text>
+  <text x="105" y="214" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#B91C1C">CHỪA</text>
+  <text x="105" y="228" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#B91C1C">CHÂN</text>
+
+  <!-- Vùng chải thuốc đều 2 mặt trên thân tép dày 1 cm -->
+  <rect x="132" y="190" width="224" height="44" rx="4" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.8"/>
+  <!-- Lớp thuốc mặt trên & mặt dưới -->
+  <rect x="132" y="182" width="224" height="8" rx="3" fill="#1F5E55" opacity="0.75"/>
+  <rect x="132" y="234" width="224" height="8" rx="3" fill="#1F5E55" opacity="0.75"/>
+  <text x="244" y="216" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">Tép tóc dày 1.0 cm — Thấm đều 2 mặt</text>
+
+  <!-- Vùng ngọn yếu (nếu cần vào sau) -->
+  <rect x="356" y="190" width="90" height="44" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6" stroke-dasharray="4,2"/>
+  <text x="401" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B45309">Ngọn yếu</text>
+  <text x="401" y="224" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#B45309">(Vào sau/hạ nồng)</text>
+
+  <!-- Mũi tên chỉ hướng cọ tán -->
+  <line x1="150" y1="264" x2="340" y2="264" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b15)"/>
+  <text x="244" y="282" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#1F5E55">Chải mặt trên → Lật chải mặt dưới → Vuốt nhẹ lược răng thưa dàn đều</text>
+
+  <!-- Lý do tại sao phải chừa chân 1–1.5 cm -->
+  <rect x="40" y="312" width="422" height="104" rx="8" fill="#FEF7F7" stroke="#F4C2C2" stroke-width="1.2"/>
+  <text x="54" y="332" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">Tại sao TUYỆT ĐỐI cấm quét thuốc số 1 chạm da đầu?</text>
+  <text x="54" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">1. Gãy rụng chân tóc: Thuốc kiềm đọng sát chân làm sợi tóc gập góc 90°</text>
+  <text x="66" y="368" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">và đứt gãy đồng loạt ngay sát gốc sau 1–2 tuần.</text>
+  <text x="54" y="388" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">2. Bỏng rát &amp; kích ứng da đầu: Thuốc uốn/duỗi có pH kiềm mạnh 9–9.5.</text>
+  <text x="54" y="406" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">3. Rơi bết xẹp tóc: Chân tóc mất độ dựng tự nhiên, bết sát vào hộp sọ.</text>
+
+  <!-- ================= KHỐI PHẢI: TRÌNH TỰ CHẢI 4–6 KHU & XỬ LÝ 2 KHÚC TÓC ================= -->
+  <rect x="494" y="84" width="442" height="346" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="494" y="84" width="442" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="494" y="112" width="442" height="10" fill="#EAF2F8"/>
+  <text x="510" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. THỨ TỰ VÀO THUỐC CHUẨN (VÙNG KHỎE TRƯỚC – YẾU SAU)
+  </text>
+
+  <!-- Thứ tự theo vị trí trên đầu -->
+  <rect x="510" y="138" width="410" height="128" rx="8" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="524" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">1. Trình tự đi khu (Tổng thời gian vào thuốc &lt; 15 phút):</text>
+  <text x="524" y="179" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1F5E55">Ưu tiên 1 — Vùng gáy &amp; sau chẩm (K3, K4):</tspan> Tóc dày, sợi khỏe, nhiệt</text>
+  <text x="536" y="195" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">độ mát nhất → vào đầu tiên, chia tép ngang từ dưới gáy lên trên.</text>
+  <text x="524" y="216" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1D5B8C">Ưu tiên 2 — Hai bên mang tai (K1, K2):</tspan> Tóc thường mảnh hơn sau gáy.</text>
+  <text x="524" y="237" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#B45309">Ưu tiên 3 — Tóc con viền trán &amp; phần mái:</tspan> Mảnh nhất, rất nhanh mềm</text>
+  <text x="536" y="253" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">→ luôn vào cuối cùng (hoặc giảm nồng độ nhẹ hơn).</text>
+
+  <!-- Thứ tự theo khúc chất tóc -->
+  <rect x="510" y="278" width="410" height="138" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="524" y="298" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">2. Quy tắc vào thuốc trên tóc có 2 khúc chất tóc (Phổ biến nhất):</text>
+  <text x="524" y="319" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• <tspan font-weight="700">Lượt 1:</tspan> Chải thuốc khỏe vào khúc tóc nguyên bản (cách chân 1.5 cm</text>
+  <text x="536" y="335" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">đến hết ranh giới tóc cũ). Chờ khoảng 10–15 phút cho khúc khỏe mở.</text>
+  <text x="524" y="356" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• <tspan font-weight="700">Lượt 2:</tspan> Pha thuốc nồng độ yếu hơn (hoặc xịt ẩm + dưỡng đệm) rồi mới</text>
+  <text x="536" y="372" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">kéo xuống khúc ngọn yếu trong 5–8 phút cuối → cả 2 khúc đạt cùng lúc!</text>
+  <text x="524" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">✓ Tránh tuyệt đối lỗi: chân chưa mềm mà ngọn đã cháy nhũn!</text>
+
+  <!-- Khung ghi nhớ đáy -->
+  <rect x="24" y="446" width="912" height="48" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="475" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Mẹo định lượng thuốc: </tspan>Thuốc phủ đủ ướt trắng nhẹ đều cả 2 mặt tép (không thừa chảy nhỏ giọt xuống cổ, không thiếu khô ráp bên trong lõi tép).
+  </text>
+</svg>

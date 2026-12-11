@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b10-t1 b10-d1">
+  <title id="b10-t1">Sơ đồ kỹ thuật cắt đường ngang One-length (Bob bằng) góc nâng 0 độ và kiểm soát lực căng qua tai</title>
+  <desc id="b10-d1">Minh họa cấu trúc rơi tự nhiên 0 độ dồn về 1 đường trọng lượng đáy (Weight Line) với đường chia ngang từ gáy lên đỉnh, cùng so sánh kỹ thuật thả lỏng lực căng vùng vành tai để không bị hụt lỗ chỗ hai bên mang tai.</desc>
+
+  <defs>
+    <marker id="arr-b10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+    <marker id="arr-b10-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT CẮT ĐƯỜNG NGANG ONE-LENGTH (BOB BẰNG) — GÓC NÂNG 0°
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Mọi lớp tóc rơi tự nhiên góc 0° xuống cùng một đường chuẩn cố định (Stationary Guide) tạo đường viền đáy dày sắc nét.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: MẶT CẮT RƠI TỰ NHIÊN & CHIA LỚP NGANG ================= -->
+  <rect x="24" y="84" width="464" height="354" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="464" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="112" width="464" height="10" fill="#E8F3F0"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    A. CHIA LỚP NGANG &amp; MẶT CẮT ĐỒNG NHẤT 0° (WEIGHT LINE)
+  </text>
+
+  <!-- Hình 1: Nhìn từ sau gáy — Các lớp chia ngang song song -->
+  <text x="142" y="142" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">Chia lớp ngang từ gáy lên đỉnh</text>
+  <!-- Hình đầu sau & đường viền tóc Bob bằng -->
+  <ellipse cx="142" cy="212" rx="54" ry="60" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <line x1="122" y1="268" x2="122" y2="306" stroke="#64746F" stroke-width="2"/>
+  <line x1="162" y1="268" x2="162" y2="306" stroke="#64746F" stroke-width="2"/>
+  <!-- Các đường chia ngang song song (Horizontal Partings) -->
+  <line x1="94" y1="186" x2="190" y2="186" stroke="#1D5B8C" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="88" y1="212" x2="196" y2="212" stroke="#1D5B8C" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="92" y1="238" x2="192" y2="238" stroke="#1D5B8C" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="102" y1="258" x2="182" y2="258" stroke="#1F5E55" stroke-width="2"/>
+  <!-- Mái tóc đổ thẳng xuống đường viền cắt bằng -->
+  <line x1="88" y1="212" x2="88" y2="314" stroke="#1C2321" stroke-width="2.2"/>
+  <line x1="196" y1="212" x2="196" y2="314" stroke="#1C2321" stroke-width="2.2"/>
+  <!-- Đường viền đáy Weight Line sắc nét -->
+  <line x1="76" y1="314" x2="208" y2="314" stroke="#1F5E55" stroke-width="3.6"/>
+  <text x="142" y="334" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1F5E55">Đường chuẩn cố định (0°)</text>
+  <text x="142" y="349" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">Lớp 1 ở gáy dẫn cho mọi lớp trên</text>
+
+  <!-- Hình 2: Mặt cắt dọc cho thấy sợi trên dài hơn sợi dưới để chạm cùng 1 đáy -->
+  <text x="356" y="142" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">Mặt cắt dọc cấu trúc sợi</text>
+  <!-- Đường cong nửa đầu sau -->
+  <path d="M 314 166 Q 354 168 358 216 Q 356 254 334 274" fill="none" stroke="#1C2321" stroke-width="2.2"/>
+  <!-- Các sợi tóc từ gáy, chẩm, đỉnh đều rơi thẳng góc 0° tới y=314 -->
+  <line x1="334" y1="274" x2="334" y2="314" stroke="#1F5E55" stroke-width="2.2"/>
+  <line x1="354" y1="242" x2="354" y2="314" stroke="#1D5B8C" stroke-width="2.2"/>
+  <line x1="358" y1="208" x2="374" y2="314" stroke="#1D5B8C" stroke-width="2.2"/>
+  <line x1="338" y1="176" x2="390" y2="314" stroke="#B45309" stroke-width="2.2"/>
+  <!-- Đường trọng lượng đáy -->
+  <line x1="322" y1="314" x2="404" y2="314" stroke="#1F5E55" stroke-width="3.6"/>
+  <!-- Chú thích ngắn -->
+  <text x="364" y="334" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B45309">Sợi trên dài nhất</text>
+  <text x="364" y="349" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">Sợi gáy dưới ngắn nhất</text>
+
+  <!-- Khung mẹo cúi nhẹ đầu 10° -->
+  <rect x="40" y="366" width="432" height="58" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="52" y="385" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">Kỹ thuật tạo độ ôm tự nhiên (Bevel / Undercut ẩn):</text>
+  <text x="52" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Khi cắt lớp chuẩn đầu tiên ở gáy, mời khách cúi nhẹ đầu 10–15°; các lớp</text>
+  <text x="52" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">  trên cắt khi khách ngẩng thẳng → ngọn ngoài dài hơn 1–2 mm sẽ tự ôm cụp!</text>
+
+  <!-- ================= KHỐI PHẢI: KIỂM SOÁT LỰC CĂNG QUA VÀNH TAI ================= -->
+  <rect x="504" y="84" width="432" height="354" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <rect x="504" y="84" width="432" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="504" y="112" width="432" height="10" fill="#EAF2F8"/>
+  <text x="520" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. XỬ LÝ VÙNG VÀNH TAI (CHỐNG HỤT LỖ CHỖ HAI BÊN)
+  </text>
+
+  <!-- Ô 1: ĐÚNG — Không kéo căng qua tai -->
+  <rect x="520" y="134" width="400" height="134" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.5"/>
+  <text x="534" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">✓ ĐÚNG: Lực căng = 0 (Zero Tension) qua vành tai</text>
+  <!-- Hình tai nhô + sợi tóc phủ cong tự nhiên rồi mới cắt -->
+  <ellipse cx="576" cy="204" rx="11" ry="20" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.6"/>
+  <path d="M 556 168 L 556 244" stroke="#1C2321" stroke-width="2"/>
+  <path d="M 576 168 Q 594 202 586 244" fill="none" stroke="#1E6B45" stroke-width="2.8"/>
+  <path d="M 604 168 L 604 244" stroke="#1C2321" stroke-width="2"/>
+  <!-- Đường cắt thẳng đều -->
+  <line x1="544" y1="244" x2="620" y2="244" stroke="#1E6B45" stroke-width="3"/>
+
+  <text x="636" y="178" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Dùng sống lược hoặc 2 đầu ngón tay</text>
+  <text x="646" y="194" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">ấn nhẹ sát cổ/vai, KHÔNG kẹp kéo</text>
+  <text x="646" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">căng đè bẹp vành tai.</text>
+  <text x="636" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1E6B45">→ Khi thả ra, đường viền phẳng thẳng!</text>
+
+  <!-- Ô 2: SAI — Kéo căng đè tai gây hụt lỗ -->
+  <rect x="520" y="280" width="400" height="144" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.5"/>
+  <text x="534" y="300" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">✕ SAI: Kẹp kéo căng thẳng qua tai → Hụt lỗ ngay trên tai</text>
+  <!-- Hình tai đẩy bật tóc ngắn lên tạo vết khuyết -->
+  <ellipse cx="576" cy="350" rx="11" ry="20" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <path d="M 554 316 L 554 390" stroke="#1C2321" stroke-width="2"/>
+  <path d="M 576 316 Q 594 350 584 374" fill="none" stroke="#B91C1C" stroke-width="2.8"/>
+  <path d="M 604 316 L 604 390" stroke="#1C2321" stroke-width="2"/>
+  <!-- Đường viền bị lõm khuyết lên trên -->
+  <path d="M 544 390 L 566 390 Q 582 370 596 390 L 620 390" fill="none" stroke="#B91C1C" stroke-width="3"/>
+  <text x="582" y="408" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">Bị hụt lõm!</text>
+
+  <text x="636" y="324" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Kéo căng ép thẳng sợi tóc qua vành</text>
+  <text x="646" y="340" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">tai khi cắt; lúc thả tay, độ cong vành</text>
+  <text x="646" y="356" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">tai đội tóc nảy ngắn lên 0.5–1.5 cm.</text>
+  <text x="636" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C">→ Phải cắt ngắn toàn đầu để sửa!</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="452" width="912" height="50" rx="8" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="481" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Kiểm tra đối xứng bắt buộc: </tspan>Chải mượt hai bên mang tai về trước cằm/xương quai xanh rồi kẹp 2 tép đối xứng cạnh nhau — sai số cho phép &lt; 2 mm.
+  </text>
+</svg>

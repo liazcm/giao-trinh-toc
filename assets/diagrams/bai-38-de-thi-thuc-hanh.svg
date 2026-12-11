@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title-b38 desc-b38">
+  <title id="title-b38">Bản đồ 6 trạm thi thực hành tay nghề chuẩn salon và khung thời gian tiêu chuẩn</title>
+  <desc id="desc-b38">Sơ đồ 6 trạm thi thực hành gồm Trạm 1 Chia khu và bắt tép, Trạm 2 Gội và sấy phom tay, Trạm 3 Cắt hình khối nền tảng, Trạm 4 Hóa chất uốn duỗi, Trạm 5 Nhuộm và cân công thức, Trạm 6 Tư vấn và hấp phục hồi 3 tầng, kèm thanh quy tắc an toàn và dọn trạm 5S.</desc>
+
+  <!-- Nền trắng sạch -->
+  <rect x="0" y="0" width="960" height="560" rx="12" fill="#FFFFFF"/>
+
+  <!-- Tiêu đề -->
+  <text x="480" y="34" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#1C2321">BẢN ĐỒ 6 TRẠM THI THỰC HÀNH TAY NGHỀ CHUẨN SALON</text>
+  <text x="480" y="55" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="400" fill="#64746F">Hàng trên: Nền tảng &amp; Hình khối (Trạm 1–3) • Hàng dưới: Hóa chất, Phục hồi &amp; Tư vấn (Trạm 4–6)</text>
+
+  <!-- HÀNG TRÊN: TRẠM 1, 2, 3 (y=76..268) -->
+  <!-- Trạm 1 -->
+  <rect x="28" y="76" width="286" height="190" rx="10" fill="#E8F3F0" stroke="#1F5E55" stroke-width="2"/>
+  <rect x="28" y="76" width="286" height="36" rx="10" fill="#1F5E55"/>
+  <rect x="28" y="100" width="286" height="12" fill="#1F5E55"/>
+  <text x="44" y="100" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TRẠM 1: CHIA KHU &amp; BẮT TÉP</text>
+  <rect x="44" y="122" width="254" height="24" rx="6" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1"/>
+  <text x="171" y="138" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#1F5E55">Chuẩn: 4 khu ≤ 60s • 6 khu ≤ 90s</text>
+  <text x="44" y="168" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Đường chia thẳng sắc, không kéo rối</text>
+  <text x="44" y="189" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ 5 lớp ngang gáy dày đều 1,0 cm</text>
+  <text x="44" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Kẹp mỏ vịt gọn, không gãy chân tóc</text>
+  <text x="44" y="246" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64746F">Đối tượng: Đầu ma-nơ-canh tóc thật</text>
+
+  <!-- Trạm 2 -->
+  <rect x="337" y="76" width="286" height="190" rx="10" fill="#E8F3F0" stroke="#1F5E55" stroke-width="2"/>
+  <rect x="337" y="76" width="286" height="36" rx="10" fill="#1F5E55"/>
+  <rect x="337" y="100" width="286" height="12" fill="#1F5E55"/>
+  <text x="353" y="100" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TRẠM 2: GỘI CHUẨN &amp; SẤY PHOM</text>
+  <rect x="353" y="122" width="254" height="24" rx="6" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1"/>
+  <text x="480" y="138" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#1F5E55">Chuẩn: Gội ≤ 20p • Sấy tay ≤ 15p</text>
+  <text x="353" y="168" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Choàng 2 lớp kín cổ, nước 37–40°C</text>
+  <text x="353" y="189" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Gội bằng thịt ngón tay, không cào</text>
+  <text x="353" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Sấy chếch 45°, cách tóc 15–20 cm</text>
+  <text x="353" y="246" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64746F">Đối tượng: Mẫu thật (kiểm tra cảm giác)</text>
+
+  <!-- Trạm 3 -->
+  <rect x="646" y="76" width="286" height="190" rx="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="2"/>
+  <rect x="646" y="76" width="286" height="36" rx="10" fill="#1D5B8C"/>
+  <rect x="646" y="100" width="286" height="12" fill="#1D5B8C"/>
+  <text x="662" y="100" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TRẠM 3: CẮT HÌNH KHỐI CHUẨN</text>
+  <rect x="662" y="122" width="254" height="24" rx="6" fill="#FFFFFF" stroke="#1D5B8C" stroke-width="1"/>
+  <text x="789" y="138" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#1D5B8C">Chuẩn: ≤ 45 phút (cả sấy kiểm tra)</text>
+  <text x="662" y="168" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Bốc thăm: Bob 0° / 45° / Layer + Mái</text>
+  <text x="662" y="189" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Đối xứng trái – phải sai số ≤ 3 mm</text>
+  <text x="662" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Không hụt mang tai, sấy tự nhiên đạt</text>
+  <text x="662" y="246" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64746F">Đối tượng: Đầu ma-nơ-canh / Mẫu thật</text>
+
+  <!-- HÀNG DƯỚI: TRẠM 4, 5, 6 (y=286..476) -->
+  <!-- Trạm 4 -->
+  <rect x="28" y="286" width="286" height="190" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <rect x="28" y="286" width="286" height="36" rx="10" fill="#B45309"/>
+  <rect x="28" y="310" width="286" height="12" fill="#B45309"/>
+  <text x="44" y="310" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TRẠM 4: HÓA CHẤT UỐN – DUỖI</text>
+  <rect x="44" y="332" width="254" height="24" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="171" y="348" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Vào thuốc ≤ 15p • Trục / Là ≤ 40p</text>
+  <text x="44" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Chừa chân đều 1,5 cm, không dính da</text>
+  <text x="44" y="399" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Đọc đúng 3 dấu hiệu mềm hóa chuẩn</text>
+  <text x="44" y="420" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Giấy uốn phẳng ngọn • Là không gãy</text>
+  <text x="44" y="456" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64746F">Đối tượng: Đầu ma-nơ-canh / Mẫu thật</text>
+
+  <!-- Trạm 5 -->
+  <rect x="337" y="286" width="286" height="190" rx="10" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <rect x="337" y="286" width="286" height="36" rx="10" fill="#B45309"/>
+  <rect x="337" y="310" width="286" height="12" fill="#B45309"/>
+  <text x="353" y="310" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TRẠM 5: NHUỘM &amp; XỬ LÝ NỀN</text>
+  <rect x="353" y="332" width="254" height="24" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1"/>
+  <text x="480" y="348" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#B45309">Cân pha ≤ 5p • Vào thuốc ≤ 25p</text>
+  <text x="353" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Công thức đúng, cân sai số ≤ 1 gam</text>
+  <text x="353" y="399" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Đúng thứ tự thân–ngọn / phủ bạc</text>
+  <text x="353" y="420" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Lên màu đều, sạch viền, không rực chân</text>
+  <text x="353" y="456" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64746F">Đối tượng: Mẫu thật / Tép test chuẩn</text>
+
+  <!-- Trạm 6 -->
+  <rect x="646" y="286" width="286" height="190" rx="10" fill="#E9F6EF" stroke="#1E6B45" stroke-width="2"/>
+  <rect x="646" y="286" width="286" height="36" rx="10" fill="#1E6B45"/>
+  <rect x="646" y="310" width="286" height="12" fill="#1E6B45"/>
+  <text x="662" y="310" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TRẠM 6: TƯ VẤN &amp; PHỤC HỒI</text>
+  <rect x="662" y="332" width="254" height="24" rx="6" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1"/>
+  <text x="789" y="348" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#1E6B45">Tư vấn ≤ 7p • Hấp 3 tầng ≤ 35p</text>
+  <text x="662" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Đọc đúng cấp độ hư tổn &amp; báo giá rõ</text>
+  <text x="662" y="399" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Chải dưỡng cách chân 2 cm, nhiệt ≤ 45°C</text>
+  <text x="662" y="420" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">✓ Sấy kiểm chứng tóc mềm tơi, không bết</text>
+  <text x="662" y="456" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#64746F">Đối tượng: Mẫu thật (đóng vai khách)</text>
+
+  <!-- Thanh quy tắc bắt buộc mọi trạm -->
+  <rect x="28" y="492" width="904" height="52" rx="9" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="480" y="514" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">QUY TẮC BẮT BUỘC CHUNG CHO CẢ 6 TRẠM THI</text>
+  <text x="480" y="534" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" font-weight="500" fill="#1C2321">Bảo vệ khách trước khi chạm tay • Tự rà soát lỗi trước khi báo xong • Dọn sạch trạm 5S trong 3 phút cuối</text>
+</svg>

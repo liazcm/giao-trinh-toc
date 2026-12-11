@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1f5e55" id="meta-theme-color">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Giáo Trình Tóc">
+  <title>Giáo Trình Nghề Tóc Chuyên Nghiệp — Chuẩn thực hành salon Việt Nam</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/main.css">
+  <link rel="stylesheet" href="./styles/print.css">
+</head>
+<body>
+  <!-- Thanh điều khiển khi bật Chế độ xem Bản xuất PDF (bị ẩn khi in thật) -->
+  <div id="print-preview-bar" class="print-preview-bar no-print" role="region" aria-label="Điều khiển bản xuất PDF">
+    <div class="print-preview-left">
+      <span class="print-preview-title">Bản xem xuất PDF (chỉ nội dung học chính)</span>
+      <div class="print-scope-group" role="group" aria-label="Chọn phạm vi xuất PDF">
+        <button type="button" id="print-scope-current" class="print-scope-btn active">Bài hiện tại</button>
+        <button type="button" id="print-scope-authored" class="print-scope-btn">Các bài đã biên soạn</button>
+        <button type="button" id="print-scope-all" class="print-scope-btn">Toàn bộ lộ trình (39 bài)</button>
+      </div>
+    </div>
+    <div class="print-preview-actions">
+      <button type="button" id="trigger-print-btn" class="icon-btn primary">In / Lưu PDF</button>
+      <button type="button" id="close-print-preview-btn" class="icon-btn">Quay lại giao diện học</button>
+    </div>
+  </div>
+
+  <!-- Khung tài liệu sạch dành riêng cho xuất PDF -->
+  <main id="print-doc-container" class="print-doc-container" aria-label="Nội dung xuất PDF"></main>
+
+  <!-- Giao diện học Local Web chính -->
+  <div id="app-shell" class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Sidebar Mục lục bên trái -->
+    <aside id="sidebar" class="sidebar" aria-label="Mục lục giáo trình">
+      <div class="sidebar-header">
+        <div class="brand-row">
+          <div class="brand-identity">
+            <div class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="6" cy="18" r="3"></circle>
+                <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <div>
+              <h1 class="brand-title">Giáo trình Nghề Tóc</h1>
+              <p class="brand-subtitle">10 Phần • 39 Bài • Chuẩn Salon VN</p>
+            </div>
+          </div>
+          <button type="button" id="mobile-close-sidebar" class="mobile-close-btn" aria-label="Đóng mục lục">✕</button>
+        </div>
+
+        <!-- Tiến độ tổng quan -->
+        <div class="progress-box" aria-label="Tiến độ hoàn thành khóa học">
+          <div class="progress-meta">
+            <span class="progress-label" id="progress-text">0 / 39 bài đã hoàn thành</span>
+            <span class="progress-percent" id="progress-percent">0%</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar-role">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <div class="progress-sub">
+            <span id="authored-count">Đang tải...</span>
+            <span id="notes-count">0 bài có ghi chú</span>
+          </div>
+        </div>
+
+        <!-- Trạng thái dữ liệu Offline (PWA) -->
+        <div id="offline-status-badge" class="offline-status-badge no-print" role="status" aria-live="polite" hidden>
+          <span class="offline-status-dot" aria-hidden="true"></span>
+          <span id="offline-status-text">Đang lưu dữ liệu Offline...</span>
+        </div>
+      </div>
+
+      <!-- Thanh tìm kiếm nhanh -->
+      <div class="search-box">
+        <div class="search-input-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Tìm bài, từ khóa, thuật ngữ..."
+            autocomplete="off"
+            aria-label="Tìm kiếm nhanh bài học và thuật ngữ"
+          >
+          <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Xóa từ khóa tìm kiếm">✕</button>
+        </div>
+        <div id="search-status" class="search-status" aria-live="polite"></div>
+      </div>
+
+      <!-- Cây mục lục Phần -> Chương -> Bài -->
+      <nav id="nav-tree" class="nav-tree" aria-label="Danh sách phần, chương và bài học"></nav>
+    </aside>
+
+    <!-- Khu vực đọc bài chính -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="sidebar-toggle-btn" class="icon-btn" aria-label="Thu gọn hoặc mở mục lục" aria-expanded="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <span class="btn-label-desktop">Mục lục</span>
+          </button>
+          <div id="topbar-breadcrumb" class="breadcrumb">Phần 1 / Chương 1 / Bài 1</div>
+        </div>
+
+        <div class="topbar-actions">
+          <span id="topbar-offline-chip" class="topbar-offline-chip no-print" role="status" aria-live="polite" hidden>
+            <span class="offline-status-dot" aria-hidden="true"></span>
+            <span id="topbar-offline-text">Sẵn sàng học Offline</span>
+          </span>
+
+          <button type="button" id="install-app-btn" class="icon-btn install-app-btn no-print" title="Cài đặt ứng dụng lên màn hình chính để học offline" hidden>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span class="install-btn-label">Cài đặt App</span>
+          </button>
+
+          <button type="button" id="open-print-preview-btn" class="icon-btn" title="Xem bản in sạch và xuất PDF (chỉ nội dung học chính)">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span class="btn-label-desktop">Xuất PDF</span>
+          </button>
+
+          <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Chuyển đổi giao diện Sáng / Tối">
+            <span id="theme-icon" aria-hidden="true">☾</span>
+            <span id="theme-label" class="btn-label-desktop">Chế độ tối</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="reader-scroll" id="reader-scroll">
+        <article id="lesson-sheet" class="lesson-sheet" aria-live="polite"></article>
+
+        <!-- Điều hướng Bài trước / Bài tiếp theo -->
+        <nav class="lesson-pager" aria-label="Chuyển bài học">
+          <button type="button" id="prev-lesson-btn" class="pager-btn prev">
+            <span class="pager-dir">← Bài trước</span>
+            <span class="pager-title" id="prev-lesson-title">Đang tải...</span>
+          </button>
+          <button type="button" id="next-lesson-btn" class="pager-btn next">
+            <span class="pager-dir">Bài tiếp theo →</span>
+            <span class="pager-title" id="next-lesson-title">Đang tải...</span>
+          </button>
+        </nav>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal phóng to sơ đồ SVG -->
+  <div id="diagram-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-diagram-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-diagram-title" class="modal-title">Sơ đồ kỹ thuật</h2>
+        <button type="button" id="modal-close-btn" class="icon-btn" aria-label="Đóng cửa sổ phóng to">Đóng ✕</button>
+      </div>
+      <div class="modal-body">
+        <img id="modal-diagram-img" src="" alt="">
+      </div>
+      <div id="modal-diagram-caption" class="modal-caption"></div>
+    </div>
+  </div>
+
+  <!-- Modal hướng dẫn cài đặt PWA trên Safari iPhone/iPad -->
+  <div id="ios-install-modal" class="modal-overlay no-print" role="dialog" aria-modal="true" aria-labelledby="ios-install-title">
+    <div class="modal-dialog ios-install-dialog">
+      <div class="modal-header">
+        <h2 id="ios-install-title" class="modal-title">Cài đặt lên iPhone / iPad</h2>
+        <button type="button" id="ios-install-close-btn" class="icon-btn" aria-label="Đóng hướng dẫn cài đặt">Đóng ✕</button>
+      </div>
+      <div class="ios-install-body">
+        <p class="ios-install-lead">Trên Safari (iOS/iPadOS), bạn có thể thêm <strong>Giáo Trình Tóc</strong> ra màn hình chính để mở toàn màn hình và học offline mọi lúc:</p>
+        <ol class="ios-install-steps">
+          <li>Bấm biểu tượng <strong>Chia sẻ (Share)</strong> <span class="ios-share-glyph" aria-hidden="true">⎋</span> ở thanh công cụ phía dưới trình duyệt Safari.</li>
+          <li>Kéo xuống và chọn <strong>Thêm vào MH chính</strong> (<em>Add to Home Screen</em>).</li>
+          <li>Kiểm tra tên <strong>Giáo Trình Tóc</strong> rồi bấm <strong>Thêm</strong> ở góc trên bên phải.</li>
+        </ol>
+        <div class="ios-install-footer">
+          <button type="button" id="ios-install-ok-btn" class="icon-btn primary">Đã hiểu</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dữ liệu mục lục chuẩn (10 Phần → 10 Chương → 39 Bài) -->
+  <script src="./data/curriculum.js"></script>
+
+  <!-- Nội dung đầy đủ 39 bài học (Phần 1 → Phần 10) -->
+  <script src="./data/lessons/bai-01.js"></script>
+  <script src="./data/lessons/bai-02.js"></script>
+  <script src="./data/lessons/bai-03.js"></script>
+  <script src="./data/lessons/bai-04.js"></script>
+  <script src="./data/lessons/bai-05.js"></script>
+  <script src="./data/lessons/bai-06.js"></script>
+  <script src="./data/lessons/bai-07.js"></script>
+  <script src="./data/lessons/bai-08.js"></script>
+  <script src="./data/lessons/bai-09.js"></script>
+  <script src="./data/lessons/bai-10.js"></script>
+  <script src="./data/lessons/bai-11.js"></script>
+  <script src="./data/lessons/bai-12.js"></script>
+  <script src="./data/lessons/bai-13.js"></script>
+  <script src="./data/lessons/bai-14.js"></script>
+  <script src="./data/lessons/bai-15.js"></script>
+  <script src="./data/lessons/bai-16.js"></script>
+  <script src="./data/lessons/bai-17.js"></script>
+  <script src="./data/lessons/bai-18.js"></script>
+  <script src="./data/lessons/bai-19.js"></script>
+  <script src="./data/lessons/bai-20.js"></script>
+  <script src="./data/lessons/bai-21.js"></script>
+  <script src="./data/lessons/bai-22.js"></script>
+  <script src="./data/lessons/bai-23.js"></script>
+  <script src="./data/lessons/bai-24.js"></script>
+  <script src="./data/lessons/bai-25.js"></script>
+  <script src="./data/lessons/bai-26.js"></script>
+  <script src="./data/lessons/bai-27.js"></script>
+  <script src="./data/lessons/bai-28.js"></script>
+  <script src="./data/lessons/bai-29.js"></script>
+  <script src="./data/lessons/bai-30.js"></script>
+  <script src="./data/lessons/bai-31.js"></script>
+  <script src="./data/lessons/bai-32.js"></script>
+  <script src="./data/lessons/bai-33.js"></script>
+  <script src="./data/lessons/bai-34.js"></script>
+  <script src="./data/lessons/bai-35.js"></script>
+  <script src="./data/lessons/bai-36.js"></script>
+  <script src="./data/lessons/bai-37.js"></script>
+  <script src="./data/lessons/bai-38.js"></script>
+  <script src="./data/lessons/bai-39.js"></script>
+
+  <!-- Logic ứng dụng Local Web & PWA -->
+  <script src="./js/app.js"></script>
+</body>
+</html>

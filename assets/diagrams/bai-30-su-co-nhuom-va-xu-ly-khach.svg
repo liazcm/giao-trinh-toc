@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" role="img" aria-labelledby="b30-t1 b30-d1">
+  <title id="b30-t1">Sơ đồ phân tầng xử lý 5 sự cố màu nhuộm và quy trình 4 bước xử lý khi khách chưa hài lòng</title>
+  <desc id="b30-d1">Minh họa cách khắc phục 5 lỗi nhuộm phổ biến (lệch tông, loang khúc, rực chân, sập màu, bóc nền cũ) theo nguyên tắc từ nhẹ đến mạnh, kèm quy trình 4 bước L.A.S.T xử lý bình tĩnh và minh bạch với khách hàng.</desc>
+
+  <defs>
+    <marker id="arr-b30" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="525" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="523" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    PHÁC ĐỒ XỬ LÝ 5 SỰ CỐ MÀU NHUỘM &amp; QUY TRÌNH 4 BƯỚC ỨNG XỬ KHÁCH HÀNG
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nguyên tắc sửa màu: Luôn ưu tiên giải pháp ÍT TỔN HẠI NHẤT trước (Tắm màu → Nhuộm cân bằng Oxy 3% → Bóc màu êm có kiểm soát).
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: 5 SỰ CỐ MÀU & CÁCH SỬA ================= -->
+  <text x="24" y="92" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#52605B">
+    A. XỬ LÝ 5 LỖI NHUỘM &amp; NỀN THỰC CHIẾN TẠI SALON
+  </text>
+
+  <!-- 5 thẻ ngang nhỏ gọn (w=174, gap=10 -> 24..934) -->
+  <!-- Lỗi 1 -->
+  <rect x="24" y="104" width="174" height="202" rx="8" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.5"/>
+  <rect x="24" y="104" width="174" height="34" rx="8" fill="#EAF2F8"/>
+  <rect x="24" y="128" width="174" height="10" fill="#EAF2F8"/>
+  <text x="34" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">1. Lệch tông / Ám sắc</text>
+  <text x="34" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Lỗi hay gặp:</text>
+  <text x="34" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">Ám cam, vàng, đỏ hoặc</text>
+  <text x="34" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">ám xanh rêu trên ngọn.</text>
+  <line x1="34" y1="196" x2="188" y2="196" stroke="#D3E0EC"/>
+  <text x="34" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">Cách sửa êm:</text>
+  <text x="34" y="230" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">Dùng đúng màu đối</text>
+  <text x="34" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">xứng + dầu gội + Oxy</text>
+  <text x="34" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">3% tắm màu 3–8 phút</text>
+  <text x="34" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">ngay tại bồn gội.</text>
+
+  <!-- Lỗi 2 -->
+  <rect x="208" y="104" width="174" height="202" rx="8" fill="#FFFDF8" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="208" y="104" width="174" height="34" rx="8" fill="#FEF3C7"/>
+  <rect x="208" y="128" width="174" height="10" fill="#FEF3C7"/>
+  <text x="218" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">2. Rực chân (Hot roots)</text>
+  <text x="218" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Lỗi hay gặp:</text>
+  <text x="218" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">1.5 cm sát chân sáng</text>
+  <text x="218" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">chói vàng/cam hơn thân.</text>
+  <line x1="218" y1="196" x2="372" y2="196" stroke="#EDD7A8"/>
+  <text x="218" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Cách sửa êm:</text>
+  <text x="218" y="230" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">Pha màu mục tiêu tối</text>
+  <text x="218" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">hơn 1 Level + ít khử +</text>
+  <text x="218" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">Oxy 3% chấm đúng</text>
+  <text x="218" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">chân 10–15p rồi kéo mờ.</text>
+
+  <!-- Lỗi 3 -->
+  <rect x="392" y="104" width="174" height="202" rx="8" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.5"/>
+  <rect x="392" y="104" width="174" height="34" rx="8" fill="#E8F3F0"/>
+  <rect x="392" y="128" width="174" height="10" fill="#E8F3F0"/>
+  <text x="402" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">3. Loang 2–3 khúc màu</text>
+  <text x="402" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Lỗi hay gặp:</text>
+  <text x="402" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">Chân đen, thân cam,</text>
+  <text x="402" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">ngọn sáng xốp tách vạch.</text>
+  <line x1="402" y1="196" x2="556" y2="196" stroke="#C5D5CE"/>
+  <text x="402" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1F5E55">Cách sửa chuẩn:</text>
+  <text x="402" y="230" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">Đo Level từng khúc →</text>
+  <text x="402" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">Tách 2–3 bát thuốc</text>
+  <text x="402" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">riêng + bù sắc ngọn</text>
+  <text x="402" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">sáng &amp; tán mờ ranh giới.</text>
+
+  <!-- Lỗi 4 -->
+  <rect x="576" y="104" width="174" height="202" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.5"/>
+  <rect x="576" y="104" width="174" height="34" rx="8" fill="#FEE2E2"/>
+  <rect x="576" y="128" width="174" height="10" fill="#FEE2E2"/>
+  <text x="586" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">4. Sập màu (Quá tối)</text>
+  <text x="586" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Lỗi hay gặp:</text>
+  <text x="586" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">Ngọn xốp hút đậm xỉn</text>
+  <text x="586" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">hoặc thừa màu Mix khử.</text>
+  <line x1="586" y1="196" x2="740" y2="196" stroke="#F4C2C2"/>
+  <text x="586" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">Cách sửa êm:</text>
+  <text x="586" y="230" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">KHÔNG tẩy mạnh! Gội</text>
+  <text x="586" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">tẩy nhẹ (Bleach Wash:</text>
+  <text x="586" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">1 tẩy : 2 Oxy 3% : 2</text>
+  <text x="586" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">dầu gội) nhả 1–2 tông.</text>
+
+  <!-- Lỗi 5 -->
+  <rect x="760" y="104" width="176" height="202" rx="8" fill="#F9FBFA" stroke="#64746F" stroke-width="1.5"/>
+  <rect x="760" y="104" width="176" height="34" rx="8" fill="#EEF2F0"/>
+  <rect x="760" y="128" width="176" height="10" fill="#EEF2F0"/>
+  <text x="770" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">5. Kẹt nền Đen / Đỏ cũ</text>
+  <text x="770" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Lỗi hay gặp:</text>
+  <text x="770" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">Tóc từng nhuộm đen,</text>
+  <text x="770" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#33403C">phủ bạc hay nhuộm đỏ.</text>
+  <line x1="770" y1="196" x2="926" y2="196" stroke="#D8E0DC"/>
+  <text x="770" y="214" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1F5E55">Cách sửa chuẩn:</text>
+  <text x="770" y="230" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">Test 1 tép sau gáy trước;</text>
+  <text x="770" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">dùng bóc màu chuyên</text>
+  <text x="770" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">dụng hoặc Bleach Wash</text>
+  <text x="770" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#1C2321">đúng vùng bị dính đen.</text>
+
+  <!-- ================= HÀNG 2: QUY TRÌNH 4 BƯỚC XỬ LÝ KHÁCH HÀNG (L.A.S.T) ================= -->
+  <rect x="24" y="324" width="912" height="184" rx="10" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.5"/>
+  <text x="40" y="348" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    B. QUY TRÌNH 4 BƯỚC L.A.S.T XỬ LÝ KHI KHÁCH CHƯA HÀI LÒNG HOẶC KÍCH ỨNG DA ĐẦU
+  </text>
+
+  <!-- 4 bước ngang -->
+  <rect x="40" y="362" width="202" height="128" rx="8" fill="#FFFFFF" stroke="#1F5E55"/>
+  <text x="52" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1F5E55">1. L — Listen (Lắng nghe)</text>
+  <text x="52" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Bình tĩnh mời khách ngồi</text>
+  <text x="62" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">xuống khu vực riêng tư.</text>
+  <text x="52" y="436" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Nghe hết ý khách, KHÔNG</text>
+  <text x="62" y="451" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">ngắt lời hay tranh cãi lỗi</text>
+  <text x="62" y="466" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">tại chất tóc khách.</text>
+
+  <line x1="242" y1="426" x2="262" y2="426" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b30)"/>
+
+  <rect x="266" y="362" width="202" height="128" rx="8" fill="#FFFFFF" stroke="#1D5B8C"/>
+  <text x="278" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1D5B8C">2. A — Apologize (Thiện chí)</text>
+  <text x="278" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Xin lỗi chân thành vì trải</text>
+  <text x="288" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">nghiệm chưa như kỳ vọng.</text>
+  <text x="278" y="436" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Nếu rát da đầu → xả mát</text>
+  <text x="288" y="451" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">làm dịu ngay lập tức trước</text>
+  <text x="288" y="466" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">khi nói bất kỳ điều gì.</text>
+
+  <line x1="468" y1="426" x2="488" y2="426" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b30)"/>
+
+  <rect x="492" y="362" width="202" height="128" rx="8" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="504" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">3. S — Solve (Khắc phục)</text>
+  <text x="504" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Giải thích rõ nguyên nhân</text>
+  <text x="514" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">và đưa phương án sửa an</text>
+  <text x="514" y="432" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">toàn MIỄN PHÍ bảo hành.</text>
+  <text x="504" y="451" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Không cố tẩy mạnh nếu tóc</text>
+  <text x="514" y="466" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">đã yếu — ưu tiên an toàn.</text>
+
+  <line x1="694" y1="426" x2="714" y2="426" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b30)"/>
+
+  <rect x="718" y="362" width="202" height="128" rx="8" fill="#FFFFFF" stroke="#1E6B45"/>
+  <text x="730" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">4. T — Thank &amp; Track</text>
+  <text x="730" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cảm ơn khách đã góp ý</text>
+  <text x="740" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">thẳng thắn cho salon.</text>
+  <text x="730" y="436" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Nhắn hỏi thăm lại sau 3–5</text>
+  <text x="740" y="451" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">ngày để xác nhận khách đã</text>
+  <text x="740" y="466" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">hài lòng hoàn toàn.</text>
+</svg>

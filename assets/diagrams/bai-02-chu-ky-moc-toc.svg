@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468" role="img" aria-labelledby="b2-t2 b2-d2">
+  <title id="b2-t2">Sơ đồ chu kỳ mọc tóc 3 giai đoạn Anagen, Catagen và Telogen</title>
+  <desc id="b2-d2">Minh họa trực quan 3 giai đoạn của vòng đời sợi tóc gồm Anagen (đang mọc), Catagen (chuyển tiếp) và Telogen (nghỉ và rụng), cùng tỷ lệ phần trăm, thời gian và ý nghĩa ứng dụng tại salon.</desc>
+
+  <defs>
+    <marker id="arr-cycle" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="468" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="466" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    CHU KỲ MỌC TÓC 3 GIAI ĐOẠN (ANAGEN – CATAGEN – TELOGEN)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Hiểu vòng đời sợi tóc giúp giải thích chính xác hiện tượng mọc chân tóc đen (~1–1.2 cm/tháng) và rụng sinh lý khi gội.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= GIAI ĐOẠN 1: ANAGEN ================= -->
+  <rect x="24" y="88" width="282" height="278" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="24" y="88" width="282" height="46" rx="10" fill="#E9F6EF"/>
+  <rect x="24" y="122" width="282" height="12" fill="#E9F6EF"/>
+  <text x="38" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1E6B45">1. Anagen (Giai đoạn mọc)</text>
+  <text x="38" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#33403C">Chiếm ~85–90% • Kéo dài 2–6 năm</text>
+
+  <!-- Minh họa nang tóc Anagen -->
+  <rect x="44" y="148" width="242" height="106" rx="6" fill="#FFFFFF" stroke="#D4E5DB" stroke-width="1"/>
+  <!-- Bề mặt da đầu -->
+  <line x1="56" y1="184" x2="274" y2="184" stroke="#94A39D" stroke-width="1.5"/>
+  <text x="60" y="178" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#64746F">Da đầu</text>
+  <!-- Nang tóc sâu, bám chặt nhú bì nuôi dưỡng -->
+  <path d="M 152 184 L 152 232 Q 165 246 178 232 L 178 184" fill="#EAF5EF" stroke="#1E6B45" stroke-width="1.6"/>
+  <!-- Sợi tóc vươn dài lên trên -->
+  <path d="M 165 232 L 165 154" stroke="#1C2321" stroke-width="4" stroke-linecap="round"/>
+  <!-- Nhú bì & mạch máu -->
+  <circle cx="165" cy="236" r="6" fill="#B91C1C"/>
+  <text x="190" y="218" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1E6B45" font-weight="600">Nang bám chặt</text>
+  <text x="190" y="233" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#B91C1C">Nhú bì cấp chất</text>
+
+  <text x="38" y="276" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Tóc phát triển liên tục từ gốc.</text>
+  <text x="38" y="295" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Tốc độ trung bình: 1 – 1.2 cm/tháng.</text>
+  <text x="38" y="314" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Độ dài tối đa của mỗi người phụ</text>
+  <text x="48" y="331" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">thuộc thời gian Anagen dài hay ngắn.</text>
+  <text x="38" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E6B45">→ Khách nhuộm cần dặm chân sau 4–6 tuần.</text>
+
+  <!-- Mũi tên 1 -> 2 -->
+  <line x1="306" y1="226" x2="335" y2="226" stroke="#1F5E55" stroke-width="2.2" marker-end="url(#arr-cycle)"/>
+
+  <!-- ================= GIAI ĐOẠN 2: CATAGEN ================= -->
+  <rect x="339" y="88" width="282" height="278" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="339" y="88" width="282" height="46" rx="10" fill="#EAF2F8"/>
+  <rect x="339" y="122" width="282" height="12" fill="#EAF2F8"/>
+  <text x="353" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#1D5B8C">2. Catagen (Chuyển tiếp)</text>
+  <text x="353" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#33403C">Chiếm ~1–2% • Kéo dài 2–3 tuần</text>
+
+  <!-- Minh họa nang tóc Catagen -->
+  <rect x="359" y="148" width="242" height="106" rx="6" fill="#FFFFFF" stroke="#D3E0EC" stroke-width="1"/>
+  <line x1="371" y1="184" x2="589" y2="184" stroke="#94A39D" stroke-width="1.5"/>
+  <text x="375" y="178" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#64746F">Da đầu</text>
+  <!-- Nang co ngắn, tách dần khỏi nhú bì -->
+  <path d="M 467 184 L 467 216 Q 480 226 493 216 L 493 184" fill="#EDF4FA" stroke="#1D5B8C" stroke-width="1.6"/>
+  <path d="M 480 216 L 480 154" stroke="#1C2321" stroke-width="3.8" stroke-linecap="round"/>
+  <circle cx="480" cy="238" r="5" fill="#B91C1C" opacity="0.6"/>
+  <line x1="480" y1="222" x2="480" y2="231" stroke="#64746F" stroke-width="1.2" stroke-dasharray="2,2"/>
+  <text x="504" y="210" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1D5B8C" font-weight="600">Nang co lại</text>
+  <text x="504" y="226" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#52605B">Tách nhú bì</text>
+
+  <text x="353" y="276" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Sợi tóc ngừng dài thêm.</text>
+  <text x="353" y="295" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Chân nang teo nhỏ và tách khỏi</text>
+  <text x="363" y="312" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">nguồn nuôi dưỡng của nhú bì.</text>
+  <text x="353" y="331" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Sợi tóc vẫn bám trên da đầu.</text>
+  <text x="353" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">→ Giai đoạn chuyển giao ngắn nhất.</text>
+
+  <!-- Mũi tên 2 -> 3 -->
+  <line x1="621" y1="226" x2="650" y2="226" stroke="#1F5E55" stroke-width="2.2" marker-end="url(#arr-cycle)"/>
+
+  <!-- ================= GIAI ĐOẠN 3: TELOGEN ================= -->
+  <rect x="654" y="88" width="282" height="278" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="654" y="88" width="282" height="46" rx="10" fill="#FEF3C7"/>
+  <rect x="654" y="122" width="282" height="12" fill="#FEF3C7"/>
+  <text x="668" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="700" fill="#B45309">3. Telogen (Nghỉ &amp; Rụng)</text>
+  <text x="668" y="126" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#33403C">Chiếm ~10–15% • Kéo dài 2–4 tháng</text>
+
+  <!-- Minh họa nang tóc Telogen -->
+  <rect x="674" y="148" width="242" height="106" rx="6" fill="#FFFFFF" stroke="#EAD7AE" stroke-width="1"/>
+  <line x1="686" y1="184" x2="904" y2="184" stroke="#94A39D" stroke-width="1.5"/>
+  <text x="690" y="178" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#64746F">Da đầu</text>
+  <!-- Sợi cũ trồi lên sắp rụng + mầm sợi mới mọc dưới -->
+  <path d="M 782 184 L 782 232 Q 795 244 808 232 L 808 184" fill="#FEF8EA" stroke="#B45309" stroke-width="1.4"/>
+  <!-- Sợi cũ đẩy lên -->
+  <path d="M 795 196 L 795 154" stroke="#64746F" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="795" cy="198" r="3.5" fill="#64746F"/>
+  <!-- Mầm sợi mới -->
+  <path d="M 795 232 L 795 212" stroke="#1E6B45" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="795" cy="236" r="5" fill="#B91C1C"/>
+  <text x="818" y="172" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#64746F" font-weight="600">Sợi cũ rụng ra</text>
+  <text x="818" y="224" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#1E6B45" font-weight="600">Mầm mới đẩy lên</text>
+
+  <text x="668" y="276" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Sợi tóc cũ nghỉ hẳn và rời khỏi nang</text>
+  <text x="678" y="293" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">khi chải hoặc gội đầu.</text>
+  <text x="668" y="312" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">• Sợi tóc mới bắt đầu chu kỳ Anagen</text>
+  <text x="678" y="329" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">mới ngay bên dưới.</text>
+  <text x="668" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">→ Rụng 50–100 sợi/ngày là bình thường.</text>
+
+  <!-- Dải ghi nhớ thực tế salon -->
+  <rect x="24" y="382" width="912" height="66" rx="8" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="407" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Thực tế tại bồn gội: </tspan>Tóc rụng tự nhiên theo chu kỳ (giai đoạn Telogen) thường có chấm bầu trắng nhỏ ở gốc chân tóc —
+  </text>
+  <text x="40" y="429" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    khác hoàn toàn với sợi tóc bị gãy đứt ngang thân (hai đầu mảnh đều, không có bầu trắng) do hóa chất yếu hoặc giật lược mạnh.
+  </text>
+</svg>

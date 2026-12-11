@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="b29-t1 b29-d1">
+  <title id="b29-t1">Cây quyết định xử lý sự cố Uốn – Duỗi (Khi nào được làm lại vs Bắt buộc dừng phục hồi)</title>
+  <desc id="b29-d1">Sơ đồ phân luồng Đèn Xanh và Đèn Đỏ khi xử lý lỗi uốn duỗi cùng bảng chẩn đoán nguyên nhân và giải pháp cho 5 sự cố thực tế: không lên sóng, nhả sóng nhanh, gãy nếp/xù bông, mềm nhũn và duỗi không thẳng/gãy chân.</desc>
+
+  <rect x="0" y="0" width="960" height="530" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="528" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    CÂY QUYẾT ĐỊNH XỬ LÝ SỰ CỐ UỐN – DUỖI: KHI NÀO ĐƯỢC LÀM LẠI vs DỪNG PHỤC HỒI
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Trước khi quyết định sửa bất kỳ ca uốn/duỗi lỗi nào, BẮT BUỘC kiểm tra lại độ đàn hồi khi tóc ướt để không đẩy tóc vào cảnh đứt nát!
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: QUY TẮC 2 LUỒNG (ĐÈN XANH vs ĐÈN ĐỎ) ================= -->
+  <rect x="24" y="84" width="448" height="148" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="36" rx="10" fill="#E9F6EF"/>
+  <rect x="24" y="110" width="448" height="10" fill="#E9F6EF"/>
+  <text x="40" y="107" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1E6B45">
+    ✓ ĐÈN XANH: ĐƯỢC PHÉP SỬA / LÀM LẠI AN TOÀN
+  </text>
+  <text x="40" y="140" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Điều kiện bắt buộc: Kéo sợi tóc ướt vẫn DAI, giãn 30–40% và đàn hồi tốt.</text>
+  <text x="40" y="159" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Nguyên nhân thường gặp: Chưa đạt mềm hóa, trục còn ẩm hoặc thiếu số 2.</text>
+  <text x="40" y="179" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1E6B45">→ Hành động: Hạ nồng độ thuốc 30–50% + thêm dưỡng Keratin đệm,</text>
+  <text x="50" y="196" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">xử lý lại đúng điểm lỗi (hoặc lên trục sấy khô + dập lại số 2 nếu mới thiếu dập).</text>
+
+  <rect x="488" y="84" width="448" height="148" rx="10" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.8"/>
+  <rect x="488" y="84" width="448" height="36" rx="10" fill="#FEE2E2"/>
+  <rect x="488" y="110" width="448" height="10" fill="#FEE2E2"/>
+  <text x="504" y="107" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#B91C1C">
+    ✕ ĐÈN ĐỎ: CẤM LÀM HÓA CHẤT LẠI — DỪNG PHỤC HỒI NGAY!
+  </text>
+  <text x="504" y="140" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Dấu hiệu cảnh báo: Sợi ướt giãn nhão không hồi, xoăn tít như mì gói,</text>
+  <text x="514" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">khô giòn dễ đứt ngang hoặc gãy gập sát chân tóc.</text>
+  <text x="504" y="179" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B91C1C">→ Hành động: TUYỆT ĐỐI KHÔNG vào thêm thuốc số 1 hay kẹp nhiệt cao!</text>
+  <text x="504" y="196" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">Khử kiềm + phục hồi 3 tầng + cắt gọn ngọn hỏng, hẹn khách 2–4 tuần sau.</text>
+
+  <!-- ================= HÀNG 2: BẢNG CHẨN ĐOÁN 5 SỰ CỐ UỐN – DUỖI ================= -->
+  <rect x="24" y="248" width="912" height="264" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="40" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    BẢNG CHẨN ĐOÁN NHANH 5 SỰ CỐ UỐN – DUỖI &amp; PHÁC ĐỒ XỬ LÝ THỰC TẾ
+  </text>
+
+  <!-- Header bảng -->
+  <rect x="40" y="284" width="880" height="26" rx="4" fill="#E8F3F0"/>
+  <text x="52" y="301" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1F5E55">Biểu hiện sự cố</text>
+  <text x="272" y="301" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1F5E55">Nguyên nhân gốc rễ thường gặp</text>
+  <text x="568" y="301" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1F5E55">Hướng khắc phục an toàn tại salon</text>
+
+  <!-- Row 1 -->
+  <text x="52" y="330" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">1. Không lên sóng / Nhả nhanh</text>
+  <text x="272" y="330" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Mềm hóa non (&lt;60%), trục chưa khô 100%,</text>
+  <text x="272" y="344" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">cỡ trục quá lớn hoặc dập số 2 thiếu giờ.</text>
+  <text x="568" y="330" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">Đèn Xanh → Hạ nồng độ thuốc 1, giảm 1 cỡ</text>
+  <text x="568" y="344" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">trục, chạy khô 100% và dập đủ 15 phút.</text>
+  <line x1="40" y1="354" x2="920" y2="354" stroke="#E3E8E5"/>
+
+  <!-- Row 2 -->
+  <text x="52" y="373" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">2. Gãy nếp chun / Xù bông ngọn</text>
+  <text x="272" y="373" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Bọc giấy gập ngọn, buộc chun căng đè gốc,</text>
+  <text x="272" y="387" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">hoặc bỏ qua khử kiềm làm cháy biểu bì.</text>
+  <text x="568" y="373" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">Gãy ngọn: tỉa bỏ 1 cm + phục hồi; Gãy thân:</text>
+  <text x="568" y="387" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">pha thuốc yếu 30% vuốt thẳng chỗ gãy + dập.</text>
+  <line x1="40" y1="397" x2="920" y2="397" stroke="#E3E8E5"/>
+
+  <!-- Row 3 -->
+  <text x="52" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">3. Mềm nhũn / Quá giãn hóa chất</text>
+  <text x="272" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Thuốc quá mạnh cho tóc yếu, ủ quá giờ,</text>
+  <text x="272" y="430" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">hoặc không tách riêng ngọn từng tẩy.</text>
+  <text x="568" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" font-weight="700" fill="#B91C1C">Đèn Đỏ → DỪNG HÓA CHẤT! Khử kiềm sâu +</text>
+  <text x="568" y="430" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">phục hồi 3 tầng + cắt bỏ đoạn nát không cứu.</text>
+  <line x1="40" y1="440" x2="920" y2="440" stroke="#E3E8E5"/>
+
+  <!-- Row 4 & 5 -->
+  <text x="52" y="459" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">4. Duỗi không thẳng / Còn bông</text>
+  <text x="272" y="459" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Tép kẹp quá dày (&gt;1.5 cm), nhiệt là thấp,</text>
+  <text x="272" y="473" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">hoặc mềm hóa chưa đủ ở tóc xoăn cứng.</text>
+  <text x="568" y="459" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">Nếu tóc còn khỏe → làm lại nhẹ bằng tép</text>
+  <text x="568" y="473" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">mỏng 0.5 cm, kẹp đủ nhiệt và dập thẳng.</text>
+  <line x1="40" y1="482" x2="920" y2="482" stroke="#E3E8E5"/>
+
+  <text x="52" y="500" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">5. Gãy gập chân tóc khi duỗi</text>
+  <text x="272" y="500" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Thuốc số 1 chạm gốc / ép gập 90° / vén tai.</text>
+  <text x="568" y="500" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#1C2321">Cấm vào lại sát gốc! Phục hồi chân + tạo phồng che.</text>
+</svg>

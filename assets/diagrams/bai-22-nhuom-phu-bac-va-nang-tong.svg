@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="b22-t1 b22-d1">
+  <title id="b22-t1">Sơ đồ kỹ thuật nhuộm phủ bạc chuẩn theo tỷ lệ phần trăm bạc và nâng tông cơ bản không tẩy</title>
+  <desc id="b22-d1">Bên trái trình bày đặc tính sợi tóc bạc và bảng công thức phối màu Tự nhiên (N) kết hợp Màu thời trang theo tỷ lệ 25%, 50%, 75-100% tóc bạc với Oxy 6%; bên phải trình bày quy trình nâng tông cơ bản không tẩy từ Level 3 lên Level 6-7.</desc>
+
+  <rect x="0" y="0" width="960" height="515" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="513" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT NHUỘM PHỦ BẠC CHUẨN (PHỐI MÀU N) &amp; NÂNG TÔNG CƠ BẢN KHÔNG TẨY
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Tóc bạc mất sắc tố Melanin và lớp biểu bì dày cứng — bắt buộc phối màu Tự nhiên (.0 / N) và đi Oxy 6% mới bám sâu không bị trơ.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: CÔNG THỨC PHỦ BẠC THEO % TÓC BẠC ================= -->
+  <rect x="24" y="84" width="460" height="348" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="460" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="112" width="460" height="10" fill="#E8F3F0"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    A. BẢNG TỶ LỆ PHỐI MÀU PHỦ BẠC (TỰ NHIÊN .0 + THỜI TRANG)
+  </text>
+
+  <!-- 3 thanh tỷ lệ trực quan -->
+  <!-- 1. Bạc 25% -->
+  <rect x="40" y="136" width="428" height="70" rx="8" fill="#FFFFFF" stroke="#C5D5CE"/>
+  <text x="52" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">1. Tóc bạc ít (~25% bạc) — Phối 25% Màu N + 75% Màu thời trang</text>
+  <rect x="52" y="166" width="100" height="24" rx="4" fill="#1F5E55"/>
+  <text x="102" y="182" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">25% N (.0)</text>
+  <rect x="156" y="166" width="298" height="24" rx="4" fill="#EAF2F8" stroke="#1D5B8C"/>
+  <text x="305" y="182" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">75% Màu thời trang (VD: 5.3 / 6.35) + Oxy 6%</text>
+
+  <!-- 2. Bạc 50% -->
+  <rect x="40" y="214" width="428" height="70" rx="8" fill="#FFFFFF" stroke="#C5D5CE"/>
+  <text x="52" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">2. Tóc bạc trung bình (~50% bạc) — Phối 50% Màu N + 50% Thời trang</text>
+  <rect x="52" y="244" width="198" height="24" rx="4" fill="#1F5E55"/>
+  <text x="151" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">50% Màu Tự nhiên (.0)</text>
+  <rect x="254" y="244" width="200" height="24" rx="4" fill="#EAF2F8" stroke="#1D5B8C"/>
+  <text x="354" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">50% Màu thời trang + Oxy 6%</text>
+
+  <!-- 3. Bạc 75–100% -->
+  <rect x="40" y="292" width="428" height="70" rx="8" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="52" y="312" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">3. Tóc bạc nhiều (75–100% bạc) — Phối 75% Màu N + 25% Thời trang</text>
+  <rect x="52" y="322" width="298" height="24" rx="4" fill="#1F5E55"/>
+  <text x="201" y="338" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">75% Màu Tự nhiên (4.0 / 5.0 / 6.0)</text>
+  <rect x="354" y="322" width="100" height="24" rx="4" fill="#FEF3C7" stroke="#B45309"/>
+  <text x="404" y="338" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B45309">25% T.Trang</text>
+
+  <!-- Nguyên tắc phủ bạc -->
+  <text x="40" y="384" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• <tspan font-weight="700" fill="#1F5E55">Vị trí vào đầu tiên:</tspan> Chải vùng nhiều bạc nhất (thái dương, viền trán).</text>
+  <text x="40" y="401" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• <tspan font-weight="700" fill="#1F5E55">Tép chia &amp; thời gian:</tspan> Tép thật mỏng 0.5 cm, đắp đậm thuốc, ủ đủ 40–45p.</text>
+  <text x="40" y="418" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#B91C1C">• Giới hạn sáng: Phủ bạc ăn đẹp nhất ở Level 3–6 (trên Lv 7 rất khó bám kín).</text>
+
+  <!-- ================= PHẢI: NÂNG TÔNG CƠ BẢN KHÔNG TẨY ================= -->
+  <rect x="500" y="84" width="436" height="348" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="500" y="84" width="436" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="500" y="112" width="436" height="10" fill="#EAF2F8"/>
+  <text x="516" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. KỸ THUẬT NÂNG TÔNG CƠ BẢN KHÔNG TẨY (LV 3 → LV 6–7)
+  </text>
+
+  <!-- 2 phương pháp nâng tông -->
+  <rect x="516" y="136" width="404" height="128" rx="8" fill="#FFFFFF" stroke="#C5D8E8"/>
+  <text x="528" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">1. Nâng tông trực tiếp 1 bước (Từ Lv 3 lên Lv 5.5–6.5):</text>
+  <text x="528" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Dùng mã màu cao hơn 1–2 tông (VD muốn Lv 6 chọn tuýp 7.x / 8.x)</text>
+  <text x="538" y="192" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">+ 10–20% tuýp nâng sáng (0/00) + Oxy 9% (cho thân/ngọn).</text>
+  <text x="528" y="212" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Bắt buộc cách chân 1.5 cm lượt 1; lượt 2 hạ Oxy 6% vào chân tóc.</text>
+  <text x="528" y="236" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1E6B45">✓ Nhanh, ít hư tổn hơn tẩy, hợp Nâu tây/Trà sữa.</text>
+
+  <rect x="516" y="276" width="404" height="142" rx="8" fill="#FFFFFF" stroke="#EAD7AE"/>
+  <text x="528" y="296" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#B45309">2. Nâng nền 0/00 trước rồi phủ màu (Lv 3 → Lv 7):</text>
+  <text x="528" y="316" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Bước 1 (Nâng nền): Pha 0/00 (Clear nâng sáng) + Oxy 9% (tỷ lệ 1:1.5)</text>
+  <text x="538" y="332" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">chải cách chân 1.5 cm, ủ 35–40p cho nền lên đều Level 6.5–7 → Xả khô.</text>
+  <text x="528" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Bước 2 (Phủ màu mục tiêu): Pha màu mục tiêu + Mix khử cam + Oxy 3%</text>
+  <text x="538" y="368" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">hoặc 6% phủ đều toàn đầu để hạt màu bám sâu trong trẻo.</text>
+  <text x="528" y="396" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">Lưu ý: 0/00 KHÔNG nâng sáng được tóc đã từng nhuộm đen nhân tạo!</text>
+
+  <!-- Khung ghi nhớ đáy -->
+  <rect x="24" y="448" width="912" height="50" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="478" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Mẹo xử lý tóc bạc kính: </tspan>Tăng tỷ lệ màu N (.0) lên 75–100%, giữ Oxy 6% (không dùng 9%) và đắp dày thuốc trên tép 0.5 cm.
+  </text>
+</svg>

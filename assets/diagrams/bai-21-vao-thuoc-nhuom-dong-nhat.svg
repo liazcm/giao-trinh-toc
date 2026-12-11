@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="b21-t1 b21-d1">
+  <title id="b21-t1">Sơ đồ kỹ thuật vào thuốc nhuộm một màu đồng nhất (xử lý vùng nhiệt chân tóc chống rực chân)</title>
+  <desc id="b21-d1">Minh họa vùng nhiệt da đầu (Hot Zone 1.5 cm sát chân) gây hiện tượng rực chân (Hot roots) nếu chải một mạch từ gốc, và quy trình 2 bước chuẩn: vào thân ngọn cách chân 1.5 cm trước 15 đến 20 phút, sau đó mới vào chân tóc 10 đến 15 phút.</desc>
+
+  <defs>
+    <marker id="arr-b21" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="515" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="513" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT VÀO THUỐC NHUỘM MỘT MÀU ĐỒNG NHẤT (CHỐNG LỖI RỰC CHÂN TÓC)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nhiệt tỏa ra từ da đầu (37°C) khiến 1.5 cm sát chân lên màu nhanh gấp đôi thân tóc — phải tách 2 lượt vào thuốc!
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: NGUYÊN LÝ VÙNG NHIỆT (HOT ZONE) ================= -->
+  <rect x="24" y="84" width="448" height="348" rx="10" fill="#F9FBFA" stroke="#B91C1C" stroke-width="1.5"/>
+  <rect x="24" y="84" width="448" height="38" rx="10" fill="#FEE2E2"/>
+  <rect x="24" y="112" width="448" height="10" fill="#FEE2E2"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#B91C1C">
+    A. TẠI SAO CHẢI 1 MẠCH TỪ GỐC ĐẾN NGỌN BỊ RỰC CHÂN (HOT ROOTS)?
+  </text>
+
+  <!-- Hình minh họa vùng nhiệt 37°C sát da đầu -->
+  <rect x="40" y="136" width="416" height="148" rx="8" fill="#FFFFFF" stroke="#F4C2C2"/>
+  <!-- Da đầu ấm 37°C -->
+  <rect x="52" y="152" width="32" height="114" rx="4" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="68" y="210" text-anchor="middle" transform="rotate(-90 68 210)" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">DA ĐẦU 37°C</text>
+
+  <!-- Vùng Hot Zone 1.5 cm tỏa nhiệt mạnh (lên sáng vàng/cam rực) -->
+  <rect x="84" y="182" width="66" height="52" fill="#FDBA74" stroke="#EA580C" stroke-width="1.8"/>
+  <text x="117" y="172" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#EA580C">Hot Zone 1.5 cm</text>
+  <text x="117" y="205" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#9A3412">RỰC SÁNG</text>
+  <text x="117" y="220" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#9A3412">(Sáng +1–2 Lv)</text>
+
+  <!-- Thân & ngọn nguội hơn (lên màu chậm hơn) -->
+  <rect x="150" y="182" width="290" height="52" fill="#8B5E3C" stroke="#5C3D2E" stroke-width="1.6"/>
+  <text x="295" y="206" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Thân &amp; Ngọn tóc (Vùng nguội — lên sáng chậm hơn)</text>
+  <text x="295" y="223" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#FEF3C7">Màu tối hơn phần chân → Lệch 2 khúc rõ rệt!</text>
+
+  <text x="248" y="264" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">✕ Hậu quả chải sát chân ngay từ đầu khi nhuộm nâng sáng (Oxy 6–9%)</text>
+
+  <rect x="40" y="296" width="416" height="122" rx="8" fill="#FFFFFF" stroke="#D8E0DC"/>
+  <text x="54" y="316" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">Trường hợp NGOẠI LỆ được vào từ chân trước:</text>
+  <text x="54" y="336" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">1. <tspan font-weight="700" fill="#1F5E55">Nhuộm tối / hạ tông bằng Oxy 3%:</tspan> Không có lực nâng sáng nên</text>
+  <text x="66" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">không sợ rực chân (vào đều từ gốc tới ngọn 1 lượt).</text>
+  <text x="54" y="372" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">2. <tspan font-weight="700" fill="#1D5B8C">Nhuộm phủ bạc / Chấm chân tóc đen mới mọc:</tspan> Chỉ bôi vào đúng</text>
+  <text x="66" y="388" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">phần chân mới mọc (hoặc vùng nhiều tóc bạc trước).</text>
+  <text x="54" y="408" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">→ Còn mọi ca nhuộm nâng sáng trên nền đen ĐỀU tách 2 lượt!</text>
+
+  <!-- ================= KHỐI PHẢI: QUY TRÌNH 2 LƯỢT VÀO THUỐC ĐỒNG MÀU ================= -->
+  <rect x="488" y="84" width="448" height="348" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="38" rx="10" fill="#E9F6EF"/>
+  <rect x="488" y="112" width="448" height="10" fill="#E9F6EF"/>
+  <text x="504" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1E6B45">
+    B. QUY TRÌNH 2 LƯỢT CHUẨN ĐỂ MÀU ĐỒNG NHẤT TỪ GỐC TỚI NGỌN
+  </text>
+
+  <!-- Lượt 1 -->
+  <rect x="504" y="136" width="416" height="126" rx="8" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1.4"/>
+  <rect x="516" y="146" width="96" height="20" rx="4" fill="#1F5E55"/>
+  <text x="564" y="160" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">LƯỢT 1 (15–20p)</text>
+  <text x="622" y="161" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1F5E55">Vào Thân &amp; Ngọn (Cách chân 1.5 cm)</text>
+
+  <text x="516" y="186" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Chia 4 khu, bắt tép ngang dày 1 cm đi từ sau gáy lên đỉnh trước.</text>
+  <text x="516" y="203" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Quét thuốc đầy đặn cả 2 mặt tép (chừa sạch 1.5 cm sát da đầu).</text>
+  <text x="516" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Chờ 15–20 phút cho thân &amp; ngọn lên đạt ~70–80% độ sáng mục tiêu.</text>
+  <text x="516" y="246" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">Mẹo: Tép nào dày hoặc khó lên sáng nên chia mỏng 0.7 cm &amp; đắp đủ thuốc.</text>
+
+  <!-- Mũi tên chuyển lượt -->
+  <line x1="712" y1="262" x2="712" y2="284" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b21)"/>
+
+  <!-- Lượt 2 -->
+  <rect x="504" y="288" width="416" height="130" rx="8" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.5"/>
+  <rect x="516" y="298" width="96" height="20" rx="4" fill="#1E6B45"/>
+  <text x="564" y="312" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#FFFFFF">LƯỢT 2 (10–15p)</text>
+  <text x="622" y="313" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">Vào Chân tóc (Hạ 1 bậc Oxy nếu cần)</text>
+
+  <text x="516" y="338" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Pha bát mới (hạ từ Oxy 9% xuống 6% để chân êm, bám màu chắc).</text>
+  <text x="516" y="355" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Quét gọn vào 1.5 cm chân tóc, vuốt nối nhẹ 1 cm sang thân để xóa vạch.</text>
+  <text x="516" y="372" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Kiểm tra ánh màu đồng đều chân – thân – ngọn rồi nhũ hóa xả mát.</text>
+  <text x="516" y="400" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">✓ Kết quả: Đồng nhất 1 màu 100%, không rực chân, không vệt loang!</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="448" width="912" height="50" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="478" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Nguyên tắc kiểm tra trước khi xả: </tspan>Gạt sạch kem thuốc ở 3 điểm (chân gáy, giữa thân, đỉnh trước) dưới ánh sáng trắng — đều màu mới mang đi nhũ hóa!
+  </text>
+</svg>

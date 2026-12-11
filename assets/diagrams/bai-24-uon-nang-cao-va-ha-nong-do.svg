@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b24-t1 b24-d1">
+  <title id="b24-t1">Sơ đồ 3 thiết kế uốn nâng cao thịnh hành và thước pha thuốc hạ nồng độ cho tóc yếu</title>
+  <desc id="b24-d1">Trình bày thông số đi trục, số vòng cuốn và góc đặt cho 3 kiểu uốn thịnh hành (Sóng lơi Hàn Quốc, Layer cụp C, Uốn phồng chân tóc) cùng bảng pha hạ nồng độ thuốc số 1 bằng nước hoặc hấp phục hồi theo cấp độ hư tổn.</desc>
+
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    THIẾT KẾ UỐN NÂNG CAO (SÓNG LƠI – LAYER CỤP – PHỒNG CHÂN) &amp; HẠ NỒNG ĐỘ THUỐC
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Thiết kế uốn đẹp = Cắt nền chuẩn + Chọn cỡ trục/số vòng đúng + Pha nồng độ thuốc khớp chính xác sức chịu đựng của tóc yếu.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: 3 THIẾT KẾ UỐN THỊNH HÀNH ================= -->
+  <text x="24" y="92" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#52605B">
+    A. THÔNG SỐ KỸ THUẬT 3 THIẾT KẾ UỐN ĐƯỢC ƯA CHUỘNG NHẤT TẠI SALON VIỆT NAM
+  </text>
+
+  <!-- 1. Sóng lơi Hàn Quốc -->
+  <rect x="24" y="104" width="292" height="202" rx="10" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="104" width="292" height="36" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="130" width="292" height="10" fill="#E8F3F0"/>
+  <text x="38" y="127" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">1. Uốn Sóng lơi Hàn Quốc (Loose Wave)</text>
+  <text x="38" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Nền cắt:</tspan> Long Layer tầng mềm + mái bay.</text>
+  <text x="38" y="177" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Cỡ trục Setting:</tspan> 19–22 mm (tầng dưới</text>
+  <text x="48" y="192" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">đi trục nhỏ hơn 1 cỡ so với tầng đỉnh).</text>
+  <text x="38" y="212" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Cách đi trục:</tspan> Quấn dọc/chéo vặn lọn</text>
+  <text x="48" y="227" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">2–2.5 vòng hướng lơi ra sau (hai bên mặt).</text>
+  <text x="38" y="248" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Mềm hóa:</tspan> Đạt 75–80% ngang tầm vai.</text>
+  <text x="38" y="276" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">→ Sóng chữ S mềm mại, sấy xoắn tay dễ!</text>
+
+  <!-- 2. Layer cụp C -->
+  <rect x="334" y="104" width="292" height="202" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="334" y="104" width="292" height="36" rx="10" fill="#EAF2F8"/>
+  <rect x="334" y="130" width="292" height="10" fill="#EAF2F8"/>
+  <text x="348" y="127" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1D5B8C">2. Uốn Layer Cụp chữ C (C-Curl)</text>
+  <text x="348" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Nền cắt:</tspan> Layer trung hoặc Bob ôm gáy.</text>
+  <text x="348" y="177" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Cỡ trục Setting:</tspan> 22–26 mm (trục lớn</text>
+  <text x="358" y="192" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">cho độ cong chữ C êm không xoăn tít).</text>
+  <text x="348" y="212" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Số vòng cuốn:</tspan> Chỉ cuốn đúng 1.2–1.5</text>
+  <text x="358" y="227" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">vòng vào trong ở 8–10 cm cuối ngọn.</text>
+  <text x="348" y="248" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Kết hợp:</tspan> Ép duỗi mượt thân trên nếu xù.</text>
+  <text x="348" y="276" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">→ Ôm gọn mặt, tự nhiên và cực dễ giữ nếp!</text>
+
+  <!-- 3. Uốn phồng chân tóc -->
+  <rect x="644" y="104" width="292" height="202" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="644" y="104" width="292" height="36" rx="10" fill="#FEF3C7"/>
+  <rect x="644" y="130" width="292" height="10" fill="#FEF3C7"/>
+  <text x="658" y="127" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#B45309">3. Uốn Phồng chân (Root Perm)</text>
+  <text x="658" y="158" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Vùng làm:</tspan> Lớp tóc dưới lớp áo đỉnh</text>
+  <text x="668" y="173" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">(chừa nguyên 1.5 cm áo phủ trên cùng!).</text>
+  <text x="658" y="193" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Dụng cụ:</tspan> Lô bấm/lô tròn phồng chân</text>
+  <text x="668" y="208" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">Hàn Quốc đặt góc nâng 90°–110°.</text>
+  <text x="658" y="228" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• <tspan font-weight="700">Thuốc:</tspan> Thuốc dịu nhẹ/kem đặc tránh</text>
+  <text x="668" y="243" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#52605B">chảy da đầu; mềm hóa nhẹ ~50–60%.</text>
+  <text x="658" y="276" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">Cấm làm sát đường ngôi → lộ vết bấm gãy!</text>
+
+  <!-- ================= HÀNG 2: THƯỚC PHA HẠ NỒNG ĐỘ THUỐC CHO TÓC YẾU ================= -->
+  <rect x="24" y="324" width="912" height="178" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="40" y="348" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    B. THƯỚC PHA HẠ NỒNG ĐỘ THUỐC SỐ 1 CHO TÓC YẾU (KHI CHỈ CÓ THUỐC KHỎE / TRUNG BÌNH)
+  </text>
+
+  <!-- 3 cấp độ pha hạ nồng độ -->
+  <rect x="40" y="362" width="280" height="122" rx="8" fill="#FFFFFF" stroke="#1E6B45"/>
+  <text x="52" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">Mức 1: Tóc hư tổn nhẹ (Từng nhuộm)</text>
+  <text x="52" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">70% Thuốc 1 + 30% Hấp/Nước</text>
+  <text x="52" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Giảm tốc độ mở biểu bì, giữ ẩm tốt.</text>
+  <text x="52" y="439" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Có thể thêm 5–10% Keratin/Collagen</text>
+  <text x="62" y="454" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">bảo vệ lõi Cortex khi mềm hóa.</text>
+
+  <rect x="340" y="362" width="280" height="122" rx="8" fill="#FFFFFF" stroke="#B45309"/>
+  <text x="352" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">Mức 2: Tóc yếu (Uốn/nhuộm nhiều lần)</text>
+  <text x="352" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1C2321">50% Thuốc 1 yếu + 50% Hấp/pH thấp</text>
+  <text x="352" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Hoặc dùng 100% thuốc Cysteamine</text>
+  <text x="362" y="437" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">pH 7.0–7.5 kết hợp 10% dưỡng lõi.</text>
+  <text x="352" y="456" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#B45309">→ Kiểm tra mềm hóa mỗi 3–5 phút!</text>
+
+  <rect x="640" y="362" width="280" height="122" rx="8" fill="#FEF7F7" stroke="#B91C1C"/>
+  <text x="652" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">Mức 3: Tóc tẩy sáng / Đàn hồi yếu</text>
+  <text x="652" y="402" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">CHỈ dùng thuốc pH axit / 20–30%</text>
+  <text x="652" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Nếu kéo ướt đã giãn nhão/đứt:</text>
+  <text x="662" y="437" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#B91C1C">TỪ CHỐI UỐN NÓNG! Cắt bỏ ngọn</text>
+  <text x="662" y="452" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">hư và phục hồi trước 2–4 tuần.</text>
+</svg>

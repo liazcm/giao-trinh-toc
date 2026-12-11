@@ -1,0 +1,328 @@
+/* ==========================================================================
+   Giáo trình Nghề Tóc Cơ Bản — Print & PDF Export Stylesheet
+   Chỉ xuất nội dung học chính theo Phần → Chương → Bài.
+   Loại bỏ hoàn toàn sidebar, thanh tìm kiếm, nút giao diện và ghi chú cá nhân.
+   ========================================================================== */
+
+/* Chế độ xem trước Bản xuất PDF ngay trong trình duyệt */
+body.print-preview-active {
+  background: #e5e9e7;
+  color: #1c2321;
+}
+
+body.print-preview-active .app-shell {
+  display: none !important;
+}
+
+body.print-preview-active .print-preview-bar {
+  display: flex;
+}
+
+body.print-preview-active .print-doc-container {
+  display: block;
+  max-width: 210mm;
+  margin: 24px auto 56px;
+  background: #ffffff;
+  color: #1c2321;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  padding: 22mm 18mm;
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.14);
+  border-radius: 4px;
+}
+
+/* Cấu trúc tài liệu bản xuất sạch */
+.print-book-cover {
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+  border-bottom: 2px solid #1f5e55;
+}
+
+.print-book-kicker {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1f5e55;
+  margin: 0 0 6px;
+}
+
+.print-book-title {
+  margin: 0 0 8px;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 1.95rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #1c2321;
+}
+
+.print-book-subtitle {
+  margin: 0;
+  font-size: 0.98rem;
+  color: #4e5d58;
+}
+
+.print-toc {
+  margin-bottom: 28px;
+  padding: 16px 20px;
+  background: #f7f9f8;
+  border: 1px solid #d7dfdb;
+  border-radius: 6px;
+}
+
+.print-toc h2 {
+  margin: 0 0 10px;
+  font-size: 1.05rem;
+  color: #1f5e55;
+}
+
+.print-toc-part {
+  margin: 10px 0 4px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.print-toc-list {
+  margin: 0 0 8px;
+  padding-left: 20px;
+  font-size: 0.87rem;
+  color: #33403c;
+}
+
+.print-part-header {
+  margin: 28px 0 14px;
+  padding: 12px 16px;
+  background: #eef5f3;
+  border-left: 4px solid #1f5e55;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.print-part-header h2 {
+  margin: 0 0 4px;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: #1c2321;
+}
+
+.print-part-header p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4e5d58;
+}
+
+.print-chapter-header {
+  margin: 18px 0 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #1f5e55;
+  border-bottom: 1px solid #d7dfdb;
+  padding-bottom: 5px;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.print-lesson-article {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e1e7e4;
+}
+
+.print-lesson-article:last-child {
+  border-bottom: none;
+}
+
+.print-lesson-title {
+  margin: 0 0 10px;
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1c2321;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.print-lesson-summary {
+  margin: 0 0 16px;
+  color: #4e5d58;
+  font-size: 0.95rem;
+}
+
+.print-upcoming-note {
+  padding: 12px 14px;
+  background: #f7f9f8;
+  border: 1px dashed #c8d2ce;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #4e5d58;
+}
+
+/* Đảm bảo màu sáng sắc nét trong bản xem trước PDF ngay cả khi web đang ở Dark Mode */
+.print-doc-container .section-heading,
+.print-doc-container .concept-heading,
+.print-doc-container .concept-block p,
+.print-doc-container .objectives-list li,
+.print-doc-container .step-detail,
+.print-doc-container .prep-item-name,
+.print-doc-container .term-name,
+.print-doc-container .curriculum-table th,
+.print-doc-container .curriculum-table td,
+.print-doc-container .mistake-row,
+.print-doc-container .diagram-title,
+.print-doc-container .callout-note {
+  color: #1c2321;
+}
+
+.print-doc-container .section-heading {
+  border-bottom-color: #d7dfdb;
+}
+
+.print-doc-container .section-index {
+  background: #e6f2ef;
+  color: #1f5e55;
+}
+
+.print-doc-container .objectives-list,
+.print-doc-container .prep-item,
+.print-doc-container .terms-box,
+.print-doc-container .diagram-figure,
+.print-doc-container .diagram-header,
+.print-doc-container .curriculum-table th {
+  background: #f7f9f8;
+  border-color: #d7dfdb;
+}
+
+.print-doc-container .step-card {
+  background: #ffffff;
+  border-color: #d7dfdb;
+}
+
+.print-doc-container .step-checkpoint {
+  background: #e9f6ef;
+  color: #1c2321;
+}
+
+.print-doc-container .callout-note {
+  background: #e6f2ef;
+  border-color: #b6d6ce;
+  border-left-color: #1f5e55;
+}
+
+.print-doc-container .mistake-item {
+  background: #fdf6eb;
+  border-color: #ead2ac;
+  border-left-color: #9a5b13;
+}
+
+.print-doc-container .mistake-title {
+  color: #9a5b13;
+}
+
+.print-doc-container .diagram-zoom-btn {
+  display: none;
+}
+
+/* ==========================================================================
+   @media print — Luật in / Xuất PDF chính thức
+   ========================================================================== */
+
+@page {
+  size: A4;
+  margin: 16mm 15mm 18mm 15mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #1c2321 !important;
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
+    font-size: 11pt;
+    line-height: 1.6;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
+  }
+
+  /* Ẩn toàn bộ UI không thuộc nội dung học chính */
+  .sidebar,
+  .sidebar-backdrop,
+  .topbar,
+  .lesson-pager,
+  .complete-toggle-btn,
+  .diagram-zoom-btn,
+  .modal-overlay,
+  .print-preview-bar,
+  .no-print,
+  #personal-notes-section {
+    display: none !important;
+  }
+
+  /* Nếu đang ở chế độ xem bản xuất PDF, in chính xác tài liệu bản xuất */
+  body.print-preview-active .app-shell {
+    display: none !important;
+  }
+
+  body.print-preview-active .print-doc-container {
+    display: block !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  /* Nếu người dùng nhấn Ctrl+P trực tiếp khi đang đọc bài */
+  body:not(.print-preview-active) .app-shell {
+    display: block !important;
+  }
+
+  body:not(.print-preview-active) .reader-scroll {
+    padding: 0 !important;
+  }
+
+  body:not(.print-preview-active) .lesson-sheet {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+  }
+
+  /* Chống ngắt trang xấu ở tiêu đề, bảng, sơ đồ và thẻ bước */
+  h1,
+  h2,
+  h3,
+  .section-heading,
+  .concept-heading,
+  .print-part-header,
+  .print-chapter-header {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .diagram-figure,
+  .step-card,
+  .mistake-item,
+  .prep-item,
+  .callout-note,
+  .terms-box,
+  table,
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-lesson-article.page-break-before {
+    break-before: page;
+    page-break-before: always;
+  }
+}

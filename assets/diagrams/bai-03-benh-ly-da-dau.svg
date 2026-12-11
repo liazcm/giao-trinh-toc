@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 494" role="img" aria-labelledby="b3-t2 b3-d2">
+  <title id="b3-t2">Sơ đồ phân vùng kiểm tra và 3 mức cảnh báo an toàn da đầu tại salon</title>
+  <desc id="b3-d2">Minh họa 4 vị trí cần vạch kiểm tra trên da đầu và bảng quyết định 3 mức Đèn Xanh, Đèn Vàng, Đèn Đỏ đối với các tình trạng và bệnh lý da đầu thường gặp tại salon Việt Nam.</desc>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="494" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="492" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    BẢN ĐỒ KIỂM TRA DA ĐẦU &amp; 3 MỨC QUYẾT ĐỊNH AN TOÀN HÓA CHẤT
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Luôn vạch nhẹ 4 vùng da đầu dưới ánh sáng đủ trước khi gội hoặc vào thuốc để bảo vệ khách và phòng lây nhiễm trong salon.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: SƠ ĐỒ 4 VÙNG SOI DA ĐẦU ================= -->
+  <rect x="24" y="84" width="256" height="316" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    4 VÙNG BẮT BUỘC KIỂM TRA
+  </text>
+
+  <!-- Hình đầu nhìn từ trên xuống (tâm cx=152, cy=236) -->
+  <!-- Tai trái & phải -->
+  <ellipse cx="82" cy="238" rx="9" ry="18" fill="#EEF2F0" stroke="#64746F" stroke-width="1.5"/>
+  <ellipse cx="222" cy="238" rx="9" ry="18" fill="#EEF2F0" stroke="#64746F" stroke-width="1.5"/>
+  <!-- Mũi chỉ hướng trước mặt -->
+  <path d="M 142 150 Q 152 134 162 150" fill="#EEF2F0" stroke="#64746F" stroke-width="1.5"/>
+  <!-- Khối hộp sọ -->
+  <ellipse cx="152" cy="236" rx="66" ry="86" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Đường ngôi chữ thập -->
+  <line x1="152" y1="150" x2="152" y2="322" stroke="#94A39D" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="86" y1="236" x2="218" y2="236" stroke="#94A39D" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Điểm 1: Viền trán & thái dương -->
+  <circle cx="152" cy="166" r="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.8"/>
+  <text x="152" y="170" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">1</text>
+
+  <!-- Điểm 2: Đỉnh đầu & đường ngôi -->
+  <circle cx="152" cy="230" r="10" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.8"/>
+  <text x="152" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">2</text>
+
+  <!-- Điểm 3: Vùng sau 2 tai -->
+  <circle cx="102" cy="256" r="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="102" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">3</text>
+  <circle cx="202" cy="256" r="10" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <text x="202" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">3</text>
+
+  <!-- Điểm 4: Vùng gáy -->
+  <circle cx="152" cy="304" r="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="152" y="308" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">4</text>
+
+  <!-- Chú thích 4 vùng ngay dưới hình đầu -->
+  <text x="38" y="344" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1D5B8C">1. Viền trán:</tspan> Dễ kích ứng, mẩn đỏ.</text>
+  <text x="38" y="361" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#1F5E55">2. Đỉnh/Ngôi:</tspan> Soi gàu, vảy, mật độ.</text>
+  <text x="38" y="378" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#B45309">3. Sau tai:</tspan> Hay sót thuốc, dễ vảy nến.</text>
+  <text x="38" y="395" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321"><tspan font-weight="700" fill="#B91C1C">4. Vùng gáy:</tspan> Hay có mụn mủ, trầy xước.</text>
+
+  <!-- ================= PHẢI: 3 CỘT ĐÈN TÍN HIỆU AN TOÀN ================= -->
+  <!-- CỘT ĐÈN XANH -->
+  <rect x="296" y="84" width="204" height="316" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="296" y="84" width="204" height="44" rx="10" fill="#E9F6EF"/>
+  <rect x="296" y="116" width="204" height="12" fill="#E9F6EF"/>
+  <circle cx="316" cy="106" r="8" fill="#1E6B45"/>
+  <text x="332" y="111" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1E6B45">ĐÈN XANH • AN TOÀN</text>
+
+  <text x="310" y="150" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C2321">Dấu hiệu nhận biết:</text>
+  <text x="310" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Da đầu sáng đều màu,</text>
+  <text x="320" y="185" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">không sưng đỏ, không xước.</text>
+  <text x="310" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Lượng dầu vừa phải,</text>
+  <text x="320" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">không vảy dày hay mụn mủ.</text>
+
+  <line x1="310" y1="240" x2="486" y2="240" stroke="#D1E4D9" stroke-width="1"/>
+  <text x="310" y="262" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">Hướng xử lý tại salon:</text>
+  <text x="310" y="281" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Thực hiện bình thường</text>
+  <text x="320" y="297" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">các dịch vụ cắt, gội, uốn,</text>
+  <text x="320" y="313" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">duỗi, nhuộm theo quy trình.</text>
+  <text x="310" y="335" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Vẫn giữ nguyên tắc không</text>
+  <text x="320" y="351" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">cào xước da đầu trước khi</text>
+  <text x="320" y="367" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">vào thuốc nhuộm/tẩy.</text>
+
+  <!-- CỘT ĐÈN VÀNG -->
+  <rect x="514" y="84" width="204" height="316" rx="10" fill="#FFFDF7" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="514" y="84" width="204" height="44" rx="10" fill="#FEF3C7"/>
+  <rect x="514" y="116" width="204" height="12" fill="#FEF3C7"/>
+  <circle cx="534" cy="106" r="8" fill="#B45309"/>
+  <text x="550" y="111" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#B45309">ĐÈN VÀNG • LƯU Ý</text>
+
+  <text x="528" y="150" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C2321">Tình trạng thường gặp:</text>
+  <text x="528" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Gàu khô / gàu bết nhẹ.</text>
+  <text x="528" y="187" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Da đầu nhạy cảm, dễ rát.</text>
+  <text x="528" y="205" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Vừa gội gãi mạnh ở nhà.</text>
+  <text x="528" y="223" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Vết xước nhỏ cục bộ.</text>
+
+  <line x1="528" y1="240" x2="704" y2="240" stroke="#EDD7A8" stroke-width="1"/>
+  <text x="528" y="262" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">Hướng xử lý tại salon:</text>
+  <text x="528" y="281" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Báo thợ chính trước khi làm.</text>
+  <text x="528" y="299" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Bôi kem bảo vệ da đầu</text>
+  <text x="538" y="315" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">và vào thuốc cách chân</text>
+  <text x="538" y="331" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">1 – 1.5 cm.</text>
+  <text x="528" y="351" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Tránh tẩy sát da đầu và</text>
+  <text x="538" y="367" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">dùng nước gội mát dịu.</text>
+
+  <!-- CỘT ĐÈN ĐỎ -->
+  <rect x="732" y="84" width="204" height="316" rx="10" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.8"/>
+  <rect x="732" y="84" width="204" height="44" rx="10" fill="#FEE2E2"/>
+  <rect x="732" y="116" width="204" height="12" fill="#FEE2E2"/>
+  <circle cx="752" cy="106" r="8" fill="#B91C1C"/>
+  <text x="768" y="111" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#B91C1C">ĐÈN ĐỎ • DỪNG NGAY</text>
+
+  <text x="746" y="150" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C2321">Dấu hiệu cấm hóa chất:</text>
+  <text x="746" y="169" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Nấm da đầu (mảng tròn</text>
+  <text x="756" y="185" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">rụng tóc, vảy trắng xám).</text>
+  <text x="746" y="203" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Viêm nang lông có mủ,</text>
+  <text x="756" y="219" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">vết thương hở chảy dịch.</text>
+  <text x="746" y="237" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Vảy nến / Viêm tiết bã nặng.</text>
+
+  <line x1="746" y1="250" x2="922" y2="250" stroke="#F4C2C2" stroke-width="1"/>
+  <text x="746" y="272" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">Bắt buộc thực hiện:</text>
+  <text x="746" y="291" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Từ chối làm hóa chất lịch</text>
+  <text x="756" y="307" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">sự, kín đáo (không làm</text>
+  <text x="756" y="323" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">khách xấu hổ).</text>
+  <text x="746" y="343" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Khuyên khám da liễu.</text>
+  <text x="746" y="361" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">• Khử trùng ngay lược, khăn,</text>
+  <text x="756" y="377" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#1C2321">kẹp nếu đã chạm vào tóc.</text>
+
+  <!-- Dải ghi nhớ đạo đức nghề -->
+  <rect x="24" y="414" width="912" height="62" rx="8" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="438" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Nguyên tắc ứng xử: </tspan>Thợ tóc KHÔNG tự chẩn đoán hay kê thuốc chữa bệnh da đầu — chỉ nhận diện dấu hiệu bất thường
+  </text>
+  <text x="40" y="459" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    để dừng hóa chất kịp thời, trao đổi kín đáo bảo vệ da cho khách và khuyên khách thăm khám bác sĩ da liễu.
+  </text>
+</svg>

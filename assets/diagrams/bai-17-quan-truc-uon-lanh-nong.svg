@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 525" role="img" aria-labelledby="b17-t1 b17-d1">
+  <title id="b17-t1">Sơ đồ kỹ thuật quấn trục uốn lạnh, uốn nóng Setting cơ bản và bảng nhiệt độ – thời gian an toàn</title>
+  <desc id="b17-d1">Minh họa kỹ thuật bọc giấy uốn chống gãy ngọn, 3 góc đặt trục (trên nền, nửa nền, dưới nền), chọn cỡ trục theo dáng sóng và bảng cài nhiệt độ – thời gian chạy máy Setting an toàn theo chất tóc.</desc>
+
+  <defs>
+    <marker id="arr-b17" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="525" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="523" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT QUẤN TRỤC UỐN LẠNH &amp; UỐN NÓNG (SETTING) CƠ BẢN
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Ngọn tóc nằm phẳng trong giấy uốn, lực cuốn căng đều và nhiệt độ Setting vừa đủ khô hoàn toàn là 3 chìa khóa tạo sóng bóng căng.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: KỸ THUẬT BỌC GIẤY & ĐẶT TRỤC ================= -->
+  <rect x="24" y="84" width="448" height="354" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="112" width="448" height="10" fill="#E8F3F0"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    A. BỌC GIẤY CHỐNG GÃY NGỌN &amp; 3 VỊ TRÍ ĐẶT TRỤC
+  </text>
+
+  <!-- 1. Bọc giấy uốn Đúng vs Sai -->
+  <rect x="40" y="134" width="416" height="126" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="54" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">1. Cách bọc giấy uốn (End Paper) — Ngăn lỗi gãy ngọn (Fishhooks):</text>
+
+  <!-- Đúng -->
+  <rect x="54" y="166" width="184" height="82" rx="6" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.3"/>
+  <text x="64" y="182" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">✓ ĐÚNG: Ngọn nằm phẳng</text>
+  <!-- Giấy uốn dài hơn ngọn tóc 1 cm -->
+  <rect x="96" y="192" width="104" height="26" rx="3" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <line x1="66" y1="205" x2="180" y2="205" stroke="#1C2321" stroke-width="4" stroke-linecap="round"/>
+  <text x="64" y="236" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">Giấy vượt quá ngọn 1–1.5 cm.</text>
+
+  <!-- Sai -->
+  <rect x="252" y="166" width="190" height="82" rx="6" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.3"/>
+  <text x="262" y="182" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">✕ SAI: Ngọn bị gập móc câu</text>
+  <rect x="294" y="192" width="90" height="26" rx="3" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <path d="M 264 205 L 368 205 Q 378 205 370 214 L 352 214" fill="none" stroke="#B91C1C" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="262" y="236" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#B91C1C">Gập đuôi → sóng xù đứt ngọn!</text>
+
+  <!-- 2. 3 góc nâng quấn trục -->
+  <rect x="40" y="272" width="416" height="152" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="54" y="292" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1C2321">2. Góc nâng khi lên trục (Quyết định độ phồng chân sóng):</text>
+
+  <!-- Trên nền (On-base) -->
+  <rect x="52" y="304" width="124" height="106" rx="6" fill="#E8F3F0"/>
+  <line x1="68" y1="364" x2="160" y2="364" stroke="#1C2321" stroke-width="2"/>
+  <circle cx="114" cy="346" r="14" fill="#1F5E55"/>
+  <text x="114" y="320" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1F5E55">Trên nền (135°)</text>
+  <text x="114" y="384" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#33403C">Phồng chân tối đa</text>
+  <text x="114" y="399" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#52605B">(Uốn lạnh đỉnh đầu)</text>
+
+  <!-- Nửa nền (Half-off base) -->
+  <rect x="186" y="304" width="124" height="106" rx="6" fill="#EAF2F8"/>
+  <line x1="202" y1="364" x2="294" y2="364" stroke="#1C2321" stroke-width="2"/>
+  <circle cx="256" cy="348" r="14" fill="#1D5B8C"/>
+  <text x="248" y="320" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">Nửa nền (90°)</text>
+  <text x="248" y="384" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#33403C">Phồng vừa tự nhiên</text>
+  <text x="248" y="399" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#52605B">(Phổ biến nhất)</text>
+
+  <!-- Dưới nền (Off-base) -->
+  <rect x="320" y="304" width="124" height="106" rx="6" fill="#FEF3C7"/>
+  <line x1="336" y1="364" x2="428" y2="364" stroke="#1C2321" stroke-width="2"/>
+  <circle cx="404" cy="350" r="14" fill="#B45309"/>
+  <text x="382" y="320" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Dưới nền (45°)</text>
+  <text x="382" y="384" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#33403C">Ít phồng gốc, sóng</text>
+  <text x="382" y="399" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#52605B">buông lơi (Setting)</text>
+
+  <!-- ================= PHẢI: BẢNG CỠ TRỤC & NHIỆT ĐỘ SETTING AN TOÀN ================= -->
+  <rect x="488" y="84" width="448" height="354" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="488" y="112" width="448" height="10" fill="#EAF2F8"/>
+  <text x="504" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. CHỌN CỠ TRỤC &amp; THÔNG SỐ NHIỆT MÁY SETTING AN TOÀN
+  </text>
+
+  <!-- Chọn cỡ trục -->
+  <rect x="504" y="134" width="416" height="122" rx="8" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="518" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">1. Nguyên tắc chọn đường kính trục uốn nóng (Setting):</text>
+
+  <circle cx="540" cy="186" r="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="2"/>
+  <text x="562" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1C2321">Trục nhỏ (14–16 mm):</text>
+  <text x="698" y="183" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Sóng nhỏ rõ, tóc ngắn/tóc khó ăn.</text>
+
+  <circle cx="540" cy="214" r="12.5" fill="#E8F3F0" stroke="#1F5E55" stroke-width="2"/>
+  <text x="562" y="213" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1F5E55">Trục trung (18–22 mm):</text>
+  <text x="708" y="213" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Sóng lơi chuẩn, cụp C phổ biến nhất.</text>
+
+  <circle cx="540" cy="242" r="14" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="562" y="243" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#B45309">Trục lớn (24–28 mm):</text>
+  <text x="702" y="243" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Cụp chữ C lớn, uốn mái bay, lơi nhẹ.</text>
+
+  <!-- Bảng cài nhiệt máy Setting (Chạy theo hiệp, lót tấm cách nhiệt) -->
+  <rect x="504" y="268" width="416" height="156" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="518" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">2. Thông số nhiệt máy Setting tham khảo (Chạy 2–3 hiệp ngắt nghỉ):</text>
+
+  <!-- Header bảng -->
+  <rect x="516" y="298" width="392" height="24" rx="4" fill="#EEF2F0"/>
+  <text x="526" y="314" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#1C2321">Chất tóc</text>
+  <text x="640" y="314" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#1C2321">Nhiệt độ (°C)</text>
+  <text x="744" y="314" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#1C2321">Thời gian / hiệp</text>
+
+  <text x="526" y="340" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#1E6B45">Tóc khỏe / Sợi to</text>
+  <text x="640" y="340" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">90°C – 110°C</text>
+  <text x="744" y="340" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">2–3 hiệp × 8–10p</text>
+
+  <line x1="516" y1="350" x2="908" y2="350" stroke="#E5EBE8" stroke-width="1"/>
+  <text x="526" y="368" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#1D5B8C">Tóc trung bình</text>
+  <text x="640" y="368" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">75°C – 90°C</text>
+  <text x="744" y="368" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">2 hiệp × 7–8 phút</text>
+
+  <line x1="516" y1="378" x2="908" y2="378" stroke="#E5EBE8" stroke-width="1"/>
+  <text x="526" y="396" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#B91C1C">Tóc yếu / Tẩy nhẹ</text>
+  <text x="640" y="396" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#B91C1C" font-weight="700">60°C – 75°C</text>
+  <text x="744" y="396" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#1C2321">2 hiệp × 5–6 phút</text>
+
+  <text x="518" y="416" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#B45309">
+    * Lót cách nhiệt dưới trục, chạy khô 100% rồi để nguội hẳn!
+  </text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="454" width="912" height="54" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="476" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Nguyên tắc an toàn chạy nhiệt Setting: </tspan>Thà chạy nhiệt thấp 2–3 hiệp ngắt nghỉ (giảm sốc nhiệt, giữ ẩm sóng bóng) còn hơn cài 120–140°C
+  </text>
+  <text x="40" y="495" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    chạy 1 mạch gây cháy khô lớp biểu bì! Kiểm tra sờ trục đã nguội hoàn toàn mới tiến hành dập thuốc số 2 định hình.
+  </text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" role="img" aria-labelledby="b26-t1 b26-d1">
+  <title id="b26-t1">Sơ đồ khắc phục khẩn cấp 4 sự cố hóa chất tại salon và Tháp phục hồi cấu trúc 3 tầng</title>
+  <desc id="b26-d1">Minh họa phác đồ xử lý khẩn cấp 4 sự cố hóa chất phổ biến (quá mềm hóa/nhũn, cháy xù ngọn, sai lệch màu nhuộm, kích ứng rát da đầu) và Tháp phục hồi cấu trúc tóc 3 tầng từ trong ra ngoài (Bond Builder, Keratin/Amino Acid, Lipid và axit pH 4.5).</desc>
+
+  <defs>
+    <marker id="arr-b26" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="536" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="534" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    XỬ LÝ KHẨN CẤP 4 SỰ CỐ HÓA CHẤT TẠI SALON &amp; THÁP PHỤC HỒI CẤU TRÚC 3 TẦNG
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nguyên tắc vàng khi gặp sự cố: Bình tĩnh – Ngừng hóa chất ngay lập tức – Trung hòa pH – Phục hồi đúng tầng cấu trúc bị tổn thương.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: PHÁC ĐỒ XỬ LÝ 4 SỰ CỐ KHẨN CẤP ================= -->
+  <rect x="24" y="84" width="516" height="354" rx="10" fill="#F9FBFA" stroke="#B91C1C" stroke-width="1.5"/>
+  <rect x="24" y="84" width="516" height="38" rx="10" fill="#FEE2E2"/>
+  <rect x="24" y="112" width="516" height="10" fill="#FEE2E2"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#B91C1C">
+    A. PHÁC ĐỒ CẤP CỨU 4 SỰ CỐ HÓA CHẤT PHỔ BIẾN NHẤT
+  </text>
+
+  <!-- Sự cố 1 -->
+  <rect x="40" y="134" width="484" height="66" rx="6" fill="#FFFFFF" stroke="#F4C2C2"/>
+  <text x="52" y="153" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">1. Tóc quá mềm hóa / Nhũn như bún khi uốn – duỗi (Over-processing)</text>
+  <text x="52" y="170" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">→ Xịt nước mát + khử kiềm ngay tại chỗ → Xả mát nhẹ tay (KHÔNG chải giật) →</text>
+  <text x="64" y="186" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">Bù Bond Builder + Keratin thủy phân 15p → Hạ nhiệt thật thấp hoặc dừng nhiệt.</text>
+
+  <!-- Sự cố 2 -->
+  <rect x="40" y="208" width="484" height="66" rx="6" fill="#FFFFFF" stroke="#EDD7A8"/>
+  <text x="52" y="227" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">2. Tóc cháy xù ngọn sau chạy nhiệt Setting hoặc kẹp là quá nóng</text>
+  <text x="52" y="244" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">→ TUYỆT ĐỐI không bôi lại thuốc số 1 hay kẹp nhiệt cao để "ép lại" →</text>
+  <text x="64" y="260" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">Ngâm phục hồi Amino Acid + Collagen ẩm sâu, cắt tỉa bỏ 1–2 cm ngọn cháy giòn.</text>
+
+  <!-- Sự cố 3 -->
+  <rect x="40" y="282" width="484" height="66" rx="6" fill="#FFFFFF" stroke="#C5D8E8"/>
+  <text x="52" y="301" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">3. Nhuộm bị xỉn ám xanh rêu / Rực chân tóc / Tối quá mức</text>
+  <text x="52" y="318" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">→ Ám xanh rêu: tắm màu nhẹ với chút đỏ/đồng ấm + dầu gội trong 3–5p;</text>
+  <text x="64" y="334" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">Rực chân: chấm màu tối hơn 1 Lv + Oxy 3% trong 10p → không tẩy thô bạo!</text>
+
+  <!-- Sự cố 4 -->
+  <rect x="40" y="356" width="484" height="68" rx="6" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.3"/>
+  <text x="52" y="375" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">4. Da đầu nóng rát, ngứa đỏ hoặc thuốc bắn vào mắt khách</text>
+  <text x="52" y="392" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">→ Dừng ngay, xả dòng nước mát liên tục (rửa mắt ít nhất 15 phút không dụi) →</text>
+  <text x="64" y="408" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">Dịu da bằng nước sạch/tinh chất làm dịu; chuyển y tế ngay nếu sưng hoặc đau mắt.</text>
+
+  <!-- ================= PHẢI: THÁP PHỤC HỒI CẤU TRÚC 3 TẦNG ================= -->
+  <rect x="556" y="84" width="380" height="354" rx="10" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="556" y="84" width="380" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="556" y="112" width="380" height="10" fill="#E8F3F0"/>
+  <text x="572" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#1F5E55">
+    B. THÁP PHỤC HỒI 3 TẦNG (TỪ LÕI RA NGOÀI)
+  </text>
+
+  <!-- Tầng 1 (Đáy lõi sâu nhất) -->
+  <rect x="572" y="140" width="348" height="82" rx="8" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="582" y="150" width="110" height="20" rx="4" fill="#1F5E55"/>
+  <text x="637" y="164" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">TẦNG 1: NỐI CẦU</text>
+  <text x="702" y="164" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Bond Builder (Hàn cầu S–S)</text>
+  <text x="582" y="188" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Tác động sâu nhất trong lõi Cortex.</text>
+  <text x="582" y="205" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Gia cố lại khung liên kết Disulfide đứt gãy do tẩy/uốn.</text>
+
+  <line x1="746" y1="222" x2="746" y2="240" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b26)"/>
+
+  <!-- Tầng 2 (Bù đạm lõi Cortex) -->
+  <rect x="572" y="244" width="348" height="82" rx="8" fill="#FFFFFF" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="582" y="254" width="110" height="20" rx="4" fill="#1D5B8C"/>
+  <text x="637" y="268" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">TẦNG 2: BÙ ĐẠM</text>
+  <text x="702" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Keratin &amp; Amino Acid</text>
+  <text x="582" y="292" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Bù đắp lỗ rỗng protein bị mất trong sợi tóc xốp cao.</text>
+  <text x="582" y="309" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Giúp sợi tóc lấy lại độ dai, đanh và độ đàn hồi thật.</text>
+
+  <line x1="746" y1="326" x2="746" y2="344" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b26)"/>
+
+  <!-- Tầng 3 (Khóa ẩm & Khép biểu bì ngoài cùng) -->
+  <rect x="572" y="348" width="348" height="78" rx="8" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="582" y="358" width="110" height="20" rx="4" fill="#1E6B45"/>
+  <text x="637" y="372" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#FFFFFF">TẦNG 3: KHÓA VẢY</text>
+  <text x="702" y="372" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">Lipid / Collagen &amp; pH 4.5</text>
+  <text x="582" y="395" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Khép chặt vảy biểu bì Cuticle giữ dưỡng chất ở bên trong.</text>
+  <text x="582" y="412" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Tạo độ bóng mượt bề mặt, giảm ma sát và chẻ ngọn.</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="454" width="912" height="64" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="478" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Phân biệt thật – giả: </tspan>Phủ bóng Silicone chỉ làm mượt bề mặt 2–3 ngày rồi khô lại;
+  </text>
+  <text x="40" y="499" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    Phục hồi cấu trúc đi đủ 3 tầng (Nối cầu → Bù đạm Keratin/Amino Acid → Khóa axit pH 4.5) giúp tóc dai khỏe bền 4–6 tuần!
+  </text>
+</svg>

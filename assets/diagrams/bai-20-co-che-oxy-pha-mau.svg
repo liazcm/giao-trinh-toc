@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 515" role="img" aria-labelledby="b20-t1 b20-d1">
+  <title id="b20-t1">Sơ đồ cơ chế 4 nồng độ Oxy trợ nhuộm (3%, 6%, 9%, 12%) và cách tính công thức pha màu cơ bản</title>
+  <desc id="b20-d1">So sánh chi tiết 4 mức Oxy trợ nhuộm 3%, 6%, 9% và 12% về số tông nâng sáng, khả năng bám hạt màu và ứng dụng thực tế tại salon, kèm công thức 3 bước tính nền và pha màu cơ bản.</desc>
+
+  <defs>
+    <marker id="arr-b20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="515" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="513" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    CƠ CHẾ 4 NỒNG ĐỘ OXY TRỢ NHUỘM (DEVELOPER) &amp; CÔNG THỨC PHA MÀU CƠ BẢN
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Oxy càng thấp → Bám hạt màu càng đậm &amp; bền • Oxy càng cao → Nâng sáng mạnh nhưng hạt màu bám nhạt hơn và dễ khô tóc.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: 4 THẺ NỒNG ĐỘ OXY ================= -->
+  <!-- Oxy 3% -->
+  <rect x="24" y="86" width="216" height="224" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="24" y="86" width="216" height="44" rx="10" fill="#E9F6EF"/>
+  <rect x="24" y="120" width="216" height="10" fill="#E9F6EF"/>
+  <text x="38" y="106" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1E6B45">Oxy 3% (10 Vol)</text>
+  <text x="38" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#33403C">Nâng 0 – 1 tông • Bám 100%</text>
+
+  <text x="38" y="152" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1C2321">Ứng dụng chính:</text>
+  <text x="38" y="170" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm tối / hạ tông màu.</text>
+  <text x="38" y="187" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm ngang tông hiện tại.</text>
+  <text x="38" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm phủ màu trên tóc tẩy</text>
+  <text x="48" y="219" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">(giữ màu sâu, ít hư tổn).</text>
+  <rect x="36" y="240" width="192" height="56" rx="6" fill="#FFFFFF" stroke="#C2E0CE"/>
+  <text x="46" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1E6B45">Độ bám hạt màu: Rất cao</text>
+  <text x="46" y="274" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">An toàn nhất cho tóc yếu,</text>
+  <text x="46" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">tóc đã qua tẩy sáng.</text>
+
+  <!-- Oxy 6% -->
+  <rect x="256" y="86" width="216" height="224" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="256" y="86" width="216" height="44" rx="10" fill="#EAF2F8"/>
+  <rect x="256" y="120" width="216" height="10" fill="#EAF2F8"/>
+  <text x="270" y="106" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1D5B8C">Oxy 6% (20 Vol)</text>
+  <text x="270" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#33403C">Nâng 1 – 2 tông • Bám 80%</text>
+
+  <text x="270" y="152" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1C2321">Ứng dụng chính:</text>
+  <text x="270" y="170" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm phủ bạc tiêu chuẩn.</text>
+  <text x="270" y="187" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm nâu trầm / nâu tự</text>
+  <text x="280" y="202" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">nhiên (Lv 3 → Lv 5).</text>
+  <text x="270" y="220" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Vào chân tóc (giảm rực).</text>
+  <rect x="268" y="240" width="192" height="56" rx="6" fill="#FFFFFF" stroke="#C5D8E8"/>
+  <text x="278" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">Độ bám hạt màu: Cân bằng</text>
+  <text x="278" y="274" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">Loại Oxy đa năng dùng nhiều</text>
+  <text x="278" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">nhất hằng ngày tại salon.</text>
+
+  <!-- Oxy 9% -->
+  <rect x="488" y="86" width="216" height="224" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="488" y="86" width="216" height="44" rx="10" fill="#FEF3C7"/>
+  <rect x="488" y="120" width="216" height="10" fill="#FEF3C7"/>
+  <text x="502" y="106" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B45309">Oxy 9% (30 Vol)</text>
+  <text x="502" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#33403C">Nâng 2 – 3 tông • Bám 60%</text>
+
+  <text x="502" y="152" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1C2321">Ứng dụng chính:</text>
+  <text x="502" y="170" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm nâng tông từ nền</text>
+  <text x="512" y="185" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">đen VN (Lv 3 → Lv 6).</text>
+  <text x="502" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Nhuộm các màu sáng trung</text>
+  <text x="512" y="219" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">bình trên tóc khỏe.</text>
+  <rect x="500" y="240" width="192" height="56" rx="6" fill="#FFFFFF" stroke="#EDD7A8"/>
+  <text x="510" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Lưu ý quan trọng:</text>
+  <text x="510" y="274" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">Hạn chế bôi sát da đầu nhạy</text>
+  <text x="510" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">cảm (dễ rát và rực chân!).</text>
+
+  <!-- Oxy 12% -->
+  <rect x="720" y="86" width="216" height="224" rx="10" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.6"/>
+  <rect x="720" y="86" width="216" height="44" rx="10" fill="#FEE2E2"/>
+  <rect x="720" y="120" width="216" height="10" fill="#FEE2E2"/>
+  <text x="734" y="106" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#B91C1C">Oxy 12% (40 Vol)</text>
+  <text x="734" y="123" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#33403C">Nâng 3 – 4 tông • Bám thấp</text>
+
+  <text x="734" y="152" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" font-weight="700" fill="#1C2321">Ứng dụng giới hạn:</text>
+  <text x="734" y="170" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">• Chỉ dùng đi với màu nâng</text>
+  <text x="744" y="185" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">tông (0/00) trên tóc thật khỏe.</text>
+  <text x="734" y="204" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#B91C1C" font-weight="600">• CẤM bôi sát da đầu &amp; cấm</text>
+  <text x="744" y="219" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#B91C1C" font-weight="600">pha bột tẩy trên tóc yếu!</text>
+  <rect x="732" y="240" width="192" height="56" rx="6" fill="#FFFFFF" stroke="#F4C2C2"/>
+  <text x="742" y="258" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B91C1C">Cảnh báo hư tổn cao:</text>
+  <text x="742" y="274" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">Tỏa nhiệt mạnh, phá hủy lõi</text>
+  <text x="742" y="288" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#52605B">Cortex, màu rất nhanh trôi.</text>
+
+  <!-- ================= HÀNG 2: SƠ ĐỒ TÍNH CÔNG THỨC PHA MÀU 3 BƯỚC ================= -->
+  <rect x="24" y="328" width="912" height="170" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="40" y="352" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    CÔNG THỨC 3 BƯỚC TÍNH NỀN &amp; PHA MÀU CƠ BẢN (VÍ DỤ THỰC TẾ: TÓC ĐEN LEVEL 3 → NÂU LẠNH LEVEL 6)
+  </text>
+
+  <!-- Bước 1 -->
+  <rect x="40" y="366" width="268" height="114" rx="8" fill="#FFFFFF" stroke="#C5D5CE"/>
+  <text x="54" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Bước 1: Tính chênh lệch Level</text>
+  <text x="54" y="406" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">Level mục tiêu − Level hiện tại</text>
+  <text x="54" y="424" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1D5B8C">= 6 − 3 = Nâng 3 tông</text>
+  <text x="54" y="446" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">→ Chọn Oxy 9% (cho thân/ngọn)</text>
+  <text x="54" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">và hạ Oxy 6% (cho chân tóc).</text>
+
+  <line x1="308" y1="422" x2="334" y2="422" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b20)"/>
+
+  <!-- Bước 2 -->
+  <rect x="340" y="366" width="268" height="114" rx="8" fill="#FFFFFF" stroke="#C5D5CE"/>
+  <text x="354" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">Bước 2: Xác định Màu ẩn &amp; Mix khử</text>
+  <text x="354" y="406" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">Lên Level 6 sẽ bộc lộ màu ẩn CAM.</text>
+  <text x="354" y="424" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#2563EB">→ Thêm Mix Xanh Dương (0/88)</text>
+  <text x="354" y="446" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">Tỷ lệ màu mix khử cơ bản: 5–10%</text>
+  <text x="354" y="462" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#52605B">tổng lượng màu chính (ví dụ 5–10g).</text>
+
+  <line x1="608" y1="422" x2="634" y2="422" stroke="#1F5E55" stroke-width="2" marker-end="url(#arr-b20)"/>
+
+  <!-- Bước 3 -->
+  <rect x="640" y="366" width="280" height="114" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="654" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Bước 3: Cân tỷ lệ chuẩn 1 : 1</text>
+  <text x="654" y="406" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Màu mục tiêu (6.1 / 7.1): 100g</text>
+  <text x="654" y="423" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Mix Xanh dương (0/88): 8g</text>
+  <text x="654" y="440" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.8" fill="#1C2321">• Oxy 9% (tỷ lệ 1:1): 108g</text>
+  <text x="654" y="464" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="700" fill="#1E6B45">✓ Trộn đều mịn, dùng ngay trong 15p!</text>
+</svg>

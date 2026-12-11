@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b13-t1 b13-d1">
+  <title id="b13-t1">Sơ đồ kỹ thuật tỉa làm mềm ngọn Point Cutting và bản đồ 3 vùng an toàn khi dùng kéo tỉa răng cưa</title>
+  <desc id="b13-d1">Bên trái minh họa góc đặt mũi kéo Point Cutting 30 đến 45 độ ở 1 đến 2 cm cuối ngọn tóc giúp làm mềm tự nhiên; bên phải minh họa 3 vùng trên tép tóc khi dùng kéo tỉa răng cưa gồm Vùng cấm sát chân 0 đến 5 cm, Vùng giảm dày thân giữa và Vùng làm mềm ngọn cùng quy tắc chừa lớp áo bề mặt.</desc>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT TỈA LÀM MỀM NGỌN: POINT CUTTING &amp; DÙNG KÉO TỈA ĐÚNG TỶ LỆ
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nguyên tắc: Tỉa chỉ dùng để làm mềm đường viền và giảm độ dày cục bộ — KHÔNG dùng kéo tỉa để chữa lỗi cắt lệch!
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: POINT CUTTING (TỈA MŨI KÉO) ================= -->
+  <rect x="24" y="84" width="448" height="354" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="112" width="448" height="10" fill="#E8F3F0"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    A. TỈA MŨI KÉO (POINT CUTTING — GÓC 30°–45°)
+  </text>
+
+  <!-- Hình 1: ĐÚNG — Đặt mũi kéo nghiêng 30–45° ở 1–2 cm ngọn -->
+  <rect x="40" y="134" width="416" height="148" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.4"/>
+  <text x="54" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">✓ ĐÚNG: Góc nhọn 30°–45°, nhấp nông 1–2 cm phần ngọn</text>
+
+  <!-- Tép tóc kẹp giữa 2 ngón tay hướng lên trên (x=70..186) -->
+  <rect x="74" y="218" width="110" height="44" rx="4" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.5"/>
+  <!-- 2 ngón tay kẹp ngang -->
+  <rect x="64" y="210" width="130" height="14" rx="7" fill="#FFFFFF" stroke="#1C2321" stroke-width="1.6"/>
+  <!-- Phần ngọn nhô lên trên ngón tay có vết răng cưa mềm li ti -->
+  <polyline points="74,210 74,178 86,192 98,176 110,192 122,176 134,192 146,176 158,192 170,178 184,190 184,210" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.8"/>
+  <!-- Mũi kéo nghiêng 35° đi vào phần ngọn -->
+  <line x1="158" y1="164" x2="122" y2="196" stroke="#1C2321" stroke-width="3" stroke-linecap="round"/>
+  <line x1="170" y1="172" x2="122" y2="196" stroke="#1D5B8C" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="192" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">30°–45°</text>
+
+  <!-- Chú thích Khối 1 -->
+  <text x="242" y="178" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Chỉ dùng 1/3 đầu mũi kéo.</text>
+  <text x="242" y="196" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Giữ ngón tay cách đầu kéo</text>
+  <text x="252" y="211" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">an toàn, không cắt vào tay.</text>
+  <text x="242" y="230" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Độ sâu nhấp chỉ 1–2 cm.</text>
+  <text x="242" y="252" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1E6B45">→ Mềm viền, giữ nguyên độ dài!</text>
+
+  <!-- Hình 2: SAI — Cắt quá ngang hoặc đâm sâu -->
+  <rect x="40" y="294" width="416" height="130" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.4"/>
+  <text x="54" y="314" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">✕ SAI: Đặt kéo quá ngang (80–90°) hoặc đâm sâu &gt; 4 cm</text>
+
+  <polyline points="74,406 74,344 96,386 116,338 140,392 162,340 184,386 184,406" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="129" y="418" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">Răng cưa sâu, lởm chởm!</text>
+
+  <text x="210" y="340" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Góc quá ngang: làm ngắn hụt khung</text>
+  <text x="220" y="355" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">tóc, tạo vết cắt cứng loang lổ.</text>
+  <text x="210" y="375" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Đâm sâu &gt; 4 cm: làm mỏng xác đuôi</text>
+  <text x="220" y="390" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">tóc (đặc biệt tối kỵ với tóc mảnh).</text>
+  <text x="210" y="410" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">→ Luôn tỉa nhẹ ít một, kiểm tra rồi mới thêm!</text>
+
+  <!-- ================= KHỐI PHẢI: 3 VÙNG AN TOÀN KÉO TỈA RĂNG CƯA ================= -->
+  <rect x="488" y="84" width="448" height="354" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="488" y="112" width="448" height="10" fill="#EAF2F8"/>
+  <text x="504" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. BẢN ĐỒ 3 VÙNG TRÊN TÉP TÓC KHI DÙNG KÉO TỈA RĂNG CƯA
+  </text>
+
+  <!-- Thanh tép tóc dọc chia làm 3 vùng (x=512..588, y=144..348) -->
+  <!-- Đường da đầu trên cùng -->
+  <line x1="504" y1="144" x2="600" y2="144" stroke="#1C2321" stroke-width="2.4"/>
+  <text x="552" y="138" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1C2321">Da đầu (Chân tóc)</text>
+
+  <!-- Vùng 1: 1/3 Chân tóc (0–5 cm) — VÙNG CẤM ĐỎ -->
+  <rect x="520" y="146" width="64" height="66" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="552" y="176" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">CẤM</text>
+  <text x="552" y="192" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#B91C1C">0 – 5 cm</text>
+
+  <!-- Vùng 2: 1/3 Thân giữa — GIẢM DÀY CÓ KIỂM SOÁT (VÀNG) -->
+  <rect x="520" y="212" width="64" height="68" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/>
+  <text x="552" y="242" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">THÂN</text>
+  <text x="552" y="258" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#B45309">Giảm dày</text>
+
+  <!-- Vùng 3: 1/3 Ngọn tóc — LÀM MỀM AN TOÀN (XANH) -->
+  <rect x="520" y="280" width="64" height="68" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.6"/>
+  <text x="552" y="310" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">NGỌN</text>
+  <text x="552" y="326" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#1E6B45">Làm mềm</text>
+
+  <!-- Giải thích 3 vùng bên phải thanh tép tóc -->
+  <!-- Vùng Đỏ -->
+  <line x1="584" y1="178" x2="606" y2="178" stroke="#B91C1C" stroke-width="1.4"/>
+  <rect x="606" y="144" width="314" height="66" rx="6" fill="#FFFFFF" stroke="#F4C2C2" stroke-width="1.2"/>
+  <text x="618" y="162" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">1. Vùng CẤM (0–5 cm sát chân + Lớp áo ngoài):</text>
+  <text x="618" y="179" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Tỉa sát chân tạo chùm tóc ngắn dựng xù như chổi;</text>
+  <text x="618" y="195" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">chừa nguyên 1–1.5 cm lớp áo đỉnh phủ bóng mượt.</text>
+
+  <!-- Vùng Vàng -->
+  <line x1="584" y1="246" x2="606" y2="246" stroke="#B45309" stroke-width="1.4"/>
+  <rect x="606" y="216" width="314" height="62" rx="6" fill="#FFFFFF" stroke="#EDD7A8" stroke-width="1.2"/>
+  <text x="618" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">2. Vùng Thân giữa (Chỉ dùng cho tóc dày/nặng):</text>
+  <text x="618" y="250" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Nhấp 1–2 lần cách nhau 2–3 cm ở lớp trong; tuyệt</text>
+  <text x="618" y="266" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">đối KHÔNG nhấp lặp lại tại cùng một vị trí!</text>
+
+  <!-- Vùng Xanh -->
+  <line x1="584" y1="314" x2="606" y2="314" stroke="#1E6B45" stroke-width="1.4"/>
+  <rect x="606" y="284" width="314" height="64" rx="6" fill="#FFFFFF" stroke="#C2E0CE" stroke-width="1.2"/>
+  <text x="618" y="302" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E6B45">3. Vùng Ngọn tóc (1/3 cuối — An toàn nhất):</text>
+  <text x="618" y="318" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Nhấp nhẹ 1 lần bằng kéo tỉa 15–25% để làm mềm</text>
+  <text x="618" y="334" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">viền, giúp ngọn tóc ôm cụp tự nhiên khi sấy.</text>
+
+  <!-- Hộp chọn tỷ lệ kéo tỉa -->
+  <rect x="504" y="362" width="416" height="62" rx="6" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="516" y="381" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">Chọn tỷ lệ kéo tỉa răng cưa chuẩn cho người mới:</text>
+  <text x="516" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Kéo 15–20%: An toàn nhất, làm mềm tinh tế, khó bị lỗ (khuyên dùng).</text>
+  <text x="516" y="414" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Kéo 25–30%: Giảm dày tóc khỏe/dày • Tránh kéo &gt; 40% khi mới học!</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="452" width="912" height="50" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="481" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Quy tắc vàng khi tỉa: </tspan>Tỉa trên tóc KHÔ (hoặc ráo 80%) để thấy ngay lượng tóc giảm đi thực tế — tóc ướt dính bết rất dễ khiến bạn tỉa quá tay!
+  </text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 532" role="img" aria-labelledby="b18-t1 b18-d1">
+  <title id="b18-t1">Sơ đồ kỹ thuật kẹp là thẳng (Duỗi tự nhiên) và sấy hoàn thiện phom tóc uốn duỗi</title>
+  <desc id="b18-d1">So sánh góc kẹp máy là tạo độ phồng chân tự nhiên (cung chữ C nhẹ, góc 90 độ ra khỏi da đầu) với lỗi ép gập sát chân tóc 0 độ gây gãy chân và bết xẹp, kèm bảng mức nhiệt máy là theo chất tóc và kỹ thuật sấy hoàn thiện.</desc>
+
+  <defs>
+    <marker id="arr-b18-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E6B45"/>
+    </marker>
+    <marker id="arr-b18-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="532" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="530" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT KẸP LÀ THẲNG (DUỖI TỰ NHIÊN) &amp; SẤY HOÀN THIỆN PHOM UỐN / DUỖI
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Duỗi tự nhiên đẹp là thẳng mượt bóng nhưng chân tóc vẫn có độ phồng nhẹ, ngọn ôm mềm — không thẳng đơ ép sát đầu!
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= TRÁI: GÓC KẸP MÁY LÀ (ĐÚNG vs SAI) ================= -->
+  <rect x="24" y="84" width="460" height="348" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="460" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="112" width="460" height="10" fill="#E8F3F0"/>
+  <text x="40" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1F5E55">
+    A. GÓC KẸP MÁY LÀ TẠO ĐỘ PHỒNG TỰ NHIÊN (TRÁNH GÃY CHÂN)
+  </text>
+
+  <!-- Đúng: nâng nhẹ 90° từ chân rồi uốn cung chữ C mềm -->
+  <rect x="40" y="134" width="428" height="140" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.4"/>
+  <text x="54" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1E6B45">✓ ĐÚNG: Kéo nâng 90° khỏi da đầu, đi cung chữ C nhẹ ôm ngọn</text>
+
+  <!-- Đường cong hộp sọ -->
+  <path d="M 62 172 Q 94 206 86 254" fill="none" stroke="#1C2321" stroke-width="2.4"/>
+  <!-- Tép tóc đi ra vuông góc rồi uốn cung C tự nhiên xuống -->
+  <path d="M 88 202 C 138 196 178 214 196 258" fill="none" stroke="#1E6B45" stroke-width="3.2" marker-end="url(#arr-b18-ok)"/>
+  <!-- Bản máy là kẹp dọc cung C -->
+  <rect x="112" y="191" width="38" height="12" rx="3" transform="rotate(14 131 197)" fill="#1F5E55" stroke="#1C2321" stroke-width="1.3"/>
+  <text x="218" y="182" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Chia tép mỏng 0.5–1.0 cm, sấy</text>
+  <text x="228" y="198" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">khô 100% trước khi kẹp là.</text>
+  <text x="218" y="218" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Đặt lược chịu nhiệt đi trước bản</text>
+  <text x="228" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">là, kéo đều tay (1–2 giây/10 cm).</text>
+  <text x="218" y="256" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" font-weight="700" fill="#1E6B45">→ Chân phồng mềm, ngọn ôm tự nhiên!</text>
+
+  <!-- Sai: ép kéo gập xuống 0° sát da đầu -->
+  <rect x="40" y="286" width="428" height="132" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.4"/>
+  <text x="54" y="306" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">✕ SAI: Bẻ gập 90° ép thẳng xuống cổ hoặc dừng yên 1 chỗ</text>
+
+  <path d="M 62 322 Q 94 356 86 404" fill="none" stroke="#1C2321" stroke-width="2.4"/>
+  <!-- Tép tóc bị bẻ gãy góc vuông ngay chân -->
+  <polyline points="88,350 104,350 104,404" fill="none" stroke="#B91C1C" stroke-width="3.2" marker-end="url(#arr-b18-err)"/>
+  <circle cx="104" cy="350" r="6" fill="none" stroke="#B91C1C" stroke-width="2"/>
+  <text x="116" y="346" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#B91C1C">Gãy chân!</text>
+
+  <text x="218" y="334" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Kẹp gập sát chân làm gãy khúc</text>
+  <text x="228" y="350" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">và bết xẹp sát hộp sọ.</text>
+  <text x="218" y="370" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Kẹp khi tóc còn ướt bốc khói xèo</text>
+  <text x="228" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">làm nổ bọt hơi nước cháy lõi tóc!</text>
+  <text x="218" y="406" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B91C1C">→ Tóc xơ khô, gãy rụng chân hàng loạt.</text>
+
+  <!-- ================= PHẢI: NHIỆT ĐỘ MÁY LÀ & SẤY HOÀN THIỆN ================= -->
+  <rect x="500" y="84" width="436" height="348" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="500" y="84" width="436" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="500" y="112" width="436" height="10" fill="#EAF2F8"/>
+  <text x="516" y="108" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1D5B8C">
+    B. THANG NHIỆT MÁY LÀ &amp; SẤY HOÀN THIỆN PHOM UỐN / DUỖI
+  </text>
+
+  <!-- Bảng nhiệt máy là -->
+  <rect x="516" y="134" width="404" height="146" rx="8" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="528" y="154" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">1. Mức nhiệt máy là (Flat Iron) theo chất tóc (2–3 lượt/tép):</text>
+
+  <rect x="528" y="166" width="120" height="98" rx="6" fill="#E9F6EF"/>
+  <text x="588" y="185" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">190°C – 200°C</text>
+  <text x="588" y="203" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="600" fill="#1C2321">Tóc khỏe / Xoăn</text>
+  <text x="588" y="220" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#52605B">Đi chậm đều tay,</text>
+  <text x="588" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#52605B">tạo độ bóng kính.</text>
+  <text x="588" y="253" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#1E6B45">3–4 lượt nhẹ</text>
+
+  <rect x="658" y="166" width="120" height="98" rx="6" fill="#EAF2F8"/>
+  <text x="718" y="185" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1D5B8C">170°C – 180°C</text>
+  <text x="718" y="203" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="600" fill="#1C2321">Tóc trung bình</text>
+  <text x="718" y="220" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#52605B">Mức chuẩn an toàn</text>
+  <text x="718" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#52605B">nhất tại salon VN.</text>
+  <text x="718" y="253" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#1D5B8C">2–3 lượt đều</text>
+
+  <rect x="788" y="166" width="120" height="98" rx="6" fill="#FEF3C7"/>
+  <text x="848" y="185" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B45309">140°C – 160°C</text>
+  <text x="848" y="203" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="600" fill="#1C2321">Tóc yếu / Tẩy</text>
+  <text x="848" y="220" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#52605B">Đi nhanh tay, giảm</text>
+  <text x="848" y="234" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#52605B">lực ép ở phần ngọn.</text>
+  <text x="848" y="253" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="700" fill="#B45309">1–2 lượt nhanh</text>
+
+  <!-- Sấy hoàn thiện -->
+  <rect x="516" y="292" width="404" height="126" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="528" y="312" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">2. Kỹ thuật sấy hoàn thiện sau khi xả thuốc số 2:</text>
+  <text x="528" y="333" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• <tspan font-weight="700" fill="#1D5B8C">Tóc duỗi thẳng:</tspan> Sấy xuôi góc 45° từ trên xuống bằng tay kết hợp</text>
+  <text x="538" y="349" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">lược bán nguyệt để kiểm tra độ thẳng tự nhiên thật sự (không cần là lại).</text>
+  <text x="528" y="370" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• <tspan font-weight="700" fill="#1F5E55">Tóc uốn sóng / cụp:</tspan> Sấy khô chân 80% → gom 2–4 lọn xoắn nhẹ</text>
+  <text x="538" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">bằng tay ở gió nhẹ – ấm vừa → bấm gió lạnh khóa sóng rồi mới tách tơi.</text>
+  <text x="528" y="407" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" font-weight="600" fill="#1E6B45">✓ Hướng dẫn khách tự sấy bằng tay ngay tại ghế để về nhà tự làm được!</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="448" width="912" height="66" rx="8" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="472" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Bí quyết giữ thẳng đẹp lâu: </tspan>Khi dập thuốc số 2 cho tóc duỗi, chải toàn bộ mái tóc rơi thẳng tự nhiên —
+  </text>
+  <text x="40" y="494" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    nhắc khách tuyệt đối KHÔNG vén tóc sau tai, không cúi gập cổ hay kẹp tóc trong suốt 15 phút chờ định hình!
+  </text>
+</svg>

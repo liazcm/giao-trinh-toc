@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" role="img" aria-labelledby="b33-t1 b33-d1">
+  <title id="b33-t1">Sơ đồ 4 trụ cột Tư duy Chủ salon: Quy trình SOP, Tài chính định giá, Nhân sự và Thương hiệu hệ thống</title>
+  <desc id="b33-d1">Minh họa sự chuyển dịch từ mô hình Thợ tự làm sang Chủ xây dựng hệ thống salon với 4 trụ cột quản trị: Chuẩn hóa SOP, Tài chính và định giá theo giá trị, Quản trị nhân sự đào tạo kế cận, và Xây dựng trải nghiệm thương hiệu đồng nhất.</desc>
+
+  <defs>
+    <marker id="arr-b33" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="536" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="534" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    TƯ DUY CHỦ SALON: 4 TRỤ CỘT QUẢN TRỊ VẬN HÀNH &amp; XÂY DỰNG HỆ THỐNG BỀN VỮNG
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Thợ giỏi chỉ làm ra thu nhập khi trực tiếp đứng ghế; Chủ salon xây hệ thống để chất lượng đồng đều và vận hành ổn định lâu dài.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: CHUYỂN DỊCH TỪ THỢ MỞ TIỆM SANG CHỦ XÂY HỆ THỐNG ================= -->
+  <rect x="24" y="84" width="420" height="86" rx="8" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.4"/>
+  <text x="38" y="106" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#B91C1C">Bẫy "Thợ làm chủ" (Phụ thuộc 1 cá nhân)</text>
+  <text x="38" y="125" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Chủ tự ôm hết khách chính, vắng chủ là tiệm rối loạn.</text>
+  <text x="38" y="142" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Định giá rẻ theo tiệm kế bên → làm mệt nhưng không có lãi.</text>
+  <text x="38" y="159" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">• Không có quy trình rõ → nhân sự làm sai, nghỉ việc liên tục.</text>
+
+  <line x1="448" y1="127" x2="508" y2="127" stroke="#1F5E55" stroke-width="2.4" marker-end="url(#arr-b33)"/>
+  <text x="478" y="117" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1F5E55">Chuyển</text>
+  <text x="478" y="143" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1F5E55">tư duy</text>
+
+  <rect x="516" y="84" width="420" height="86" rx="8" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <text x="530" y="106" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1E6B45">Mô hình "Chủ xây hệ thống" (Vận hành chuẩn hóa)</text>
+  <text x="530" y="125" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Chất lượng đồng nhất nhờ quy trình chuẩn (SOP) và kiểm soát.</text>
+  <text x="530" y="142" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Định giá theo giá trị dịch vụ, kiểm soát rõ định mức &amp; lợi nhuận.</text>
+  <text x="530" y="159" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Đào tạo được đội ngũ kế cận gắn bó, cùng phát triển thu nhập.</text>
+
+  <!-- ================= HÀNG 2: 4 TRỤ CỘT QUẢN TRỊ SALON ================= -->
+  <text x="24" y="198" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#52605B">
+    4 TRỤ CỘT CỐT LÕI XÂY DỰNG HỆ THỐNG SALON VỮNG MẠNH TẠI VIỆT NAM
+  </text>
+
+  <!-- Trụ 1 -->
+  <rect x="24" y="210" width="216" height="226" rx="10" fill="#F6FBF8" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="210" width="216" height="38" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="238" width="216" height="10" fill="#E8F3F0"/>
+  <text x="36" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1F5E55">1. Quy trình chuẩn (SOP)</text>
+  <text x="36" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Chuẩn hóa đón khách, gội,</text>
+  <text x="46" y="283" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">tư vấn, pha thuốc, bảo hành.</text>
+  <text x="36" y="303" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Checklist mở/đóng ca 5S.</text>
+  <text x="36" y="323" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Hệ thống đặt lịch (Booking)</text>
+  <text x="46" y="338" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">giảm ùn tắc cuối tuần.</text>
+  <text x="36" y="366" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1F5E55">Mục tiêu:</text>
+  <text x="36" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">Khách đến bất kỳ ngày nào</text>
+  <text x="36" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">cũng nhận trải nghiệm chuẩn.</text>
+
+  <!-- Trụ 2 -->
+  <rect x="256" y="210" width="216" height="226" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="256" y="210" width="216" height="38" rx="10" fill="#EAF2F8"/>
+  <rect x="256" y="238" width="216" height="10" fill="#EAF2F8"/>
+  <text x="268" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1D5B8C">2. Tài chính &amp; Định giá</text>
+  <text x="268" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Tách rõ Chi phí cố định</text>
+  <text x="278" y="283" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">(mặt bằng, lương, điện nước)</text>
+  <text x="278" y="298" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">&amp; Chi phí biến đổi (thuốc).</text>
+  <text x="268" y="318" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Kiểm soát kho hóa chất cân</text>
+  <text x="278" y="333" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">đúng định mức, chống thất thoát.</text>
+  <text x="268" y="366" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1D5B8C">Mục tiêu:</text>
+  <text x="268" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">Không đua giảm giá phá thị</text>
+  <text x="268" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">trường; lợi nhuận thật rõ ràng.</text>
+
+  <!-- Trụ 3 -->
+  <rect x="488" y="210" width="216" height="226" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.6"/>
+  <rect x="488" y="210" width="216" height="38" rx="10" fill="#FEF3C7"/>
+  <rect x="488" y="238" width="216" height="10" fill="#FEF3C7"/>
+  <text x="500" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#B45309">3. Nhân sự &amp; Đào tạo</text>
+  <text x="500" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Lộ trình thăng bậc minh bạch</text>
+  <text x="510" y="283" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">từ thợ phụ lên thợ chính.</text>
+  <text x="500" y="303" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Lịch đào tạo nội bộ định kỳ</text>
+  <text x="510" y="318" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">mỗi tuần (đồng bộ tay nghề).</text>
+  <text x="500" y="338" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cơ chế lương thưởng rõ ràng.</text>
+  <text x="500" y="366" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#B45309">Mục tiêu:</text>
+  <text x="500" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">Giữ người bằng môi trường</text>
+  <text x="500" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">học hỏi &amp; chia sẻ công bằng.</text>
+
+  <!-- Trụ 4 -->
+  <rect x="720" y="210" width="216" height="226" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="720" y="210" width="216" height="38" rx="10" fill="#E9F6EF"/>
+  <rect x="720" y="238" width="216" height="10" fill="#E9F6EF"/>
+  <text x="732" y="234" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1E6B45">4. Giá trị &amp; Thương hiệu</text>
+  <text x="732" y="268" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Định vị tệp khách mục tiêu</text>
+  <text x="742" y="283" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">rõ (công sở, sinh viên, gia đình).</text>
+  <text x="732" y="303" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Chăm sóc dữ liệu khách hàng</text>
+  <text x="742" y="318" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">(CRM), bảo hành minh bạch.</text>
+  <text x="732" y="338" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Hình ảnh thật, nội dung thật.</text>
+  <text x="732" y="366" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" font-weight="700" fill="#1E6B45">Mục tiêu:</text>
+  <text x="732" y="382" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">Khách chọn salon vì uy tín</text>
+  <text x="732" y="397" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.1" fill="#52605B">và sự an tâm, không vì rẻ nhất.</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="454" width="912" height="64" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="478" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Lời khuyên trước khi mở salon: </tspan>Hãy làm xuất sắc vai trò Thợ chính, đồng thời học cách quản lý kho – tính chi phí
+  </text>
+  <text x="40" y="499" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    và kèm cặp thợ phụ ngay từ khi còn làm thuê để giảm tới 80% rủi ro vận hành khi tự đứng ra làm chủ!
+  </text>
+</svg>

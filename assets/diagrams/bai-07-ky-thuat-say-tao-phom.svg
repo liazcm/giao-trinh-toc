@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img" aria-labelledby="b7-t1 b7-d1">
+  <title id="b7-t1">Sơ đồ kỹ thuật sấy khô cơ bản và sấy tạo phom bằng tay (hướng gió, khoảng cách nhiệt, quy trình 4 bước)</title>
+  <desc id="b7-d1">So sánh hướng gió sấy đúng 45 độ xuôi chiều biểu bì cách tóc 15 đến 20cm với lỗi sấy ngược xù tóc và sấy chĩa mặt khách, cùng quy trình 4 bước sấy tạo phom bằng tay từ thấm khăn, sấy chân tóc, tạo phom thân ngọn đến khóa gió lạnh.</desc>
+
+  <defs>
+    <marker id="arr-b7-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E6B45"/>
+    </marker>
+    <marker id="arr-b7-err" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arr-b7-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D5B8C"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="530" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="528" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    KỸ THUẬT SẤY KHÔ &amp; SẤY TẠO PHOM BẰNG TAY (HƯỚNG GIÓ – KHOẢNG CÁCH – 4 BƯỚC)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nguyên lý: Gió xuôi 45° khép vảy Cuticle tạo độ bóng; khoảng cách 15–20 cm bảo vệ da đầu; gió lạnh (Cool shot) khóa liên kết Hydro.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG TRÊN: SO SÁNH HƯỚNG GIÓ ĐÚNG vs SAI ================= -->
+  <!-- Ô TRÁI: SẤY ĐÚNG -->
+  <rect x="24" y="84" width="448" height="236" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="36" rx="10" fill="#E9F6EF"/>
+  <rect x="24" y="110" width="448" height="10" fill="#E9F6EF"/>
+  <text x="40" y="107" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#1E6B45">
+    ✓ ĐÚNG: GÓC GIÓ 45° XUÔI BIỂU BÌ &amp; CÁCH 15–20 CM
+  </text>
+
+  <!-- Đầu khách nghiêng mặt phải nhìn sang phải, thợ sấy từ trên xuống -->
+  <circle cx="106" cy="184" r="24" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Mái tóc đổ mượt xuống từ đỉnh đầu -->
+  <path d="M 96 160 Q 128 162 134 202 Q 138 240 128 286" fill="none" stroke="#1C2321" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 104 162 Q 138 166 144 206 Q 148 242 138 286" fill="none" stroke="#52605B" stroke-width="4" stroke-linecap="round"/>
+  <!-- Vảy biểu bì nằm phẳng mịn (nhỏ) -->
+  <text x="72" y="256" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" font-weight="600" fill="#1E6B45">Vảy Cuticle</text>
+  <text x="72" y="270" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">nằm phẳng,</text>
+  <text x="72" y="284" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">tóc bóng mượt</text>
+
+  <!-- Máy sấy gắn mỏ vịt đặt trên cao bên phải, thổi chéo xuống 45 độ -->
+  <g transform="translate(238, 134) rotate(148 40 22)">
+    <rect x="0" y="6" width="68" height="28" rx="10" fill="#E8F3F0" stroke="#1C2321" stroke-width="1.8"/>
+    <polygon points="68,10 86,6 86,34 68,30" fill="#1E6B45" stroke="#1C2321" stroke-width="1.6"/>
+    <rect x="22" y="34" width="16" height="36" rx="4" fill="#FFFFFF" stroke="#1C2321" stroke-width="1.8"/>
+  </g>
+
+  <!-- Tia gió xuôi góc 45° từ mỏ vịt xuống thân tóc -->
+  <line x1="226" y1="168" x2="152" y2="212" stroke="#1E6B45" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-b7-ok)"/>
+  <line x1="234" y1="180" x2="158" y2="226" stroke="#1E6B45" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-b7-ok)"/>
+  <line x1="240" y1="192" x2="164" y2="240" stroke="#1E6B45" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-b7-ok)"/>
+
+  <!-- Thước đo khoảng cách 15-20 cm -->
+  <line x1="158" y1="258" x2="238" y2="258" stroke="#1D5B8C" stroke-width="1.6" marker-start="url(#arr-b7-blue)" marker-end="url(#arr-b7-blue)"/>
+  <text x="198" y="275" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">15 – 20 cm</text>
+
+  <!-- Chú thích ngắn bên phải trong Ô Trái -->
+  <text x="316" y="150" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E6B45">Gắn đầu mỏ vịt</text>
+  <text x="316" y="165" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Tập trung luồng gió</text>
+  <text x="316" y="179" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">không tản xù tóc.</text>
+
+  <text x="316" y="212" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">Lắc máy liên tục</text>
+  <text x="316" y="227" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">Không giữ đứng yên</text>
+  <text x="316" y="241" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">quá 2–3 giây/điểm.</text>
+
+  <text x="40" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#1E6B45">
+    → Luồng gió luôn hướng xuống/ra sau — không thổi thẳng vào mặt khách.
+  </text>
+
+  <!-- Ô PHẢI: SẤY SAI -->
+  <rect x="488" y="84" width="448" height="236" rx="10" fill="#FEF7F7" stroke="#B91C1C" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="36" rx="10" fill="#FEE2E2"/>
+  <rect x="488" y="110" width="448" height="10" fill="#FEE2E2"/>
+  <text x="504" y="107" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.8" font-weight="700" fill="#B91C1C">
+    ✕ SAI: SẤY NGƯỢC TỪ DƯỚI LÊN &amp; ĐẶT QUÁ SÁT DA ĐẦU
+  </text>
+
+  <!-- Đầu & Tóc bị thổi bung xù -->
+  <circle cx="570" cy="184" r="24" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Tóc bung xù rối -->
+  <path d="M 560 160 Q 596 154 612 184 Q 624 214 600 248" fill="none" stroke="#B91C1C" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M 588 172 L 614 156 M 598 192 L 626 184 M 604 214 L 628 214 M 598 232 L 622 240" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="536" y="256" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" font-weight="600" fill="#B91C1C">Vảy Cuticle</text>
+  <text x="536" y="270" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">bị thổi dựng,</text>
+  <text x="536" y="284" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.3" fill="#33403C">tóc khô xù rối</text>
+
+  <!-- Máy sấy chĩa ngược từ dưới lên quá sát (< 5cm) -->
+  <g transform="translate(650, 210) rotate(-145 36 20)">
+    <rect x="0" y="6" width="64" height="26" rx="10" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.8"/>
+    <rect x="20" y="32" width="15" height="32" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.6"/>
+  </g>
+  <line x1="654" y1="214" x2="612" y2="188" stroke="#B91C1C" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr-b7-err)"/>
+  <line x1="660" y1="224" x2="618" y2="202" stroke="#B91C1C" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arr-b7-err)"/>
+
+  <!-- 3 Cảnh báo lỗi bên phải Ô Phải -->
+  <rect x="742" y="136" width="180" height="148" rx="6" fill="#FFFFFF" stroke="#F4C2C2" stroke-width="1.2"/>
+  <text x="752" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">3 lỗi người mới hay gặp:</text>
+  <text x="752" y="176" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">1. Thổi ngược từ ngọn lên</text>
+  <text x="762" y="191" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#52605B">→ xù bông, rối nùi tóc.</text>
+  <text x="752" y="211" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">2. Dí sát &lt; 5 cm, nhiệt cao</text>
+  <text x="762" y="226" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#52605B">→ bỏng tai &amp; cháy ngọn.</text>
+  <text x="752" y="246" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">3. Thổi gió vào mắt/mặt</text>
+  <text x="762" y="261" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#52605B">→ khách khó chịu, khô mắt.</text>
+
+  <text x="504" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="600" fill="#B91C1C">
+    → Không sấy khi tóc còn nhỏ giọt nước (lâu khô, dễ sốc nhiệt sợi tóc).
+  </text>
+
+  <!-- ================= HÀNG DƯỚI: QUY TRÌNH 4 BƯỚC SẤY TẠO PHOM BẰNG TAY ================= -->
+  <rect x="24" y="336" width="912" height="178" rx="10" fill="#F9FBFA" stroke="#D4DFDA" stroke-width="1.4"/>
+  <text x="40" y="360" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">
+    B. QUY TRÌNH 4 BƯỚC SẤY KHÔ &amp; SẤY TẠO PHOM BẰNG TAY CHUẨN SALON
+  </text>
+
+  <!-- Bước 1 -->
+  <rect x="40" y="374" width="202" height="124" rx="8" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1.4"/>
+  <rect x="50" y="384" width="76" height="20" rx="4" fill="#E8F3F0"/>
+  <text x="88" y="398" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1F5E55">BƯỚC 1</text>
+  <text x="50" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Thấm khăn ráo 70%</text>
+  <text x="50" y="441" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Bóp thấm nhẹ, không vò xát.</text>
+  <text x="50" y="458" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Chải lược thưa từ ngọn lên.</text>
+  <text x="50" y="475" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Thoa dưỡng chống nhiệt.</text>
+
+  <line x1="242" y1="436" x2="262" y2="436" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b7-ok)"/>
+
+  <!-- Bước 2 -->
+  <rect x="266" y="374" width="202" height="124" rx="8" fill="#FFFFFF" stroke="#1D5B8C" stroke-width="1.4"/>
+  <rect x="276" y="384" width="76" height="20" rx="4" fill="#EAF2F8"/>
+  <text x="314" y="398" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">BƯỚC 2</text>
+  <text x="276" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Sấy khô chân trước</text>
+  <text x="276" y="441" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Luồn ngón tay rũ nhẹ gốc.</text>
+  <text x="276" y="458" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Lật ngược ngôi tạo phồng.</text>
+  <text x="276" y="475" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Sấy khô chân đạt ~80%.</text>
+
+  <line x1="468" y1="436" x2="488" y2="436" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b7-ok)"/>
+
+  <!-- Bước 3 -->
+  <rect x="492" y="374" width="202" height="124" rx="8" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+  <rect x="502" y="384" width="76" height="20" rx="4" fill="#FEF3C7"/>
+  <text x="540" y="398" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#B45309">BƯỚC 3</text>
+  <text x="502" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Sấy xuôi thân &amp; ngọn</text>
+  <text x="502" y="441" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Tóc thẳng/cụp: ôm tay uốn C.</text>
+  <text x="502" y="458" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Tóc uốn: xoắn lọn theo chiều.</text>
+  <text x="502" y="475" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Hướng gió luôn xuôi 45°.</text>
+
+  <line x1="694" y1="436" x2="714" y2="436" stroke="#1F5E55" stroke-width="1.8" marker-end="url(#arr-b7-ok)"/>
+
+  <!-- Bước 4 -->
+  <rect x="718" y="374" width="202" height="124" rx="8" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.6"/>
+  <rect x="728" y="384" width="76" height="20" rx="4" fill="#E9F6EF"/>
+  <text x="766" y="398" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">BƯỚC 4</text>
+  <text x="728" y="422" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#1C2321">Khóa gió lạnh (Cool)</text>
+  <text x="728" y="441" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Bấm gió mát 5–10 giây.</text>
+  <text x="728" y="458" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#33403C">• Khóa chặt liên kết Hydro.</text>
+  <text x="728" y="475" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1E6B45" font-weight="600">• Giữ phom bền, tóc bóng.</text>
+</svg>

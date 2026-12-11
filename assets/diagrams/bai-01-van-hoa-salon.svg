@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="svg-title-2 svg-desc-2">
+  <title id="svg-title-2">Sơ đồ phối hợp quy trình 5 bước trong salon hiện đại</title>
+  <desc id="svg-desc-2">Sơ đồ minh họa 3 trụ cột văn hóa salon và quy trình phối hợp 5 bước giữa Thợ phụ và Thợ chính trong một lượt phục vụ khách hàng tại salon Việt Nam.</desc>
+
+  <defs>
+    <marker id="arrow-flow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1C2321"/>
+    </marker>
+    <marker id="arrow-callout" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sáng chuẩn kỹ thuật -->
+  <rect x="0" y="0" width="960" height="470" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="468" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    QUY TRÌNH PHỐI HỢP 5 BƯỚC &amp; 3 TRỤ CỘT VĂN HÓA SALON CHUYÊN NGHIỆP
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Salon vận hành như một dây chuyền nhịp nhàng: Thợ phụ tạo nền sạch – chuẩn – nhanh để Thợ chính tập trung thiết kế.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: 3 TRỤ CỘT VĂN HÓA ================= -->
+  <text x="24" y="92" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#52605B">
+    A. 3 TRỤ CỘT VĂN HÓA SALON (ÁP DỤNG CHO MỌI VỊ TRÍ)
+  </text>
+
+  <!-- Trụ cột 1 -->
+  <rect x="24" y="102" width="292" height="72" rx="8" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="38" y="124" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">1. Kỷ luật &amp; Vệ sinh (5S)</text>
+  <text x="38" y="144" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">Đúng giờ, đồng phục gọn, quét tóc ngay</text>
+  <text x="38" y="161" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">sau cắt; vệ sinh lược, kéo, bồn gội sạch.</text>
+
+  <!-- Trụ cột 2 -->
+  <rect x="334" y="102" width="292" height="72" rx="8" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="348" y="124" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1D5B8C">2. Tôn trọng &amp; Phối hợp nhóm</text>
+  <text x="348" y="144" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">Chào khách chủ động, nói vừa đủ nghe,</text>
+  <text x="348" y="161" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">không tranh cãi hay đổ lỗi trước khách.</text>
+
+  <!-- Trụ cột 3 -->
+  <rect x="644" y="102" width="292" height="72" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.4"/>
+  <text x="658" y="124" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#B45309">3. Trung thực kỹ thuật &amp; An toàn</text>
+  <text x="658" y="144" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">Không giấu lỗi khi thao tác sai; báo ngay</text>
+  <text x="658" y="161" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">thợ chính xử lý kịp thời, bảo vệ tóc.</text>
+
+  <!-- ================= HÀNG 2: CHUỖI PHỐI HỢP 5 BƯỚC ================= -->
+  <text x="24" y="206" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#52605B">
+    B. LUỒNG PHỐI HỢP 5 BƯỚC TRÊN 1 LƯỢT KHÁCH (PHÂN VAI RÕ RÀNG)
+  </text>
+
+  <!-- Bước 1: x=24, w=166 -->
+  <rect x="24" y="220" width="166" height="128" rx="8" fill="#F4FAF8" stroke="#1F5E55" stroke-width="1.8"/>
+  <rect x="34" y="230" width="90" height="20" rx="4" fill="#1F5E55"/>
+  <text x="79" y="244" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">THỢ PHỤ CHÍNH</text>
+  <text x="34" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">Bước 1: Đón tiếp</text>
+  <text x="34" y="291" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Chào, mời ghế &amp; nước</text>
+  <text x="34" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Cất túi áo gọn gàng</text>
+  <text x="34" y="325" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Choàng khăn sạch</text>
+
+  <!-- Mũi tên 1 -> 2 -->
+  <line x1="190" y1="284" x2="208" y2="284" stroke="#1C2321" stroke-width="1.8" marker-end="url(#arrow-flow)"/>
+
+  <!-- Bước 2: x=210, w=166 -->
+  <rect x="210" y="220" width="166" height="128" rx="8" fill="#F4F8FC" stroke="#1D5B8C" stroke-width="1.8"/>
+  <rect x="220" y="230" width="84" height="20" rx="4" fill="#1D5B8C"/>
+  <text x="262" y="244" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">THỢ CHÍNH</text>
+  <text x="220" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">Bước 2: Tư vấn</text>
+  <text x="220" y="291" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Chẩn đoán chất tóc</text>
+  <text x="220" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Chốt kiểu &amp; giá dịch vụ</text>
+  <text x="220" y="325" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Giao lệnh cho thợ phụ</text>
+
+  <!-- Mũi tên 2 -> 3 -->
+  <line x1="376" y1="284" x2="394" y2="284" stroke="#1C2321" stroke-width="1.8" marker-end="url(#arrow-flow)"/>
+
+  <!-- Bước 3: x=396, w=166 -->
+  <rect x="396" y="220" width="166" height="128" rx="8" fill="#F4FAF8" stroke="#1F5E55" stroke-width="1.8"/>
+  <rect x="406" y="230" width="90" height="20" rx="4" fill="#1F5E55"/>
+  <text x="451" y="244" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">THỢ PHỤ CHÍNH</text>
+  <text x="406" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">Bước 3: Gội &amp; Chuẩn bị</text>
+  <text x="406" y="291" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Gội sạch, không ướt áo</text>
+  <text x="406" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Xếp sẵn kéo, lược, kẹp</text>
+  <text x="406" y="325" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Chuẩn bị bát pha thuốc</text>
+
+  <!-- Mũi tên 3 -> 4 -->
+  <line x1="562" y1="284" x2="580" y2="284" stroke="#1C2321" stroke-width="1.8" marker-end="url(#arrow-flow)"/>
+
+  <!-- Bước 4: x=582, w=166 -->
+  <rect x="582" y="220" width="166" height="128" rx="8" fill="#F5FAF7" stroke="#1E6B45" stroke-width="1.8"/>
+  <rect x="592" y="230" width="94" height="20" rx="4" fill="#1E6B45"/>
+  <text x="639" y="244" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">PHỐI HỢP 2 NGƯỜI</text>
+  <text x="592" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">Bước 4: Làm kỹ thuật</text>
+  <text x="592" y="291" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Thợ chính cắt/chốt thuốc</text>
+  <text x="592" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Thợ phụ hỗ trợ vào thuốc</text>
+  <text x="592" y="325" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Xả sạch &amp; sấy hoàn thiện</text>
+
+  <!-- Mũi tên 4 -> 5 -->
+  <line x1="748" y1="284" x2="766" y2="284" stroke="#1C2321" stroke-width="1.8" marker-end="url(#arrow-flow)"/>
+
+  <!-- Bước 5: x=768, w=168 -->
+  <rect x="768" y="220" width="168" height="128" rx="8" fill="#F4FAF8" stroke="#1F5E55" stroke-width="1.8"/>
+  <rect x="778" y="230" width="94" height="20" rx="4" fill="#1E6B45"/>
+  <text x="825" y="244" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">TIỄN &amp; ĐẶT LẠI GHẾ</text>
+  <text x="778" y="271" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C2321">Bước 5: Hoàn tất</text>
+  <text x="778" y="291" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Phủi tóc con cổ &amp; vai</text>
+  <text x="778" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Hướng dẫn tự chăm sóc</text>
+  <text x="778" y="325" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" fill="#33403C">• Thu dọn ghế trong 3 phút</text>
+
+  <!-- Đường gióng chỉ ra vùng tạo ấn tượng mạnh nhất của người mới -->
+  <line x1="107" y1="348" x2="107" y2="380" stroke="#1F5E55" stroke-width="1.4" marker-end="url(#arrow-callout)"/>
+  <line x1="479" y1="348" x2="479" y2="380" stroke="#1F5E55" stroke-width="1.4" marker-end="url(#arrow-callout)"/>
+  <line x1="852" y1="348" x2="852" y2="380" stroke="#1F5E55" stroke-width="1.4" marker-end="url(#arrow-callout)"/>
+
+  <!-- Khung ghi chú thực chiến bên dưới -->
+  <rect x="24" y="384" width="912" height="64" rx="8" fill="#F8FAF9" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="40" y="407" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    Điểm chạm giá trị của người mới (Bước 1, Bước 3, Bước 5):
+  </text>
+  <text x="40" y="427" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#1C2321">
+    Khách hàng cảm nhận sự chuyên nghiệp của salon ngay từ 3 phút đầu (chào hỏi, ghế sạch, gội êm tay) trước khi thợ chính cầm kéo.
+  </text>
+  <text x="40" y="443" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#52605B">
+    Chú thích màu: Xanh ngọc = Trọng tâm Thợ phụ mới • Xanh dương = Trọng tâm Thợ chính • Xanh lá = Hai vị trí phối hợp nhịp nhàng.
+  </text>
+</svg>

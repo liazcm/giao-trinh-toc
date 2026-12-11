@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 535" role="img" aria-labelledby="b8-t1 b8-d1">
+  <title id="b8-t1">Sơ đồ kỹ thuật chia khu vực hộp sọ 4 khu và 6 khu (nhìn từ đỉnh đầu và sau gáy)</title>
+  <desc id="b8-d1">Minh họa chi tiết cách chia 4 khu (ngôi giữa và đường xuyên đỉnh qua hai mang tai) và chia 6 khu (khu đỉnh chữ U móng ngựa, hai khu mang tai, hai khu chẩm sau và khu gáy dưới) trên hai góc chiếu đỉnh đầu và sau gáy.</desc>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="535" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="533" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    NGUYÊN LÝ CHIA KHU VỰC HỘP SỌ: SƠ ĐỒ 4 KHU &amp; 6 KHU (SECTIONING)
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Chia khu đối xứng theo điểm mốc giải phẫu giúp cắt đều hai bên trái – phải và vào thuốc uốn, nhuộm không bỏ sót lớp.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: CHIA 4 KHU (4-SECTIONING) ================= -->
+  <rect x="24" y="84" width="448" height="366" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="40" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="114" width="448" height="10" fill="#E8F3F0"/>
+  <text x="40" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">
+    A. CHIA 4 KHU CƠ BẢN (4-SECTIONING)
+  </text>
+
+  <!-- Hình 1A: Nhìn từ đỉnh đầu (Top View — cx=140, cy=224) -->
+  <text x="140" y="144" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">Nhìn từ trên đỉnh (Top view)</text>
+  <!-- Mũi chỉ hướng trước mặt -->
+  <path d="M 132 158 Q 140 146 148 158" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <!-- Tai trái & phải -->
+  <ellipse cx="78" cy="224" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <ellipse cx="202" cy="224" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <!-- Đầu -->
+  <ellipse cx="140" cy="224" rx="58" ry="68" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Đường ngôi giữa (Center parting) -->
+  <line x1="140" y1="156" x2="140" y2="292" stroke="#1F5E55" stroke-width="2.4"/>
+  <!-- Đường xuyên đỉnh qua 2 đỉnh tai (Radial parting) -->
+  <line x1="82" y1="224" x2="198" y2="224" stroke="#1D5B8C" stroke-width="2.4"/>
+  <!-- Điểm Apex (Đỉnh đầu) -->
+  <circle cx="140" cy="224" r="5" fill="#B45309" stroke="#FFFFFF" stroke-width="1.5"/>
+  <!-- Nhãn 4 khu -->
+  <circle cx="112" cy="192" r="13" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="112" y="196" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">K1</text>
+  <circle cx="168" cy="192" r="13" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="168" y="196" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">K2</text>
+  <circle cx="112" cy="256" r="13" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="112" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">K3</text>
+  <circle cx="168" cy="256" r="13" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="168" y="260" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">K4</text>
+
+  <!-- Hình 2A: Nhìn từ sau gáy (Back View — cx=354, cy=220) -->
+  <text x="354" y="144" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">Nhìn từ sau gáy (Back view)</text>
+  <!-- Tai -->
+  <ellipse cx="294" cy="226" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <ellipse cx="414" cy="226" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <!-- Hộp sọ sau & cổ -->
+  <path d="M 332 276 L 332 300 M 376 276 L 376 300" stroke="#64746F" stroke-width="1.8"/>
+  <path d="M 298 220 C 298 166 410 166 410 220 C 410 258 386 280 354 282 C 322 280 298 258 298 220 Z" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Đường ngôi giữa chạy xuống chính giữa gáy -->
+  <line x1="354" y1="168" x2="354" y2="282" stroke="#1F5E55" stroke-width="2.4"/>
+  <circle cx="354" cy="176" r="4.5" fill="#B45309" stroke="#FFFFFF" stroke-width="1.3"/>
+  <circle cx="326" cy="226" r="13" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="326" y="230" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">K3</text>
+  <circle cx="382" cy="226" r="13" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="382" y="230" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">K4</text>
+  <text x="354" y="314" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#52605B">Đường giữa thẳng xuống hõm gáy</text>
+
+  <!-- Chú thích Khối A -->
+  <rect x="40" y="328" width="416" height="108" rx="8" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="52" y="348" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321"><tspan font-weight="700" fill="#1F5E55">• Đường dọc (Center parting):</tspan> Từ giữa trán → đỉnh → giữa gáy.</text>
+  <text x="52" y="367" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321"><tspan font-weight="700" fill="#1D5B8C">• Đường ngang (Radial parting):</tspan> Đỉnh tai trái → Apex → đỉnh tai phải.</text>
+  <text x="52" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321"><tspan font-weight="700" fill="#B45309">• Điểm giao nhau (Apex):</tspan> Điểm cao nhất trên đỉnh hộp sọ.</text>
+  <line x1="52" y1="398" x2="444" y2="398" stroke="#E3E8E5" stroke-width="1"/>
+  <text x="52" y="418" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#1F5E55">Ứng dụng: Nhuộm 1 màu, gội hấp, cắt Bob bằng (One-length), tóc thưa–vừa.</text>
+
+  <!-- ================= KHỐI PHẢI: CHIA 6 KHU (6-SECTIONING) ================= -->
+  <rect x="488" y="84" width="448" height="366" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="40" rx="10" fill="#EAF2F8"/>
+  <rect x="488" y="114" width="448" height="10" fill="#EAF2F8"/>
+  <text x="504" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1D5B8C">
+    B. CHIA 6 KHU NÂNG CAO (6-SECTIONING — TÁCH ĐỈNH &amp; GÁY)
+  </text>
+
+  <!-- Hình 1B: Nhìn từ trên đỉnh (Top View — cx=604, cy=224) -->
+  <text x="604" y="144" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">Nhìn từ trên đỉnh (Top view)</text>
+  <path d="M 596 158 Q 604 146 612 158" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <ellipse cx="542" cy="224" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <ellipse cx="666" cy="224" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <ellipse cx="604" cy="224" rx="58" ry="68" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Khu 1: Đường chữ U / Móng ngựa (Horseshoe) vùng đỉnh -->
+  <path d="M 576 164 L 576 234 Q 604 252 632 234 L 632 164" fill="#FEF3C7" fill-opacity="0.65" stroke="#B45309" stroke-width="2.2"/>
+  <!-- Đường Radial từ 2 tai lên gặp cạnh chữ U -->
+  <line x1="546" y1="224" x2="576" y2="224" stroke="#1D5B8C" stroke-width="2.2"/>
+  <line x1="632" y1="224" x2="662" y2="224" stroke="#1D5B8C" stroke-width="2.2"/>
+  <!-- Đường dọc chia nửa sau -->
+  <line x1="604" y1="244" x2="604" y2="292" stroke="#1F5E55" stroke-width="2.2"/>
+  <!-- Nhãn khu trên đỉnh -->
+  <circle cx="604" cy="200" r="13" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="604" y="204" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">K1</text>
+  <circle cx="561" cy="198" r="11" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="561" y="202" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1F5E55">K2</text>
+  <circle cx="647" cy="198" r="11" fill="#E8F3F0" stroke="#1F5E55" stroke-width="1.3"/>
+  <text x="647" y="202" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1F5E55">K3</text>
+  <circle cx="578" cy="264" r="11" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.3"/>
+  <text x="578" y="268" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1D5B8C">K4</text>
+  <circle cx="630" cy="264" r="11" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.3"/>
+  <text x="630" y="268" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#1D5B8C">K5</text>
+
+  <!-- Hình 2B: Nhìn từ sau gáy (Back View — cx=818, cy=220) -->
+  <text x="818" y="144" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#52605B">Nhìn từ sau gáy (Back view)</text>
+  <ellipse cx="758" cy="226" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <ellipse cx="878" cy="226" rx="7" ry="15" fill="#EEF2F0" stroke="#64746F" stroke-width="1.4"/>
+  <path d="M 796 276 L 796 300 M 840 276 L 840 300" stroke="#64746F" stroke-width="1.8"/>
+  <path d="M 762 220 C 762 166 874 166 874 220 C 874 258 850 280 818 282 C 786 280 762 258 762 220 Z" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Khu K1 đỉnh chữ U lộ phần trên -->
+  <path d="M 786 174 Q 818 192 850 174" fill="none" stroke="#B45309" stroke-width="2"/>
+  <!-- Đường ngang dưới xương chẩm tách Khu 6 (Gáy dưới) -->
+  <path d="M 768 242 Q 818 248 868 242" fill="none" stroke="#1E6B45" stroke-width="2.2"/>
+  <!-- Đường dọc giữa chia K4 & K5 -->
+  <line x1="818" y1="184" x2="818" y2="245" stroke="#1D5B8C" stroke-width="2.2"/>
+  <!-- Nhãn K4, K5, K6 -->
+  <circle cx="790" cy="214" r="12" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="790" y="218" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">K4</text>
+  <circle cx="846" cy="214" r="12" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="1.4"/>
+  <text x="846" y="218" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1D5B8C">K5</text>
+  <rect x="796" y="252" width="44" height="22" rx="11" fill="#E9F6EF" stroke="#1E6B45" stroke-width="1.4"/>
+  <text x="818" y="267" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">K6</text>
+  <text x="818" y="314" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#52605B">Tách riêng K6 (vùng gáy dưới)</text>
+
+  <!-- Chú thích Khối B -->
+  <rect x="504" y="328" width="416" height="108" rx="8" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="516" y="348" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321"><tspan font-weight="700" fill="#B45309">• K1 (Khu đỉnh chữ U / Horseshoe):</tspan> Vùng mái &amp; đỉnh đầu.</text>
+  <text x="516" y="367" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321"><tspan font-weight="700" fill="#1F5E55">• K2, K3 (Hai bên mai):</tspan> Tách gọn vùng thái dương &amp; mang tai.</text>
+  <text x="516" y="386" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" fill="#1C2321"><tspan font-weight="700" fill="#1D5B8C">• K4, K5 (Chẩm sau) &amp; </tspan><tspan font-weight="700" fill="#1E6B45">K6 (Gáy dưới):</tspan> Giảm độ dày khi thao tác.</text>
+  <line x1="516" y1="398" x2="908" y2="398" stroke="#E3E8E5" stroke-width="1"/>
+  <text x="516" y="418" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#1D5B8C">Ứng dụng: Tóc dày/dài, cắt tầng Layer/Graduation, uốn Setting, duỗi, tẩy.</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="464" width="912" height="54" rx="8" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="486" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Kiểm tra đối xứng 3 giây: </tspan>Sau khi chia xong, đứng lùi ra sau nhìn vào gương xem đường chia hai bên mang tai (Radial) và hai cạnh chữ U
+  </text>
+  <text x="40" y="505" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#1C2321">
+    có cân bằng độ cao trái – phải hay không. Chia khu lệch 1 cm có thể làm đường cắt Bob hoặc tầng Layer lệch rõ khi sấy khô!
+  </text>
+</svg>

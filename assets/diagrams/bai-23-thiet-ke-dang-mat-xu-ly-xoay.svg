@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b23-t1 b23-d1">
+  <title id="b23-t1">Sơ đồ thiết kế kiểu tóc theo 4 dáng mặt phổ biến và cách xử lý 3 vùng xoáy tóc khó</title>
+  <desc id="b23-d1">Minh họa nguyên tắc cân bằng thị giác (tạo phồng hoặc thu gọn) cho 4 dáng mặt Tròn, Vuông, Dài, Trái xoan và hướng xử lý kỹ thuật đối với 3 vùng xoáy khó: Xoáy mái bò liếm, Xoáy đỉnh sau Crown và Xoáy gáy mọc ngược.</desc>
+
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    THIẾT KẾ CẮT THEO 4 DÁNG MẶT (CÂN BẰNG THỊ GIÁC) &amp; XỬ LÝ 3 VÙNG XOÁY TÓC KHÓ
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Mục tiêu thiết kế theo dáng mặt: Dùng độ phồng và đường ôm của tóc để đưa tổng thể gương mặt tiến gần về tỷ lệ cân đối Trái xoan.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= HÀNG 1: 4 DÁNG MẶT ================= -->
+  <text x="24" y="92" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.2" font-weight="700" fill="#52605B">
+    A. NGUYÊN TẮC THIẾT KẾ CHO 4 DÁNG MẶT THƯỜNG GẶP TẠI VIỆT NAM
+  </text>
+
+  <!-- 1. Mặt tròn -->
+  <rect x="24" y="104" width="216" height="218" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.5"/>
+  <circle cx="132" cy="156" r="32" fill="#E8F3F0" stroke="#1F5E55" stroke-width="2"/>
+  <!-- Mũi tên tăng phồng đỉnh & ôm gọn 2 má -->
+  <path d="M 104 126 Q 132 110 160 126" fill="none" stroke="#1E6B45" stroke-width="2.4"/>
+  <path d="M 96 150 Q 98 182 114 196" fill="none" stroke="#1D5B8C" stroke-width="2.4"/>
+  <path d="M 168 150 Q 166 182 150 196" fill="none" stroke="#1D5B8C" stroke-width="2.4"/>
+  <text x="132" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">1. Mặt Tròn</text>
+  <text x="36" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• <tspan font-weight="700" fill="#1E6B45">Tăng phồng:</tspan> Đỉnh đầu.</text>
+  <text x="36" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• <tspan font-weight="700" fill="#1D5B8C">Ôm gọn:</tspan> Hai bên má (mái</text>
+  <text x="46" y="264" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">bay dài qua cằm, Layer ôm).</text>
+  <text x="36" y="284" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">• Tránh: Mái bằng dày, Bob</text>
+  <text x="46" y="299" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">ngắn ngang đúng bầu má.</text>
+
+  <!-- 2. Mặt vuông -->
+  <rect x="256" y="104" width="216" height="218" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.5"/>
+  <rect x="334" y="124" width="60" height="64" rx="10" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="2"/>
+  <!-- Đường cong che góc xương hàm -->
+  <path d="M 328 148 Q 332 184 352 198" fill="none" stroke="#1F5E55" stroke-width="2.4"/>
+  <path d="M 400 148 Q 396 184 376 198" fill="none" stroke="#1F5E55" stroke-width="2.4"/>
+  <text x="364" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1D5B8C">2. Mặt Vuông / Góc cạnh</text>
+  <text x="268" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• <tspan font-weight="700" fill="#1F5E55">Làm mềm:</tspan> Góc xương hàm</text>
+  <text x="278" y="247" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">bằng Layer đuổi, sóng lơi.</text>
+  <text x="268" y="266" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Ngôi lệch 6/4 hoặc mái bay.</text>
+  <text x="268" y="286" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">• Tránh: Bob bằng cứng cắt</text>
+  <text x="278" y="301" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">đúng ngang góc xương hàm.</text>
+
+  <!-- 3. Mặt dài -->
+  <rect x="488" y="104" width="216" height="218" rx="10" fill="#FFFDF8" stroke="#B45309" stroke-width="1.5"/>
+  <ellipse cx="596" cy="156" rx="24" ry="36" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <!-- Mái ngang rút ngắn trán + phồng ngang 2 bên tai -->
+  <path d="M 574 134 Q 596 138 618 134" fill="none" stroke="#1F5E55" stroke-width="2.6"/>
+  <path d="M 564 146 Q 556 164 566 180" fill="none" stroke="#B45309" stroke-width="2.4"/>
+  <path d="M 628 146 Q 636 164 626 180" fill="none" stroke="#B45309" stroke-width="2.4"/>
+  <text x="596" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#B45309">3. Mặt Dài / Trán cao</text>
+  <text x="500" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• <tspan font-weight="700" fill="#1F5E55">Rút ngắn chiều dọc:</tspan> Mái</text>
+  <text x="510" y="247" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">thưa che bớt 1/3 trán.</text>
+  <text x="500" y="266" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• <tspan font-weight="700" fill="#B45309">Tạo phồng ngang:</tspan> 2 bên má.</text>
+  <text x="500" y="286" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">• Tránh: Tóc quá dài ép thẳng</text>
+  <text x="510" y="301" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#B91C1C">rẽ ngôi giữa bết đỉnh.</text>
+
+  <!-- 4. Mặt trái xoan -->
+  <rect x="720" y="104" width="216" height="218" rx="10" fill="#F6FBF8" stroke="#1E6B45" stroke-width="1.5"/>
+  <ellipse cx="828" cy="156" rx="28" ry="35" fill="#E9F6EF" stroke="#1E6B45" stroke-width="2"/>
+  <text x="828" y="210" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1E6B45">4. Mặt Trái xoan (Chuẩn)</text>
+  <text x="732" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Tỷ lệ 3 tầng trán – mũi –</text>
+  <text x="742" y="247" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">cằm cân đối tự nhiên.</text>
+  <text x="732" y="266" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1E6B45" font-weight="600">• Hợp hầu hết kiểu tóc:</text>
+  <text x="742" y="282" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Bob bằng, Bob ôm gáy,</text>
+  <text x="742" y="298" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Layer dài, mái thưa/bay.</text>
+
+  <!-- ================= HÀNG 2: XỬ LÝ 3 VÙNG XOÁY TÓC KHÓ ================= -->
+  <rect x="24" y="340" width="912" height="162" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.4"/>
+  <text x="40" y="364" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#1F5E55">
+    B. KỸ THUẬT XỬ LÝ 3 VÙNG XOÁY TÓC KHÓ (COWLICK / WHORL) KHI CẮT
+  </text>
+
+  <rect x="40" y="378" width="282" height="108" rx="8" fill="#FFFFFF" stroke="#C5D5CE"/>
+  <text x="52" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">1. Xoáy mái / Bò liếm trán (Cowlick)</text>
+  <text x="52" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Mọc vểnh ngược làm chẻ đôi mái thưa.</text>
+  <text x="52" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cách xử lý: Chừa mái dài hơn (hướng</text>
+  <text x="62" y="449" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">sang mái bay rẽ theo chiều xoáy), hoặc</text>
+  <text x="62" y="464" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">ép nhẹ chân xoáy bằng thuốc uốn mềm.</text>
+
+  <rect x="338" y="378" width="282" height="108" rx="8" fill="#FFFFFF" stroke="#C5D8E8"/>
+  <text x="350" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1D5B8C">2. Xoáy đỉnh sau (Double Crown)</text>
+  <text x="350" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Dễ tạo khe hở lộ da đầu hoặc chĩa dựng.</text>
+  <text x="350" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cách xử lý: Giữ độ dài vùng Crown dài</text>
+  <text x="360" y="449" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">hơn 1.5–2 cm so với dự tính để trọng</text>
+  <text x="360" y="464" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">lượng đè êm, KHÔNG tỉa sát chân xoáy.</text>
+
+  <rect x="636" y="378" width="284" height="108" rx="8" fill="#FFFFFF" stroke="#F4C2C2"/>
+  <text x="648" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B91C1C">3. Xoáy gáy mọc ngược / Chĩa 2 bên</text>
+  <text x="648" y="417" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cắt Bob ngắn quá dễ dựng xù sau cổ.</text>
+  <text x="648" y="434" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">• Cách xử lý: Hoặc cắt thật sát gọn hẳn</text>
+  <text x="658" y="449" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">(kiểu pixie/taper), hoặc chừa dài qua</text>
+  <text x="658" y="464" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#1C2321">chân gáy 2 cm và cắt khô theo chiều mọc.</text>
+</svg>

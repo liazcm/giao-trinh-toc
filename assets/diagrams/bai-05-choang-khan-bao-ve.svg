@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="b5-t1 b5-d1">
+  <title id="b5-t1">Sơ đồ kỹ thuật choàng khăn bảo vệ khách hàng theo dịch vụ (Cắt tóc vs Gội và Hóa chất)</title>
+  <desc id="b5-d1">So sánh trực quan 2 quy chuẩn choàng bảo vệ tại salon Việt Nam: Choàng cắt tóc dùng giấy cổ và áo choàng không chạm da cổ; Choàng gội và hóa chất dùng 2 lớp khăn, áo choàng chống thấm, chụp tai và kem chống lem.</desc>
+
+  <defs>
+    <marker id="arr-b5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F5E55"/>
+    </marker>
+  </defs>
+
+  <!-- Nền sạch -->
+  <rect x="0" y="0" width="960" height="520" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="958" height="518" rx="11" fill="none" stroke="#D8E0DC" stroke-width="1.5"/>
+
+  <!-- Tiêu đề -->
+  <text x="24" y="34" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#1C2321">
+    QUY CHUẨN CHOÀNG KHĂN BẢO VỆ KHÁCH HÀNG (DRAPING) THEO TỪNG DỊCH VỤ
+  </text>
+  <text x="24" y="54" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="12" fill="#52605B">
+    Nguyên tắc vệ sinh &amp; an toàn: Viền áo choàng KHÔNG chạm trực tiếp da cổ khách; cổ áo khách luôn được gập gọn vào trong.
+  </text>
+  <line x1="24" y1="68" x2="936" y2="68" stroke="#E3E8E5" stroke-width="1"/>
+
+  <!-- ================= KHỐI TRÁI: CHOÀNG CẮT TÓC ================= -->
+  <rect x="24" y="84" width="448" height="352" rx="10" fill="#F9FBFA" stroke="#1F5E55" stroke-width="1.6"/>
+  <rect x="24" y="84" width="448" height="40" rx="10" fill="#E8F3F0"/>
+  <rect x="24" y="114" width="448" height="10" fill="#E8F3F0"/>
+  <text x="40" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1F5E55">
+    A. CHOÀNG CẮT TÓC (CUTTING DRAPE — CHỐNG TÓC CON)
+  </text>
+
+  <!-- Hình minh họa vai & cổ khách nhìn từ phía sau/trước (tâm x=142) -->
+  <!-- Đầu -->
+  <ellipse cx="142" cy="176" rx="28" ry="34" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <!-- Cổ -->
+  <rect x="128" y="206" width="28" height="26" fill="#FFFFFF" stroke="#1C2321" stroke-width="1.8"/>
+  <!-- Lớp 1: Giấy cổ (Neck strip) quấn sát da cổ -->
+  <rect x="124" y="210" width="36" height="15" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <!-- Lớp 2: Áo choàng cắt (Cutting cape) phủ kín vai và thân -->
+  <path d="M 122 223 L 64 252 L 54 344 L 230 344 L 220 252 L 162 223 Z" fill="#E8F3F0" stroke="#1F5E55" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Cổ áo choàng cài đè lên giấy cổ (không chạm da) -->
+  <path d="M 122 223 Q 142 232 162 223" fill="none" stroke="#1F5E55" stroke-width="3"/>
+  <!-- Mép giấy cổ gập phủ ra ngoài viền áo choàng -->
+  <path d="M 125 220 Q 142 227 159 220" fill="none" stroke="#B45309" stroke-width="2" stroke-dasharray="4,2"/>
+  <!-- Nhãn bên trong áo choàng -->
+  <text x="142" y="286" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1F5E55">Áo choàng cắt</text>
+  <text x="142" y="303" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">Vải trơn, ít bám tóc</text>
+  <text x="142" y="318" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.2" fill="#33403C">Phủ kín vai và đùi</text>
+
+  <!-- Đường gióng chú thích Khối A -->
+  <line x1="160" y1="215" x2="246" y2="164" stroke="#B45309" stroke-width="1.4"/>
+  <circle cx="160" cy="215" r="3" fill="#B45309"/>
+  <rect x="246" y="138" width="210" height="62" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1.2"/>
+  <text x="256" y="156" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#B45309">Lớp 1: Giấy cổ (Neck strip)</text>
+  <text x="256" y="173" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">Quấn vừa khít, không siết cổ;</text>
+  <text x="256" y="188" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">gập mép phủ lên cổ áo choàng.</text>
+
+  <line x1="208" y1="262" x2="246" y2="242" stroke="#1F5E55" stroke-width="1.4"/>
+  <circle cx="208" cy="262" r="3" fill="#1F5E55"/>
+  <rect x="246" y="214" width="210" height="62" rx="6" fill="#FFFFFF" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="256" y="232" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.2" font-weight="700" fill="#1F5E55">Lớp 2: Áo choàng cắt</text>
+  <text x="256" y="249" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">Cài nút phía sau vừa 1 ngón tay</text>
+  <text x="256" y="264" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" fill="#33403C">lọt nhẹ, phủ kín 2 tay và vạt áo.</text>
+
+  <rect x="40" y="362" width="416" height="60" rx="6" fill="#FFFFFF" stroke="#C5D5CE" stroke-width="1.2"/>
+  <text x="52" y="381" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1F5E55">Điểm kiểm soát (Check-point) khi cắt:</text>
+  <text x="52" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Khách nuốt nước bọt và quay đầu thoải mái, không bị cộm cổ áo sơ mi.</text>
+  <text x="52" y="413" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Khi tháo áo choàng, gập từ trong ra ngoài để tóc con không rơi vào người.</text>
+
+  <!-- ================= KHỐI PHẢI: CHOÀNG GỘI & HÓA CHẤT ================= -->
+  <rect x="488" y="84" width="448" height="352" rx="10" fill="#F8FAFC" stroke="#1D5B8C" stroke-width="1.6"/>
+  <rect x="488" y="84" width="448" height="40" rx="10" fill="#EAF2F8"/>
+  <rect x="488" y="114" width="448" height="10" fill="#EAF2F8"/>
+  <text x="504" y="109" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1D5B8C">
+    B. CHOÀNG GỘI &amp; HÓA CHẤT (2 LỚP KHĂN CHỐNG THẤM)
+  </text>
+
+  <!-- Hình minh họa khách choàng hóa chất (tâm x=606) -->
+  <!-- Tai có chụp tai bảo vệ -->
+  <ellipse cx="576" cy="178" rx="6" ry="11" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <ellipse cx="636" cy="178" rx="6" ry="11" fill="#FEE2E2" stroke="#B91C1C" stroke-width="1.6"/>
+  <!-- Đầu + đường kem chống lem màu đỏ nhạt dọc viền trán -->
+  <ellipse cx="606" cy="176" rx="28" ry="34" fill="#FFFFFF" stroke="#1C2321" stroke-width="2"/>
+  <path d="M 583 158 Q 606 144 629 158" fill="none" stroke="#B91C1C" stroke-width="2.4" stroke-dasharray="4,2"/>
+  <!-- Cổ -->
+  <rect x="592" y="206" width="28" height="24" fill="#FFFFFF" stroke="#1C2321" stroke-width="1.8"/>
+  <!-- Lớp 1: Khăn bông trong cùng sát cổ áo khách -->
+  <rect x="585" y="210" width="42" height="17" rx="5" fill="#FEF3C7" stroke="#B45309" stroke-width="1.8"/>
+  <!-- Lớp 2: Áo choàng chống thấm nước/hóa chất -->
+  <path d="M 584 225 L 528 254 L 518 344 L 694 344 L 684 254 L 628 225 Z" fill="#EAF2F8" stroke="#1D5B8C" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Lớp 3: Khăn bông phủ ngoài trên vai áo choàng -->
+  <path d="M 582 225 L 538 248 L 544 282 L 668 282 L 674 248 L 630 225 Z" fill="#E9F6EF" stroke="#1E6B45" stroke-width="2" stroke-linejoin="round"/>
+  <text x="606" y="254" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#1E6B45">Khăn ngoài (Lớp 3)</text>
+  <text x="606" y="269" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="9.8" fill="#33403C">Thấm nước / thuốc rơi</text>
+  <text x="606" y="312" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">Áo choàng chống thấm</text>
+  <text x="606" y="328" text-anchor="middle" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10" fill="#33403C">(Lớp 2 — Vải nilon/nhựa)</text>
+
+  <!-- Đường gióng chú thích Khối B -->
+  <line x1="638" y1="168" x2="710" y2="154" stroke="#B91C1C" stroke-width="1.4"/>
+  <circle cx="638" cy="168" r="3" fill="#B91C1C"/>
+  <rect x="710" y="132" width="210" height="58" rx="6" fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.2"/>
+  <text x="720" y="149" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B91C1C">Bảo vệ da (khi nhuộm đậm)</text>
+  <text x="720" y="165" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Bôi kem chống lem viền trán, gáy</text>
+  <text x="720" y="180" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">và đeo chụp tai nhựa bảo vệ.</text>
+
+  <line x1="627" y1="217" x2="710" y2="220" stroke="#B45309" stroke-width="1.4"/>
+  <circle cx="627" cy="217" r="3" fill="#B45309"/>
+  <rect x="710" y="198" width="210" height="54" rx="6" fill="#FFFFFF" stroke="#B45309" stroke-width="1.2"/>
+  <text x="720" y="215" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#B45309">Lớp 1: Khăn cổ trong cùng</text>
+  <text x="720" y="231" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Chặn nước chảy ngược vào lưng</text>
+  <text x="720" y="245" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">và gập gọn cổ áo sơ mi/áo len.</text>
+
+  <line x1="670" y1="264" x2="710" y2="288" stroke="#1E6B45" stroke-width="1.4"/>
+  <circle cx="670" cy="264" r="3" fill="#1E6B45"/>
+  <rect x="710" y="260" width="210" height="58" rx="6" fill="#FFFFFF" stroke="#1E6B45" stroke-width="1.2"/>
+  <text x="720" y="277" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1E6B45">Lớp 2 + 3: Chống thấm &amp; Khăn</text>
+  <text x="720" y="293" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">Áo choàng nilon ngăn thuốc thấm</text>
+  <text x="720" y="308" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.4" fill="#33403C">áo; khăn ngoài hứng giọt rơi.</text>
+
+  <rect x="504" y="362" width="416" height="60" rx="6" fill="#FFFFFF" stroke="#C5D8E8" stroke-width="1.2"/>
+  <text x="516" y="381" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1D5B8C">Điểm kiểm soát (Check-point) khi hóa chất:</text>
+  <text x="516" y="398" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Đã nhắc khách cất khuyên tai, dây chuyền, kính và áo khoác dày trước.</text>
+  <text x="516" y="413" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="10.6" fill="#1C2321">• Mép khăn gáy che kín cổ áo (đặc biệt khi khách mặc áo trắng/áo cổ lọ).</text>
+
+  <!-- Dải ghi nhớ đáy -->
+  <rect x="24" y="450" width="912" height="52" rx="8" fill="#F3F7F5" stroke="#1F5E55" stroke-width="1.2"/>
+  <text x="40" y="473" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.8" fill="#1C2321">
+    <tspan font-weight="700" fill="#1F5E55">Quy tắc 3 phút đầu tại salon: </tspan>Chào rõ trong 3 giây → Cất đồ gọn vào tủ → Choàng bảo vệ đúng loại dịch vụ → Mời nước sạch.
+  </text>
+  <text x="40" y="492" font-family="'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" font-size="11.5" fill="#52605B">
+    Một vết thuốc nhuộm lem áo khách hay cảm giác cổ áo ướt lạnh có thể làm hỏng toàn bộ ấn tượng dù kiểu tóc cắt rất đẹp.
+  </text>
+</svg>
